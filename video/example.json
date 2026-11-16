@@ -1,0 +1,16 @@
+{
+  "title": "Nacht auf laut",
+  "artist": "Demo",
+  "tag": "HOOK",
+  "colors": ["#ff3d81", "#7c5cff"],
+  "background": "#07060d",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "lyrics": [
+    "Dreh die Nacht auf laut",
+    "bis der Morgen uns vergisst",
+    "Dreh die Nacht auf laut",
+    "weil du mein Lieblingslied bist"
+  ]
+}

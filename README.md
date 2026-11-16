@@ -51,6 +51,26 @@ Der Server meldet diese Berechtigungen: `library:read`, `library:search`,
   Stems sind über MCP nicht bestätigt.
 - Eigene Connectors können in Claude einen kostenpflichtigen Plan voraussetzen.
 
+## Hook-Video per Code
+
+`video/render.cjs` erzeugt aus einer Audiodatei und einem Hook-Text ein Hochkant-Video
+(1080×1920, MP4): Spektrum-Animation im Takt der Musik, Songtext Wort für Wort,
+Titel und Fortschrittsbalken. Es läuft unabhängig vom Suno-Connector – die Audiodatei
+kann ein aus Suno heruntergeladener Song sein.
+
+```
+node video/render.cjs --audio song.mp3 --config video/example.json --out out/hook.mp4 --start 42 --duration 15
+```
+
+- `--start` und `--duration` schneiden den Hook aus einem längeren Song (in Sekunden).
+  Ohne beide wird die ganze Datei gerendert.
+- `video/example.json` legt Titel, Künstler, Farben, Format und die Textzeilen fest.
+  Zeilen ohne Zeitangabe werden gleichmäßig verteilt; für genaues Timing
+  `{"at": 3.2, "text": "…"}` schreiben (Sekunden ab Clip-Anfang).
+
+Voraussetzungen: Node.js, `ffmpeg` und Playwright mit Chromium
+(`npm install playwright && npx playwright install chromium`).
+
 ## Warum kein eigener Server
 
 Suno bietet keine öffentliche Entwickler-API. Inoffizielle Lösungen lesen das

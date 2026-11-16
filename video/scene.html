@@ -1,0 +1,267 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+'use strict';
+
+const cv = document.getElementById('c');
+const g = cv.getContext('2d');
+const FONT = 'Inter, "Helvetica Neue", Arial, sans-serif';
+let S = null;
+
+function mulberry32(seed) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const hexToRgb = (hex) => {
+  const h = hex.replace('#', '');
+  const full = h.length === 3 ? h.split('').map((c) => c + c).join('') : h;
+  return [0, 2, 4].map((i) => parseInt(full.slice(i, i + 2), 16));
+};
+const rgba = (rgb, a) => `rgba(${rgb[0]},${rgb[1]},${rgb[2]},${a})`;
+const mix = (a, b, t) => a.map((v, i) => Math.round(v + (b[i] - v) * t));
+const clamp = (v) => Math.min(1, Math.max(0, v));
+const easeOut = (p) => 1 - Math.pow(1 - p, 3);
+const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+window.initScene = (data) => {
+  const { cfg, duration } = data;
+  cv.width = cfg.width;
+  cv.height = cfg.height;
+
+  // Lines without a start time share the clip evenly.
+  const raw = cfg.lyrics.map((l) => (typeof l === 'string' ? { text: l } : l));
+  const timed = raw.every((l) => typeof l.at === 'number');
+  const lead = Math.min(0.4, duration * 0.05);
+  const lines = raw.map((l, i) => ({
+    words: l.text.trim().split(/\s+/),
+    at: timed ? l.at : lead + (i * (duration - 2 * lead)) / raw.length,
+  }));
+  lines.forEach((l, i) => {
+    l.end = i + 1 < lines.length ? lines[i + 1].at : duration - 0.2;
+  });
+
+  const rand = mulberry32(7);
+  const particles = Array.from({ length: 90 }, () => ({
+    x: rand(), y: rand(), speed: 0.015 + rand() * 0.05,
+    size: 1.5 + rand() * 3.5, phase: rand() * Math.PI * 2, sway: 0.3 + rand() * 0.9,
+    tint: rand(),
+  }));
+
+  S = {
+    ...data, lines, particles,
+    c1: hexToRgb(cfg.colors[0]), c2: hexToRgb(cfg.colors[1]),
+    unit: cfg.width / 1080,
+  };
+};
+
+function drawBackground(t, level) {
+  const { cfg, c1, c2 } = S;
+  const W = cfg.width, H = cfg.height;
+  g.globalCompositeOperation = 'source-over';
+  g.fillStyle = cfg.background;
+  g.fillRect(0, 0, W, H);
+
+  g.globalCompositeOperation = 'lighter';
+  const blobs = [
+    [W * (0.5 + 0.35 * Math.cos(t * 0.21)), H * (0.24 + 0.08 * Math.sin(t * 0.17)), c1],
+    [W * (0.5 + 0.35 * Math.cos(t * 0.16 + 2)), H * (0.8 + 0.06 * Math.sin(t * 0.23)), c2],
+  ];
+  for (const [x, y, c] of blobs) {
+    const grad = g.createRadialGradient(x, y, 0, x, y, W * 0.95);
+    grad.addColorStop(0, rgba(c, 0.2 + 0.18 * level));
+    grad.addColorStop(1, rgba(c, 0));
+    g.fillStyle = grad;
+    g.fillRect(0, 0, W, H);
+  }
+
+  for (const p of S.particles) {
+    const y = (((p.y - t * p.speed) % 1) + 1) % 1;
+    const x = p.x * W + Math.sin(t * p.sway + p.phase) * 30 * S.unit;
+    const alpha = (0.12 + 0.3 * (0.5 + 0.5 * Math.sin(t * 2 + p.phase))) * (0.5 + level);
+    g.fillStyle = rgba(mix([255, 255, 255], c1, p.tint), alpha);
+    g.beginPath();
+    g.arc(x, y * H, p.size * S.unit, 0, Math.PI * 2);
+    g.fill();
+  }
+  g.globalCompositeOperation = 'source-over';
+
+  const vignette = g.createRadialGradient(W / 2, H / 2, H * 0.3, W / 2, H / 2, H * 0.75);
+  vignette.addColorStop(0, 'rgba(0,0,0,0)');
+  vignette.addColorStop(1, 'rgba(0,0,0,0.55)');
+  g.fillStyle = vignette;
+  g.fillRect(0, 0, W, H);
+}
+
+function drawSpectrum(bands, bass) {
+  const { cfg, c1, c2, unit } = S;
+  const cx = cfg.width / 2, cy = cfg.height * 0.4;
+  const n = bands.length;
+  const r0 = cfg.width * 0.2 * (1 + 0.1 * bass);
+
+  g.lineCap = 'round';
+  g.lineWidth = ((2 * Math.PI * r0) / (2 * n)) * 0.5;
+  g.shadowBlur = 28 * unit;
+  for (let k = 0; k < 2 * n; k++) {
+    // Mirrored: low bands meet at the top, high bands at the bottom.
+    const b = k < n ? k : 2 * n - 1 - k;
+    const angle = -Math.PI / 2 + ((k + 0.5) / (2 * n)) * 2 * Math.PI;
+    const len = cfg.width * 0.015 + Math.pow(bands[b], 1.3) * cfg.width * 0.26;
+    const color = mix(c1, c2, b / (n - 1));
+    const inner = r0 + 16 * unit;
+    g.strokeStyle = rgba(color, 0.95);
+    g.shadowColor = rgba(color, 0.9);
+    g.beginPath();
+    g.moveTo(cx + Math.cos(angle) * inner, cy + Math.sin(angle) * inner);
+    g.lineTo(cx + Math.cos(angle) * (inner + len), cy + Math.sin(angle) * (inner + len));
+    g.stroke();
+  }
+  g.shadowBlur = 0;
+
+  const disc = g.createRadialGradient(cx, cy, 0, cx, cy, r0);
+  disc.addColorStop(0, rgba(c2, 0.5));
+  disc.addColorStop(1, rgba(c1, 0.12));
+  g.fillStyle = disc;
+  g.beginPath();
+  g.arc(cx, cy, r0 - 6 * unit, 0, Math.PI * 2);
+  g.fill();
+  g.lineWidth = 3 * unit;
+  g.strokeStyle = 'rgba(255,255,255,0.28)';
+  g.stroke();
+
+  if (cfg.tag) {
+    g.font = `700 ${Math.round(58 * unit)}px ${FONT}`;
+    g.letterSpacing = `${Math.round(10 * unit)}px`;
+    g.textAlign = 'center';
+    g.textBaseline = 'middle';
+    g.fillStyle = 'rgba(255,255,255,0.92)';
+    // Letter spacing trails the last glyph, so shift by half of it to stay centred.
+    g.fillText(cfg.tag, cx + 5 * unit, cy);
+    g.letterSpacing = '0px';
+  }
+}
+
+function drawHeader() {
+  const { cfg, unit } = S;
+  g.textAlign = 'center';
+  g.textBaseline = 'alphabetic';
+  g.shadowColor = 'rgba(0,0,0,0.6)';
+  g.shadowBlur = 20 * unit;
+  if (cfg.title) {
+    g.font = `800 ${Math.round(64 * unit)}px ${FONT}`;
+    g.fillStyle = '#fff';
+    g.fillText(cfg.title, cfg.width / 2, cfg.height * 0.105, cfg.width * 0.86);
+  }
+  if (cfg.artist) {
+    g.font = `500 ${Math.round(34 * unit)}px ${FONT}`;
+    g.fillStyle = 'rgba(255,255,255,0.7)';
+    g.fillText(cfg.artist, cfg.width / 2, cfg.height * 0.105 + 56 * unit, cfg.width * 0.86);
+  }
+  g.shadowBlur = 0;
+}
+
+function drawLyrics(t) {
+  const { cfg, lines, c1, unit } = S;
+  const line = [...lines].reverse().find((l) => t >= l.at);
+  if (!line) return;
+
+  const size = Math.round((cfg.lyricSize || 88) * unit);
+  g.font = `800 ${size}px ${FONT}`;
+  g.textAlign = 'left';
+  g.textBaseline = 'middle';
+  const space = g.measureText(' ').width;
+  const maxWidth = cfg.width * 0.84;
+
+  const rows = [[]];
+  let rowWidth = 0;
+  line.words.forEach((text, index) => {
+    const width = g.measureText(text).width;
+    if (rows.at(-1).length && rowWidth + space + width > maxWidth) {
+      rows.push([]);
+      rowWidth = 0;
+    }
+    if (rows.at(-1).length) rowWidth += space;
+    rows.at(-1).push({ text, index, width, x: rowWidth });
+    rowWidth += width;
+    rows.at(-1).width = rowWidth;
+  });
+
+  const span = line.end - line.at;
+  const step = Math.min(0.32, (span * 0.65) / line.words.length);
+  const fade = clamp((t - line.at) / 0.2) * clamp((line.end - t) / 0.25);
+  const lineHeight = size * 1.2;
+  const top = cfg.height * 0.76 - ((rows.length - 1) * lineHeight) / 2;
+  let newest = -1;
+  line.words.forEach((_, i) => { if (t >= line.at + i * step) newest = i; });
+
+  g.shadowColor = 'rgba(0,0,0,0.65)';
+  g.shadowBlur = 24 * unit;
+  rows.forEach((row, r) => {
+    const left = (cfg.width - row.width) / 2;
+    const y = top + r * lineHeight;
+    for (const word of row) {
+      const p = clamp((t - (line.at + word.index * step)) / 0.18);
+      const scale = p > 0 ? 1 + 0.14 * (1 - easeOut(p)) : 1;
+      const cxWord = left + word.x + word.width / 2;
+      g.save();
+      g.translate(cxWord, y);
+      g.scale(scale, scale);
+      g.globalAlpha = fade * (p > 0 ? 1 : 0.24);
+      g.fillStyle = word.index === newest ? rgba(mix(c1, [255, 255, 255], 0.25), 1) : '#fff';
+      g.fillText(word.text, -word.width / 2, 0);
+      g.restore();
+    }
+  });
+  g.shadowBlur = 0;
+  g.globalAlpha = 1;
+}
+
+function drawProgress(t) {
+  const { cfg, duration, c1, c2, unit } = S;
+  const x0 = cfg.width * 0.1, x1 = cfg.width * 0.9, y = cfg.height * 0.93;
+  const x = x0 + (x1 - x0) * clamp(t / duration);
+  g.lineCap = 'round';
+  g.lineWidth = 6 * unit;
+  g.strokeStyle = 'rgba(255,255,255,0.18)';
+  g.beginPath(); g.moveTo(x0, y); g.lineTo(x1, y); g.stroke();
+  const grad = g.createLinearGradient(x0, 0, x1, 0);
+  grad.addColorStop(0, rgba(c1, 1));
+  grad.addColorStop(1, rgba(c2, 1));
+  g.strokeStyle = grad;
+  g.beginPath(); g.moveTo(x0, y); g.lineTo(x, y); g.stroke();
+  g.fillStyle = '#fff';
+  g.beginPath(); g.arc(x, y, 11 * unit, 0, Math.PI * 2); g.fill();
+
+  g.font = `500 ${Math.round(28 * unit)}px ${FONT}`;
+  g.fillStyle = 'rgba(255,255,255,0.6)';
+  g.textBaseline = 'alphabetic';
+  g.textAlign = 'left';
+  g.fillText(clock(t), x0, y + 48 * unit);
+  g.textAlign = 'right';
+  g.fillText(clock(duration), x1, y + 48 * unit);
+}
+
+window.renderFrame = (i) => {
+  const t = i / S.cfg.fps;
+  drawBackground(t, S.level[i]);
+  drawSpectrum(S.bands[i], S.bass[i]);
+  drawHeader();
+  drawLyrics(t);
+  drawProgress(t);
+};
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "colors": ["#ff3d81", "#7c5cff"],
+  "background": "#07060d",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bpm": 120,
+  "progress": false,
+  "lyrics": []
+}

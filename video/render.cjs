@@ -3,6 +3,7 @@
 
 // Renders an audio-reactive lyric video from an audio file and a JSON config.
 // Usage: node video/render.cjs --audio song.mp3 --config video/example.json --out out/hook.mp4
+// Without --audio it renders a silent clip that pulses at --bpm for --duration seconds.
 
 const { spawn, spawnSync } = require('node:child_process');
 const { once } = require('node:events');
@@ -103,31 +104,61 @@ function analyse(samples, fps) {
   const maxDb = Math.max(...db.map((row) => Math.max(...row)));
   const maxRms = Math.max(...rms, 1e-9);
   const range = 50;
+  return smooth(
+    db.map((row) => row.map((v) => Math.min(1, Math.max(0, (v - (maxDb - range)) / range)))),
+    rms.map((v) => v / maxRms),
+    fps,
+  );
+}
+
+// Without audio: a kick on every beat, a hi-hat on the off-beat and slow movement in between.
+function synthesise(duration, fps, bpm) {
+  const frames = Math.round(duration * fps);
+  const raw = [];
+  const level = [];
+  for (let f = 0; f < frames; f++) {
+    const t = f / fps;
+    const beat = (t * bpm) / 60;
+    const kick = Math.exp(-6 * (beat % 1));
+    const hat = Math.exp(-10 * ((beat + 0.5) % 1));
+    const accent = Math.floor(beat) % 4 === 0 ? 1 : 0.8;
+    raw.push(Array.from({ length: BANDS }, (_, b) => {
+      const x = b / (BANDS - 1);
+      const low = kick * accent * Math.pow(1 - x, 1.6);
+      const mid = (0.3 + 0.22 * Math.sin(t * 1.7 + b * 0.55) + 0.12 * Math.sin(t * 3.1 - b * 1.3)) * Math.sin(Math.PI * x);
+      const high = hat * 0.7 * Math.pow(x, 2.2);
+      return Math.min(1, Math.max(0, low + mid + high));
+    }));
+    level.push(0.45 + 0.55 * kick * accent);
+  }
+  return smooth(raw, level, fps);
+}
+
+// Fast attack, slow release, so bars fall back instead of flickering.
+function smooth(raw, rawLevel, fps) {
   const decay = (perFrameAt30) => Math.pow(perFrameAt30, 30 / fps);
   const round = (v) => Math.round(v * 1000) / 1000;
-
   const bands = [];
   const bass = [];
   const level = [];
   let prev = new Array(BANDS).fill(0);
   let prevBass = 0;
   let prevLevel = 0;
-  for (let f = 0; f < frames; f++) {
-    const raw = db[f].map((v) => Math.min(1, Math.max(0, (v - (maxDb - range)) / range)));
-    prev = raw.map((v, b) => Math.max(v, prev[b] * decay(0.84)));
-    prevBass = Math.max((raw[0] + raw[1] + raw[2] + raw[3]) / 4, prevBass * decay(0.78));
-    prevLevel = Math.max(rms[f] / maxRms, prevLevel * decay(0.9));
+  for (let f = 0; f < raw.length; f++) {
+    prev = raw[f].map((v, b) => Math.max(v, prev[b] * decay(0.84)));
+    prevBass = Math.max((raw[f][0] + raw[f][1] + raw[f][2] + raw[f][3]) / 4, prevBass * decay(0.78));
+    prevLevel = Math.max(rawLevel[f], prevLevel * decay(0.9));
     bands.push(prev.map(round));
     bass.push(round(prevBass));
     level.push(round(prevLevel));
   }
-  return { frames, bands, bass, level };
+  return { frames: raw.length, bands, bass, level };
 }
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  if (!args.audio || !args.config || !args.out) {
-    console.error('Aufruf: node video/render.cjs --audio <datei> --config <json> --out <mp4> [--start s] [--duration s]');
+  if (!args.config || !args.out) {
+    console.error('Aufruf: node video/render.cjs --config <json> --out <mp4> [--audio <datei>] [--start s] [--duration s] [--bpm n]');
     process.exit(1);
   }
   const cfg = {
@@ -142,19 +173,28 @@ async function main() {
   const start = Number(args.start ?? cfg.start ?? 0);
   const wanted = Number(args.duration ?? cfg.duration ?? 0);
 
-  const samples = decodeAudio(args.audio, start, wanted);
-  const { frames, bands, bass, level } = analyse(samples, cfg.fps);
+  if (!args.audio && !(wanted > 0)) throw new Error('Ohne --audio muss --duration angegeben werden.');
+  const { frames, bands, bass, level } = args.audio
+    ? analyse(decodeAudio(args.audio, start, wanted), cfg.fps)
+    : synthesise(wanted, cfg.fps, Number(args.bpm ?? cfg.bpm ?? 120));
   if (frames < 1) throw new Error('Der gewählte Ausschnitt enthält kein Audio.');
   const duration = frames / cfg.fps;
 
   fs.mkdirSync(path.dirname(path.resolve(args.out)), { recursive: true });
   const fadeOut = Math.min(0.4, duration / 4);
   const ffArgs = ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(cfg.fps), '-c:v', 'mjpeg', '-i', '-'];
-  if (start) ffArgs.push('-ss', String(start));
+  if (args.audio) {
+    if (start) ffArgs.push('-ss', String(start));
+    ffArgs.push(
+      '-t', String(duration), '-i', args.audio,
+      '-af', `afade=t=in:d=0.1,afade=t=out:st=${(duration - fadeOut).toFixed(3)}:d=${fadeOut.toFixed(3)}`,
+    );
+  } else {
+    // A silent track keeps the file acceptable to apps that expect audio.
+    ffArgs.push('-f', 'lavfi', '-t', String(duration), '-i', 'anullsrc=r=44100:cl=stereo');
+  }
   ffArgs.push(
-    '-t', String(duration), '-i', args.audio,
     '-map', '0:v', '-map', '1:a',
-    '-af', `afade=t=in:d=0.1,afade=t=out:st=${(duration - fadeOut).toFixed(3)}:d=${fadeOut.toFixed(3)}`,
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium',
     '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart',
     args.out,

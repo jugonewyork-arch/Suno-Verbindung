@@ -260,7 +260,7 @@ window.renderFrame = (i) => {
   drawSpectrum(S.bands[i], S.bass[i]);
   drawHeader();
   drawLyrics(t);
-  drawProgress(t);
+  if (S.cfg.progress !== false) drawProgress(t);
 };
 </script>
 </body>

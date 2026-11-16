@@ -68,6 +68,19 @@ node video/render.cjs --audio song.mp3 --config video/example.json --out out/hoo
   Zeilen ohne Zeitangabe werden gleichmäßig verteilt; für genaues Timing
   `{"at": 3.2, "text": "…"}` schreiben (Sekunden ab Clip-Anfang).
 
+### Video für einen Suno-Hook (ohne Song-Download)
+
+Suno-Hooks nehmen ein Video vom eigenen Gerät und legen den gewählten Song selbst
+darunter. Das Video braucht also keinen Ton:
+
+```
+node video/render.cjs --config video/suno-hook.json --out out/suno-hook-video.mp4 --duration 30 --bpm 120
+```
+
+Ohne `--audio` pulsiert die Animation im angegebenen Tempo (`--bpm`). Danach in Suno:
+**Create a Hook** → Song wählen → Startpunkt setzen → Video hochladen → optional
+**Show Lyrics** → **Post**.
+
 Voraussetzungen: Node.js, `ffmpeg` und Playwright mit Chromium
 (`npm install playwright && npx playwright install chromium`).
 

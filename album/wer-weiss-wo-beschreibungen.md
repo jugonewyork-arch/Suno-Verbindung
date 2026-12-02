@@ -2,16 +2,16 @@
 
 Zehn Vertonungen gemeinfreier deutschsprachiger Gedichte zum Thema Krieg, von 1636 bis 1918.
 Der Text unter jeder Überschrift ist die Beschreibung für den jeweiligen Song in Suno und kann
-so, wie er ist, eingefügt werden. Jede Beschreibung ist knapp 2.000 Zeichen lang; das ist die
-Grenze, die Suno für Beschreibungen von Playlists und Arbeitsbereichen setzt.
+so, wie er ist, eingefügt werden. Jede Beschreibung beginnt mit dem Hinweis, dass der Text
+gemeinfrei ist, und mit der Begründung dafür.
 
 ---
 
 ## 1 · Tränen des Vaterlandes – Heavy Metal
 
-Gedicht: „Thränen des Vaterlandes / Anno 1636“ von Andreas Gryphius. Erste Fassung 1637 in den „Lissaer Sonetten“ unter dem Titel „Trawrklage des verwüsteten Deutschlandes“; gesungen wird die überarbeitete Fassung aus „Freuden und Trauer-Spiele auch Oden und Sonnette“ (Breslau 1658). Textquelle: Wikisource. Die Rechtschreibung ist modernisiert („vnd“ wird „und“), der Wortlaut unverändert; nur der letzte Vers wird wiederholt.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Andreas Gryphius 1664 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; diese Frist ist seit Jahrhunderten abgelaufen. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Gryphius starb 1664. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Thränen des Vaterlandes / Anno 1636“ von Andreas Gryphius. Erste Fassung 1637 in den „Lissaer Sonetten“ unter dem Titel „Trawrklage des verwüsteten Deutschlandes“; gesungen wird die überarbeitete Fassung aus „Freuden und Trauer-Spiele auch Oden und Sonnette“ (Breslau 1658). Textquelle: Wikisource. Die Rechtschreibung ist modernisiert („vnd“ wird „und“), der Wortlaut unverändert; nur der letzte Vers wird wiederholt.
 
 Der Dichter: Andreas Gryphius (1616–1664) aus Glogau in Schlesien gilt als bedeutendster Lyriker und Dramatiker des deutschen Barock. Er verlor früh Vater und Mutter und erlebte Brände, Plünderungen und Pest des Dreißigjährigen Kriegs aus nächster Nähe. Als Hauslehrer fand er einen Förderer, studierte in Leiden, reiste durch Frankreich und Italien und war ab 1650 Syndikus der Landstände in Glogau. Er schrieb Trauerspiele wie „Catharina von Georgien“ und die Komödie „Herr Peter Squentz“. Sein Lebensthema ist die Vergänglichkeit: „Es ist alles eitel“. Seine Sonette gehören bis heute zum Kanon der Schullektüre.
 
@@ -23,9 +23,9 @@ Vertonung: Doom- und Heavy Metal mit Kirchenorgel, tiefem Bariton und Chor.
 
 ## 2 · Kriegslied – Rock-Ballade
 
-Gedicht: „Kriegslied“ von Matthias Claudius, entstanden 1778, aufgenommen in seine gesammelten Werke „Asmus omnia sua secum portans, oder Sämmtliche Werke des Wandsbecker Bothen“, Teil IV. Textquelle: Wikisource. Die Rechtschreibung ist modernisiert („seyn“ wird „sein“), der Wortlaut unverändert.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Matthias Claudius 1815 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; diese Frist ist seit Jahrhunderten abgelaufen. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Claudius starb 1815. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Kriegslied“ von Matthias Claudius, entstanden 1778, aufgenommen in seine gesammelten Werke „Asmus omnia sua secum portans, oder Sämmtliche Werke des Wandsbecker Bothen“, Teil IV. Textquelle: Wikisource. Die Rechtschreibung ist modernisiert („seyn“ wird „sein“), der Wortlaut unverändert.
 
 Der Dichter: Matthias Claudius (1740–1815), Pfarrerssohn aus Reinfeld in Holstein, studierte in Jena Theologie und Rechtswissenschaft. Von 1771 bis 1775 gab er in Wandsbek bei Hamburg die Zeitung „Der Wandsbecker Bothe“ heraus; ihr Name wurde, neben dem Pseudonym „Asmus“, zu seinem Markenzeichen. Mit seiner großen Familie lebte er meist bescheiden in Wandsbek, später abgesichert durch eine Stelle bei der Bank in Altona. Seine Sprache ist schlicht, fromm und volksnah. Sein „Abendlied“ („Der Mond ist aufgegangen“) gehört zu den bekanntesten deutschen Gedichten; „Der Tod und das Mädchen“ vertonte Franz Schubert.
 
@@ -37,9 +37,9 @@ Vertonung: Rock-Ballade mit Akustikgitarre und Klavier, die sich zur Power-Balla
 
 ## 3 · Wer weiß wo – Rock-Ballade
 
-Gedicht: „Wer weiß wo“ von Detlev von Liliencron, aus seinem ersten Gedichtband „Adjutantenritte und andere Gedichte“ (Leipzig 1883). Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist unverändert; nur die letzte Zeile wird am Ende wiederholt.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Detlev von Liliencron 1909 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Liliencron endete er mit Ablauf des Jahres 1979. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Liliencron starb 1909. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Wer weiß wo“ von Detlev von Liliencron, aus seinem ersten Gedichtband „Adjutantenritte und andere Gedichte“ (Leipzig 1883). Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist unverändert; nur die letzte Zeile wird am Ende wiederholt.
 
 Der Dichter: Detlev von Liliencron (1844–1909) aus Kiel stammte aus verarmtem holsteinischem Adel und wurde preußischer Offizier. In den Kriegen von 1866 gegen Österreich und 1870/71 gegen Frankreich wurde er verwundet. Wegen Schulden musste er die Armee verlassen, versuchte sein Glück in Amerika und wurde nach der Rückkehr Verwaltungsbeamter, unter anderem auf der Nordseeinsel Pellworm und in Kellinghusen. Danach lebte er als freier Schriftsteller, fast immer in Geldnot, zuletzt in Alt-Rahlstedt bei Hamburg. Mit seiner frischen, bildhaften, oft impressionistischen Sprache gilt er als Wegbereiter der modernen deutschen Lyrik. Bekannt sind auch seine „Kriegsnovellen“ und das Versepos „Poggfred“; Gedichte wie „Die Musik kommt“ standen lange in deutschen Lesebüchern.
 
@@ -51,9 +51,9 @@ Vertonung: Rock-Ballade mit Frauenstimme, Folk-Gitarre und Gitarrensolo.
 
 ## 4 · Der Krieg – Heavy Metal
 
-Gedicht: „Der Krieg“ von Georg Heym, entstanden 1911, veröffentlicht 1912 im nachgelassenen Band „Umbra vitae“. Textquelle: Projekt Gutenberg-DE. Die Rechtschreibung ist modernisiert („faßt“ wird „fasst“), der Wortlaut unverändert.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Georg Heym 1912 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Heym endete er mit Ablauf des Jahres 1982. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Heym starb 1912. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Der Krieg“ von Georg Heym, entstanden 1911, veröffentlicht 1912 im nachgelassenen Band „Umbra vitae“. Textquelle: Projekt Gutenberg-DE. Die Rechtschreibung ist modernisiert („faßt“ wird „fasst“), der Wortlaut unverändert.
 
 Der Dichter: Georg Heym (1887–1912) aus Hirschberg in Schlesien studierte Jura in Würzburg, Berlin und Jena, fühlte sich aber nur als Dichter. In Berlin gehörte er zum „Neuen Club“ und las im „Neopathetischen Cabaret“, einem Treffpunkt der jungen Expressionisten. Sein einziger zu Lebzeiten erschienener Gedichtband „Der ewige Tag“ (1911) machte ihn schlagartig bekannt; Gedichte wie „Der Gott der Stadt“ zeigen die Großstadt als bedrohliche Macht. In seinem Tagebuch klagte er 1910 über die lähmende Langeweile der Zeit: Geschähe doch einmal etwas, „sei es auch nur, dass man einen Krieg begänne“. Am 16. Januar 1912 ertrank er mit 24 Jahren beim Eislaufen auf der Havel, als er seinem eingebrochenen Freund Ernst Balcke helfen wollte.
 
@@ -65,9 +65,9 @@ Vertonung: Heavy Metal mit Doublebass und aggressivem Männergesang.
 
 ## 5 · Der Aufbruch – Hard Rock
 
-Gedicht: „Der Aufbruch“ von Ernst Stadler, Titelgedicht seines Bandes „Der Aufbruch“ (Verlag der Weißen Bücher, Leipzig 1914). Textquelle: Projekt Gutenberg-DE. Die Rechtschreibung ist modernisiert („Daß“ wird „Dass“), der Wortlaut unverändert.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Ernst Stadler 1914 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Stadler endete er mit Ablauf des Jahres 1984. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Stadler starb 1914. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Der Aufbruch“ von Ernst Stadler, Titelgedicht seines Bandes „Der Aufbruch“ (Verlag der Weißen Bücher, Leipzig 1914). Textquelle: Projekt Gutenberg-DE. Die Rechtschreibung ist modernisiert („Daß“ wird „Dass“), der Wortlaut unverändert.
 
 Der Dichter: Ernst Stadler (1883–1914) aus Colmar im Elsass studierte Germanistik und Romanistik in Straßburg und München und als Rhodes-Stipendiat in Oxford. Er wurde Literaturwissenschaftler, lehrte in Straßburg und ab 1910 an der Freien Universität Brüssel. Er schrieb für die expressionistischen Zeitschriften „Die Aktion“ und „Die weißen Blätter“ und übersetzte die französischen Dichter Francis Jammes und Charles Péguy; zwischen deutscher und französischer Kultur war er ein Vermittler. Kurz vor dem Krieg nahm er einen Ruf an die Universität Toronto an. Als Reserveoffizier zog er im August 1914 ins Feld und fiel am 30. Oktober 1914 bei Zandvoorde nahe Ypern.
 
@@ -79,9 +79,9 @@ Vertonung: Hard Rock mit Fanfaren-Intro und hymnischem Refrain.
 
 ## 6 · Abschied – Hard Rock
 
-Gedicht: „Abschied (Kurz vor der Abfahrt zum Kriegsschauplatz)“ von Alfred Lichtenstein, gewidmet dem befreundeten Schriftsteller Peter Scher, geschrieben im August 1914. Gesammelt erschienen Lichtensteins Gedichte 1919 in „Gedichte und Geschichten“. Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist unverändert; der erste und der letzte Vers werden am Ende wiederholt.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Alfred Lichtenstein 1914 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Lichtenstein endete er mit Ablauf des Jahres 1984. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Lichtenstein starb 1914. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Abschied (Kurz vor der Abfahrt zum Kriegsschauplatz)“ von Alfred Lichtenstein, gewidmet dem befreundeten Schriftsteller Peter Scher, geschrieben im August 1914. Gesammelt erschienen Lichtensteins Gedichte 1919 in „Gedichte und Geschichten“. Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist unverändert; der erste und der letzte Vers werden am Ende wiederholt.
 
 Der Dichter: Alfred Lichtenstein (1889–1914) aus Berlin, Sohn eines Fabrikanten, studierte Rechtswissenschaft in Berlin und Erlangen und wurde 1913 zum Doktor der Rechte promoviert. Seine Gedichte erschienen in den Zeitschriften „Die Aktion“ und „Der Sturm“. Sein Gedicht „Die Dämmerung“ (1911) wurde zum Musterbeispiel des expressionistischen Reihungsstils, in dem scheinbar unverbundene, groteske Bilder nebeneinanderstehen. Oft schrieb er durch sein ironisches Alter Ego „Kuno Kohn“. Im Oktober 1913 trat er als Einjährig-Freiwilliger in ein bayerisches Infanterieregiment in München ein. Mit ihm zog er im August 1914 an die Westfront und fiel am 25. September 1914 bei Vermandovillers an der Somme, mit 25 Jahren.
 
@@ -93,9 +93,9 @@ Vertonung: Hard Rock mit bluesigen Riffs und müde-sarkastischem Gesang.
 
 ## 7 · Grodek – Rock-Ballade
 
-Gedicht: „Grodek“ von Georg Trakl, geschrieben im Herbst 1914, veröffentlicht 1915 in der Innsbrucker Zeitschrift „Der Brenner“. Es ist die zweite Fassung; die erste ist verschollen. Textquelle: Wikisource. Die Rechtschreibung ist modernisiert („tötlichen“ wird „tödlichen“), der Wortlaut unverändert; der letzte Vers wird wiederholt.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Georg Trakl 1914 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Trakl endete er mit Ablauf des Jahres 1984. Auch in Österreich, Trakls Heimat, gilt dieselbe Frist. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Trakl starb 1914. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „Grodek“ von Georg Trakl, geschrieben im Herbst 1914, veröffentlicht 1915 in der Innsbrucker Zeitschrift „Der Brenner“. Es ist die zweite Fassung; die erste ist verschollen. Textquelle: Wikisource. Die Rechtschreibung ist modernisiert („tötlichen“ wird „tödlichen“), der Wortlaut unverändert; der letzte Vers wird wiederholt.
 
 Der Dichter: Georg Trakl (1887–1914) aus Salzburg, Sohn eines Eisenhändlers, studierte in Wien Pharmazie und arbeitete als Apotheker. Gefördert wurde er von Ludwig von Ficker, dem Herausgeber des „Brenner“ in Innsbruck. Zu Lebzeiten erschien der Band „Gedichte“ (1913), nach seinem Tod „Sebastian im Traum“ (1915). Er war drogenabhängig und litt unter Schwermut; eng verbunden war er seiner Schwester Grete. Er gilt als einer der bedeutendsten Lyriker des Expressionismus. Im Krieg diente er als Militärapotheker in Galizien. Nach der Schlacht bei Grodek nahe Lemberg im September 1914 musste er allein rund neunzig Schwerverwundete versorgen, ohne ihnen helfen zu können. Er kam zur Beobachtung in das Garnisonsspital in Krakau und starb dort am 3. November 1914 an einer Überdosis Kokain.
 
@@ -107,9 +107,9 @@ Vertonung: dunkle Rock-Ballade mit Cello und Frauenstimme, die sich zum Schluss 
 
 ## 8 · Patrouille / Sturmangriff – Heavy Metal
 
-Gedichte: „Sturmangriff“ (Februar 1915) und „Patrouille“ (Juli 1915) von August Stramm, beide zuerst in Herwarth Waldens Berliner Zeitschrift „Der Sturm“ erschienen, gesammelt im nachgelassenen Band „Tropfblut“ (1919). Textquelle: Wikisource. Der Wortlaut ist unverändert; der Song verbindet beide Gedichte und wiederholt sie: „Patrouille“ geflüstert, „Sturmangriff“ geschrien.
+GEMEINFREI – und warum: Die Texte sind gemeinfrei, weil August Stramm 1915 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Stramm endete er mit Ablauf des Jahres 1985. Seitdem darf jeder die Texte frei nutzen, vertonen und veröffentlichen. In den USA sind sie frei, weil sie vor 1931 erschienen sind. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Stramm starb 1915. Die Texte sind gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedichte: „Sturmangriff“ (Februar 1915) und „Patrouille“ (Juli 1915) von August Stramm, beide zuerst in Herwarth Waldens Berliner Zeitschrift „Der Sturm“ erschienen, gesammelt im nachgelassenen Band „Tropfblut“ (1919). Textquelle: Wikisource. Der Wortlaut ist unverändert; der Song verbindet beide Gedichte und wiederholt sie: „Patrouille“ geflüstert, „Sturmangriff“ geschrien.
 
 Der Dichter: August Stramm (1874–1915) aus Münster war Beamter der Reichspost und stieg bis ins Reichspostamt in Berlin auf; nebenbei wurde er mit einer Arbeit über das Weltpostwesen promoviert. Erst spät, ab 1914, fand er Anschluss an den Kreis um Herwarth Walden und dessen Zeitschrift „Der Sturm“. Dort entwickelte er seine radikale „Wortkunst“. Sein Drama „Sancta Susanna“ vertonte später Paul Hindemith als Oper. Als Hauptmann der Reserve kämpfte er zuerst im Westen, dann im Osten. Von der Front schrieb er zahlreiche Briefe an seine Frau, die Schriftstellerin Else Krafft. Er fiel am 1. September 1915 bei Horodec an der Ostfront. Zu Lebzeiten erschien sein Gedichtband „Du“ (1915), nach seinem Tod „Tropfblut“ mit seinen Kriegsgedichten.
 
@@ -121,9 +121,9 @@ Vertonung: extremer Heavy Metal, geflüsterte Spannung und Schrei-Gesang.
 
 ## 9 · Totentanz 1916 – Heavy Metal
 
-Gedicht: „Totentanz 1916“ von Hugo Ball, entstanden 1916 in Zürich im Umfeld des Cabaret Voltaire. Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist unverändert; nur die Anrede „Dich/Du“ ist kleingeschrieben.
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Hugo Ball 1927 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Ball endete er mit Ablauf des Jahres 1997. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Melodie ist neu mit Suno erzeugt; die alte Marschmelodie des Soldatenlieds wurde nicht verwendet.
 
-Urheberrecht: Ball starb 1927. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Melodie ist neu mit Suno erzeugt; die alte Marschmelodie des Soldatenlieds wurde nicht verwendet.
+Gedicht: „Totentanz 1916“ von Hugo Ball, entstanden 1916 in Zürich im Umfeld des Cabaret Voltaire. Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist unverändert; nur die Anrede „Dich/Du“ ist kleingeschrieben.
 
 Der Dichter: Hugo Ball (1886–1927) aus Pirmasens studierte Germanistik, Philosophie und Geschichte in München und Heidelberg und arbeitete als Dramaturg, unter anderem an den Münchner Kammerspielen. 1914 meldete er sich freiwillig, wurde abgelehnt und erlebte die Front in Belgien als Besucher – das machte ihn zum Kriegsgegner. 1915 ging er mit der Dichterin Emmy Hennings in die Schweiz. Im Februar 1916 gründete er in Zürich das Cabaret Voltaire, die Geburtsstätte des Dadaismus; dort trug er Lautgedichte wie „Karawane“ vor. Später schrieb er „Zur Kritik der deutschen Intelligenz“ (1919), wandte sich dem katholischen Glauben zu und verfasste eine Biografie seines Freundes Hermann Hesse. Er starb 1927 im Tessin.
 
@@ -135,9 +135,9 @@ Vertonung: Heavy-Metal-Marsch mit Militärtrommel und Gang-Shouts.
 
 ## 10 · An die Soldaten des großen Krieges – Hard Rock
 
-Gedicht: „An die Soldaten des großen Krieges“ von Gerrit Engelke, gewidmet „In memoriam August Deppe“, entstanden gegen Kriegsende, 1921 nach seinem Tod veröffentlicht im Band „Rhythmus des neuen Europa“. Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist vollständig und unverändert gesungen, die Rechtschreibung modernisiert („daß“ wird „dass“).
+GEMEINFREI – und warum: Der Text ist gemeinfrei, weil Gerrit Engelke 1918 gestorben ist. Nach deutschem Urheberrecht (§ 64 UrhG) erlischt der Schutz 70 Jahre nach dem Tod des Verfassers, gerechnet ab Ende des Todesjahres; bei Engelke endete er mit Ablauf des Jahres 1988. Seitdem darf jeder den Text frei nutzen, vertonen und veröffentlichen. In den USA ist er frei, weil er vor 1931 erschienen ist. Die modernisierte Rechtschreibung schafft keine neuen Rechte. Die Musik ist neu mit Suno erzeugt; bestehende Vertonungen wurden nicht verwendet.
 
-Urheberrecht: Engelke starb 1918. Der Text ist gemeinfrei (§ 64 UrhG: 70 Jahre nach dem Tod des Verfassers) und auch in den USA frei. Die Musik ist neu mit Suno erzeugt.
+Gedicht: „An die Soldaten des großen Krieges“ von Gerrit Engelke, gewidmet „In memoriam August Deppe“, entstanden gegen Kriegsende, 1921 nach seinem Tod veröffentlicht im Band „Rhythmus des neuen Europa“. Textquelle: Projekt Gutenberg-DE. Der Wortlaut ist vollständig und unverändert gesungen, die Rechtschreibung modernisiert („daß“ wird „dass“).
 
 Der Dichter: Gerrit Engelke (1890–1918) aus Hannover lernte das Malerhandwerk und arbeitete als Anstreicher; Gedichte schrieb er nach Feierabend. Richard Dehmel erkannte sein Talent und förderte ihn. Er gehörte zum Kreis der „Werkleute auf Haus Nyland“, die die Welt der Arbeit, der Fabriken und Großstädte in die Dichtung holen wollten; er gilt als einer der wichtigsten Arbeiterdichter. Im Ersten Weltkrieg war er von 1914 an Soldat. Im Oktober 1918, wenige Wochen vor dem Waffenstillstand, wurde er schwer verwundet und starb in einem britischen Lazarett. Seine Gedichte erschienen gesammelt erst nach seinem Tod.
 

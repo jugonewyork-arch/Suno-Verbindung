@@ -10,5 +10,12 @@
 - Sunos Filter lehnt manche gemeinfreie Texte ab, die als bekannte Lieder vertont sind
   (z. B. Heine „Die Grenadiere“, Tucholsky „Der Graben“). Den Wortlaut nicht verändern,
   um den Filter zu umgehen, sondern einen anderen Text wählen.
+- Jede Song-Beschreibung beginnt mit einem Rechte-Absatz nach diesem Muster:
+  „Lied: … · Text: Titel, Autor (Lebensdaten), Erscheinungsort/-jahr (Quelle, Public Domain).
+  Autor seit über 70 Jahren verstorben (gest. …), daher gemeinfrei (§ 64 UrhG …). Schreibweise
+  modernisiert …; kein neues urheberrechtlich relevantes Werk.“ Danach ein Satz „Ein … auf …“,
+  dann Vita des Dichters, Beschreibung des Gedichts und Musikstil.
+- Vor jeder kostenpflichtigen Erzeugung (Suno, Higgsfield) erst die Preise mehrerer Modelle,
+  Längen und Auflösungen vergleichen und dem Nutzer vorlegen; nichts starten ohne seine Zusage.
 - Songs bleiben privat, solange der Nutzer nichts anderes sagt. Welche der zwei Versionen
   eines Songs ins Album kommt, entscheidet der Nutzer selbst.

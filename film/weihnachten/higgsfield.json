@@ -146,12 +146,14 @@
     "clip05_v2": {
       "job_id": "b6a0c079-9ced-408e-9ec7-f08074d95b56",
       "sprache": "en",
-      "hinweis": "richtige Jonas-Vorlage, nur vier Personen"
+      "hinweis": "richtige Jonas-Vorlage, nur vier Personen",
+      "ergebnis": "passt: Jonas wie Vorlage, nur vier Personen; im Schnitt (clip05_v2_ton), Cashback bezahlt"
     },
     "clip06_v2": {
       "job_id": "435841df-76b7-4fce-8f0e-d8ca36fea6aa",
       "sprache": "en",
-      "hinweis": "drei Kinder, Erik geht weg, alle verstecken sich, er schaut links/rechts und geht weiter"
+      "hinweis": "drei Kinder, Erik geht weg, alle verstecken sich, er schaut links/rechts und geht weiter",
+      "ergebnis": "drei Kinder, Erik geht weg, Verstecken, Erik schaut sich um (klein im Bild) und geht weiter; Papa/Opa laufen bei 15-21 s auf die Kamera zu; im Schnitt (clip06_v2_ton), Cashback bezahlt"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

@@ -166,54 +166,54 @@
   ],
   "clip07": [
     {
-      "datei": "clip07_v2/lachen_klein.mp3",
+      "datei": "clip07_v3/lachen_klein.mp3",
       "id": "epidemic_sound:c1f8a79e-e378-4ea9-b069-82addca4f430",
       "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 01",
-      "ab_s": 12.8,
-      "laenge_s": 1.4,
+      "ab_s": 12.5,
+      "laenge_s": 1.3,
       "pegel_db": -6,
       "wozu": "Opa: 'Great hiding spot.'"
     },
     {
-      "datei": "clip07_v2/rutschpfeife.mp3",
+      "datei": "clip07_v3/rutschpfeife.mp3",
       "id": "epidemic_sound:a9bb128a-9940-48b6-8c26-34c3c42effca",
       "titel": "Cartoon, Whistle, Slide, Descend Then Ascend",
-      "ab_s": 14.1,
+      "ab_s": 13.9,
       "pegel_db": -9,
       "wozu": "Papa rutscht aufs Eis"
     },
     {
-      "datei": "clip07_v2/holz.mp3",
+      "datei": "clip07_v3/holz.mp3",
       "id": "epidemic_sound:0241f938-fb13-4323-a3f9-9774bd685305",
       "titel": "Wood, Crash & Debris, Pieces, Thin, Throw Hard Onto Pile",
-      "ab_s": 17.55,
+      "ab_s": 17.7,
       "pegel_db": -8,
       "wozu": "Papa kracht in den Lebkuchenstand"
     },
     {
-      "datei": "clip07_v2/lachen_gross.mp3",
+      "datei": "clip07_v3/lachen_gross.mp3",
       "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
       "titel": "Crowds, Laughter, Audience, Large, Studio",
-      "ab_s": 18.15,
-      "laenge_s": 2.1,
+      "ab_s": 18.3,
+      "laenge_s": 1.9,
       "pegel_db": -3,
       "wozu": "Papa mit Lebkuchenherz"
     },
     {
-      "datei": "clip07_v2/lachen_mittel.mp3",
+      "datei": "clip07_v3/lachen_mittel.mp3",
       "id": "epidemic_sound:fcaea8e0-abb9-419e-9e75-6ffd17e90e1f",
       "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 04",
-      "ab_s": 21.4,
-      "laenge_s": 1.4,
+      "ab_s": 20.8,
+      "laenge_s": 1.2,
       "pegel_db": -6,
       "wozu": "Opa: 'Suits you.'"
     },
     {
-      "datei": "clip07_v2/troete.mp3",
+      "datei": "clip07_v3/troete.mp3",
       "id": "epidemic_sound:94a97ead-b030-4986-92a7-fca4642a0b97",
       "titel": "Cartoon, Musical, Fail, Trumpet",
-      "ab_s": 29.1,
-      "laenge_s": 0.9,
+      "ab_s": 28.7,
+      "laenge_s": 1.0,
       "pegel_db": -8,
       "wozu": "Papa: 'Kids... wait...'"
     }

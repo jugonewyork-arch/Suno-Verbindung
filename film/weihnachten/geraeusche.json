@@ -73,5 +73,45 @@
       "wozu": "nach \"You're welcome.\""
     }
   ],
-  "mischung_clip02": "Originalton clip02_v1 + Effekte, alimiter, loudnorm -16 LUFS -> clips/clip02_v2_ton.mp4"
+  "mischung_clip02": "Originalton clip02_v1 + Effekte, alimiter, loudnorm -16 LUFS -> clips/clip02_v2_ton.mp4",
+  "clip03": [
+    {
+      "datei": "clip03/lachen_mittel.mp3",
+      "id": "epidemic_sound:89f11e8d-67d5-4bd4-95fb-ac1c45374a62",
+      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 08",
+      "ab_s": 13.8,
+      "laenge_s": 2.6,
+      "pegel_db": -3,
+      "wozu": "Papa in Lichterkette, Mehl-Familie stürmt rein"
+    },
+    {
+      "datei": "clip03/lachen_gross.mp3",
+      "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
+      "titel": "Crowds, Laughter, Audience, Large, Studio",
+      "ab_s": 20.9,
+      "laenge_s": 1.5,
+      "pegel_db": -5,
+      "wozu": "Fingerzeig-Kreis, Mamas Pfiff schneidet ab"
+    }
+  ],
+  "clip04": [
+    {
+      "datei": "clip04/lachen_mittel.mp3",
+      "id": "epidemic_sound:fcaea8e0-abb9-419e-9e75-6ffd17e90e1f",
+      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 04",
+      "ab_s": 22.7,
+      "laenge_s": 2.1,
+      "pegel_db": -3,
+      "wozu": "nach \"He's huge.\""
+    },
+    {
+      "datei": "clip04/lachen_gross.mp3",
+      "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
+      "titel": "Crowds, Laughter, Audience, Large, Studio",
+      "ab_s": 28.05,
+      "laenge_s": 2.0,
+      "pegel_db": -3,
+      "wozu": "Mama zieht Opa am Ohr"
+    }
+  ]
 }

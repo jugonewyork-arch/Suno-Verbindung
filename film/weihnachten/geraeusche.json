@@ -137,28 +137,28 @@
   ],
   "clip06": [
     {
-      "datei": "clip06_v3/lachen_mittel.mp3",
+      "datei": "clip06_v4/lachen_mittel.mp3",
       "id": "epidemic_sound:89f11e8d-67d5-4bd4-95fb-ac1c45374a62",
       "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 08",
-      "ab_s": 19.1,
+      "ab_s": 23.43,
       "laenge_s": 2.2,
       "pegel_db": -4,
       "wozu": "Opa-Pointe 'too fast' und alle springen in Deckung"
     },
     {
-      "datei": "clip06_v3/lachen_gross.mp3",
+      "datei": "clip06_v4/lachen_gross.mp3",
       "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
       "titel": "Crowds, Laughter, Audience, Large, Studio",
-      "ab_s": 23.5,
+      "ab_s": 27.83,
       "laenge_s": 2.8,
       "pegel_db": -3,
       "wozu": "Erik schaut zurück, die Straße ist leer"
     },
     {
-      "datei": "clip06_v3/lachen_klein.mp3",
+      "datei": "clip06_v4/lachen_klein.mp3",
       "id": "epidemic_sound:c1f8a79e-e378-4ea9-b069-82addca4f430",
       "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 01",
-      "ab_s": 28.2,
+      "ab_s": 32.53,
       "laenge_s": 1.8,
       "pegel_db": -6,
       "wozu": "Erik zuckt mit den Schultern und geht weiter"

@@ -1,5 +1,9 @@
 {
-  "projekt": { "name": "Weihnachtsfilm – Die Geschenke-Jagd", "project_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f", "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f" },
+  "projekt": {
+    "name": "Weihnachtsfilm – Die Geschenke-Jagd",
+    "project_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f"
+  },
   "medien": {
     "figur_papa": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
     "figur_mama": "44c8b2e5-8493-4c28-a059-122d0e27148e",
@@ -7,6 +11,27 @@
     "figur_jana": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
     "figur_jackie": "cd66d241-55ae-450e-baa9-ec676184ea0f",
     "figur_opa": "234a7481-2e3e-42ed-8bce-29205259c509",
-    "figur_erik": "b52964dc-9a0a-4194-aa40-147950bb7631"
-  }
+    "figur_erik": "b52964dc-9a0a-4194-aa40-147950bb7631",
+    "figur_erik_kostuem": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+    "set_wohnzimmer": "3336ccbb-e94d-4310-b992-89f61fd7cf92",
+    "set_kueche": "0ee66aa8-e8b0-4b12-a9f2-162f2e8c0125",
+    "set_haus_garten": "eb592973-c58a-4fba-9a32-0a8752f81ed9",
+    "set_strasse": "9219ce50-c971-45ae-bb55-92959fce469a",
+    "set_weihnachtsmarkt": "dbf4ef12-7ec5-4baa-a9e3-e36d9b490e83",
+    "set_rodelhuegel": "0b638dd2-6a23-48df-b04e-e02ecffba99d",
+    "set_hinterhof_scheune": "e0e1e4e4-a7e5-4bd5-b514-a15e09b385f3",
+    "set_keller": "54508561-9820-400d-886c-01b05dc7e77b",
+    "set_esszimmer": "8beae21f-fea0-4cc3-be9e-316d530b52a3",
+    "prop_geschenke": "2e0600b8-6f73-43a5-b9a8-e7f41ae2a5fc",
+    "prop_sack": "068314dd-7f4b-4d90-af64-edc6dfe7df53",
+    "prop_schlitten": "fdd144bb-8df6-43b5-9301-b84321a38295",
+    "stimme_papa": "94d9d686-8221-4eae-96b3-48eb2ea9b333",
+    "stimme_mama": "3ca1ee6b-92c7-4861-bf57-2c3a12ec0bc2",
+    "stimme_jonas": "20b9a1f5-c358-401f-a623-810dd5a96356",
+    "stimme_jana": "fbf43667-4fce-455a-b0ee-15dc2205f182",
+    "stimme_jackie": "cf96d943-78af-4bdc-a5cc-a9fcc42358d3",
+    "stimme_opa": "cc97754b-a412-4d5a-846e-1954c58bb7cf",
+    "stimme_erik": "9b870979-fd1e-4790-8370-b14ae22694bb"
+  },
+  "hinweis": "figur_* sind Upload-Medien-IDs, alle anderen sind Job-IDs (in medias[].value verwendbar)."
 }

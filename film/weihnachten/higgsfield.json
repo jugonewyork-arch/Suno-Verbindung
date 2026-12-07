@@ -123,7 +123,12 @@
       "job_id": "dc2f4fd2-d60c-44e4-b686-52de757359b2",
       "sprache": "en",
       "hinweis": "Hände ans Glas, nur Jonas/Jana/Papa am Fenster, ohne Jackie",
-      "ergebnis": "passt: Hände am Glas, Papa nur einmal; im Schnitt mit Lachern (clip04_v2_ton), Cashback bezahlt"
+      "ergebnis": "verworfen: Fenster offen, Hände am Glas, Personen wechseln"
+    },
+    "clip04_v3": {
+      "job_id": "60bd8e88-a4bf-41ae-a3e6-3bdb87f6b3e3",
+      "sprache": "en",
+      "hinweis": "Fenster zu, Kamera von draußen, Personen kommen dazu und bleiben"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

@@ -66,11 +66,12 @@ Location: the living room {set_wohnzimmer} in the afternoon; the space under the
 22-30s: {M} whistles loudly with two fingers, everyone freezes. {M}: "Enough! Nobody leaves this house until we sort this out." {JA} stands at the window staring outside: "Um... Mom?"
 """),
     (4, "The suspect", ["set_wohnzimmer", "set_haus_garten", "prop_sack"], """
-Locations: inside the living room {set_wohnzimmer} at the window, looking out onto the snowy garden {set_haus_garten}. Inside are only {JA}, {JO}, {P}, {O} and {M}; every person appears exactly once in every shot, no duplicates, no look-alikes. {E} is outside carrying the red sack {prop_sack}.
-0-6s: Medium shot from inside: {JA} stands at the window with both palms flat on the glass, her face a hand's width away from the pane, not touching it; her breath fogs a small spot on the glass while she squints outside. Reverse shot into the snowy garden.
-6-14s: {E}, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack {prop_sack} over his shoulder, glances around cautiously and walks on.
-14-22s: Shot from outside through the window: only three people stand side by side in one row at the window, {JO} on the left, {JA} in the middle, {P} on the right, nobody else. {JO}: "He's got our presents!" {P}, wide-eyed: "He's huge."
-22-30s: {JA} turns around and pulls on her red beanie with a detective look: "Then we need a plan." Behind her {O} tiptoes toward the sofa: "I've got a plan: nap time." {M} walks in and pulls him back by the ear. Exactly five people in this shot: {JA}, {JO}, {P}, {O} and {M}, each once.
+Locations: the living room {set_wohnzimmer} and the snowy garden {set_haus_garten} outside its large window. The window is CLOSED the whole time: one solid pane of glass, it never opens. Nobody touches the glass, hands stay away from the window, the glass never fogs up. Every window shot is filmed from outside in the garden, looking through the closed glass at the faces inside. Family members only ever join and then stay at the window; nobody leaves the row for good, nobody is replaced, nobody appears twice. {E} is outside in the garden carrying the red sack {prop_sack}.
+0-5s: From outside through the closed window: {JA} stands alone behind the glass, arms at her sides, staring out suspiciously.
+5-11s: Reverse shot into the garden: {E}, a giant Santa with a blond braided beard, trudges through the snow carrying the bulging red sack {prop_sack} over his shoulder, glances around cautiously and walks on.
+11-17s: From outside through the closed window: {JO} steps in on the left of {JA}, {P} steps in on her right; now three people stand side by side behind the glass. {JO}: "He's got our presents!" {P}, wide-eyed: "He's huge."
+17-23s: Same shot: {O} steps in on the right of {P}, then {M} on the right of {O}; now exactly five people in one row, left to right: {JO}, {JA}, {P}, {O}, {M}. {JA} pulls a red beanie onto her head with a detective look: "Then we need a plan."
+23-30s: Same shot, all five stay in the row. {O}: "I've got a plan: nap time." He turns and tiptoes away into the room; {M} reaches over, grabs him by the ear and pulls him straight back into his place between {P} and {M}. All five stand in the row at the closed window again.
 """),
     (5, "The trap", ["set_haus_garten"], """
 Location: the snowy front garden {set_haus_garten}. Only {P}, {JO}, {JA} and {JK} appear.

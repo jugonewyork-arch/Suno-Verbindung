@@ -153,7 +153,12 @@
       "job_id": "435841df-76b7-4fce-8f0e-d8ca36fea6aa",
       "sprache": "en",
       "hinweis": "drei Kinder, Erik geht weg, alle verstecken sich, er schaut links/rechts und geht weiter",
-      "ergebnis": "drei Kinder, Erik geht weg, Verstecken, Erik schaut sich um (klein im Bild) und geht weiter; Papa/Opa laufen bei 15-21 s auf die Kamera zu; im Schnitt (clip06_v2_ton), Cashback bezahlt"
+      "ergebnis": "Falsche Richtung: Familie und Erik laufen gegeneinander – neu als clip06_v3"
+    },
+    "clip06_v3": {
+      "job_id": "2a1bf83d-3524-4c6c-9604-5a708ab7d674",
+      "sprache": "en",
+      "inhalt": "Alle fünf über der Hecke, Kamera vor Erik, Familie schleicht hinter ihm, Verstecke Auto/Gartenzaun/Hecke/Laterne, Erik schaut links-rechts-hinten"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

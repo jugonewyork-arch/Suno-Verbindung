@@ -1,0 +1,72 @@
+[
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, deep blue night sky full of golden sparkles and stars, soft snowflakes, magical glow in the center, empty space in the middle, no text",
+  "out": "logo_bg_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, deep blue night sky full of golden sparkles and stars, soft snowflakes, magical glow in the center, empty space in the middle, no text",
+  "out": "logo_bg_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, cozy snowy family house at christmas eve, warm glowing windows, fairy lights, snow falling",
+  "out": "haus_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, cozy snowy family house at christmas eve, warm glowing windows, fairy lights, snow falling",
+  "out": "haus_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, big pile of colorful wrapped christmas presents with red and gold ribbons under a decorated christmas tree, fireplace, living room",
+  "out": "geschenke_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, big pile of colorful wrapped christmas presents with red and gold ribbons under a decorated christmas tree, fireplace, living room",
+  "out": "geschenke_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a bulging red santa sack lying in deep snow in a garden at dusk, large boot footprints leading away, snow falling, mysterious",
+  "out": "sack_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a bulging red santa sack lying in deep snow in a garden at dusk, large boot footprints leading away, snow falling, mysterious",
+  "out": "sack_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, silhouettes of a family of seven seen from behind standing in snow in front of a glowing house at night, father mother grandfather three children and a young woman, pointing at footprints in the snow",
+  "out": "familie_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, silhouettes of a family of seven seen from behind standing in snow in front of a glowing house at night, father mother grandfather three children and a young woman, pointing at footprints in the snow",
+  "out": "familie_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, wide panorama of a snowy little german town at night with christmas market lights, starry sky, large empty sky area at the top for a title, no text",
+  "out": "titel_bg_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, wide panorama of a snowy little german town at night with christmas market lights, starry sky, large empty sky area at the top for a title, no text",
+  "out": "titel_bg_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, cozy house at night covered in snow, fairy lights on the roof, family waving with sparklers in the garden, neighbor in santa suit, stars, snow falling",
+  "out": "schluss_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, cozy house at night covered in snow, fairy lights on the roof, family waving with sparklers in the garden, neighbor in santa suit, stars, snow falling",
+  "out": "schluss_23.png",
+  "seed": 23
+ }
+]

@@ -1,0 +1,82 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 854
+PlayResY: 480
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Fredoka SemiBold,25,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,2.2,1,2,40,40,22,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:35.20,0:00:40.08,Default,,0,0,0,,Dieses Jahr haben wir den schönsten Baum der ganzen Straße!
+Dialogue: 0,0:00:41.62,0:00:44.13,Default,,0,0,0,,Schatz, die Leiter wackelt.
+Dialogue: 0,0:00:44.18,0:00:46.18,Default,,0,0,0,,Die Leiter wackelt nie.
+Dialogue: 0,0:00:51.36,0:00:52.82,Default,,0,0,0,,Siehst du?
+Dialogue: 0,0:00:56.14,0:00:57.98,Default,,0,0,0,,Er leuchtet.
+Dialogue: 0,0:01:01.14,0:01:03.03,Default,,0,0,0,,Wie viel Zucker?
+Dialogue: 0,0:01:03.08,0:01:06.30,Default,,0,0,0,,Eine Tasse. Nicht Opas Tasse.
+Dialogue: 0,0:01:12.02,0:01:16.06,Default,,0,0,0,,Lasst mal den Experten ran.
+Dialogue: 0,0:01:24.12,0:01:25.43,Default,,0,0,0,,Experte.
+Dialogue: 0,0:01:25.48,0:01:30.42,Default,,0,0,0,,Schnee zu Weihnachten. Gern geschehen.
+Dialogue: 0,0:01:34.14,0:01:37.08,Default,,0,0,0,,Die Geschenke ... sind weg!
+Dialogue: 0,0:01:37.94,0:01:40.40,Default,,0,0,0,,Alle herkommen! Schnell!
+Dialogue: 0,0:01:46.20,0:01:47.90,Default,,0,0,0,,Opa!
+Dialogue: 0,0:01:48.38,0:01:49.29,Default,,0,0,0,,Jonas!
+Dialogue: 0,0:01:49.34,0:01:50.64,Default,,0,0,0,,Papa!
+Dialogue: 0,0:01:52.38,0:01:54.08,Default,,0,0,0,,Schluss jetzt!
+Dialogue: 0,0:01:54.28,0:01:57.26,Default,,0,0,0,,Keiner verlässt das Haus, bis das geklärt ist!
+Dialogue: 0,0:01:58.02,0:02:00.42,Default,,0,0,0,,Ähm ... Mama?
+Dialogue: 0,0:02:12.97,0:02:15.26,Default,,0,0,0,,Er hat unsere Geschenke!
+Dialogue: 0,0:02:15.31,0:02:16.99,Default,,0,0,0,,Der ist riesig.
+Dialogue: 0,0:02:21.01,0:02:22.68,Default,,0,0,0,,Dann brauchen wir einen Plan.
+Dialogue: 0,0:02:22.73,0:02:25.93,Default,,0,0,0,,Ich hab einen Plan: Mittagsschlaf.
+Dialogue: 0,0:02:35.49,0:02:38.67,Default,,0,0,0,,Wenn er zurückkommt, schnappen wir ihn!
+Dialogue: 0,0:02:42.39,0:02:43.97,Default,,0,0,0,,Da kommt jemand!
+Dialogue: 0,0:02:55.37,0:02:57.10,Default,,0,0,0,,Falscher Weihnachtsmann!
+Dialogue: 0,0:02:57.15,0:03:00.39,Default,,0,0,0,,Ich wollte nur den Müll rausbringen.
+Dialogue: 0,0:03:03.45,0:03:06.51,Default,,0,0,0,,Er geht zum Weihnachtsmarkt!
+Dialogue: 0,0:03:13.69,0:03:16.72,Default,,0,0,0,,Früher hab ich Hasen gefangen!
+Dialogue: 0,0:03:16.77,0:03:18.46,Default,,0,0,0,,Opa, du hattest nie Hasen.
+Dialogue: 0,0:03:18.51,0:03:20.85,Default,,0,0,0,,Eben. Die waren zu schnell.
+Dialogue: 0,0:03:41.82,0:03:43.65,Default,,0,0,0,,Wo ist er hin?
+Dialogue: 0,0:03:43.70,0:03:47.86,Default,,0,0,0,,Ein Weihnachtsmann auf dem Weihnachtsmarkt. Tolles Versteck.
+Dialogue: 0,0:03:53.74,0:03:55.64,Default,,0,0,0,,Steht dir.
+Dialogue: 0,0:03:56.24,0:03:59.30,Default,,0,0,0,,Ich hab ihn! Er geht zum Rodelberg!
+Dialogue: 0,0:04:02.02,0:04:04.58,Default,,0,0,0,,Kinder ... wartet ...
+Dialogue: 0,0:04:08.17,0:04:10.67,Default,,0,0,0,,Alle auf den Schlitten!
+Dialogue: 0,0:04:14.15,0:04:16.71,Default,,0,0,0,,Wartet auf miiich!
+Dialogue: 0,0:04:23.97,0:04:26.76,Default,,0,0,0,,Links! Links!
+Dialogue: 0,0:04:26.81,0:04:28.45,Default,,0,0,0,,Welches Links?!
+Dialogue: 0,0:04:33.65,0:04:34.95,Default,,0,0,0,,Nochmal!
+Dialogue: 0,0:04:37.53,0:04:40.53,Default,,0,0,0,,Halt! Keine Bewegung!
+Dialogue: 0,0:04:43.05,0:04:46.95,Default,,0,0,0,,Gib sofort unsere Geschenke zurück!
+Dialogue: 0,0:04:50.87,0:04:54.67,Default,,0,0,0,,Das sind Spenden. Für das Kinderheim.
+Dialogue: 0,0:04:57.47,0:05:00.40,Default,,0,0,0,,Oh nein ... das tut uns so leid.
+Dialogue: 0,0:05:00.45,0:05:02.73,Default,,0,0,0,,Und wo sind dann unsere?
+Dialogue: 0,0:05:03.29,0:05:04.59,Default,,0,0,0,,... Oh.
+Dialogue: 0,0:05:07.79,0:05:10.51,Default,,0,0,0,,Opa. Was weißt du?
+Dialogue: 0,0:05:14.33,0:05:18.04,Default,,0,0,0,,Ich hab sie gestern versteckt. Damit keiner spickt.
+Dialogue: 0,0:05:18.09,0:05:19.39,Default,,0,0,0,,Jonas!
+Dialogue: 0,0:05:21.05,0:05:22.57,Default,,0,0,0,,Ich spicke nie!
+Dialogue: 0,0:05:23.65,0:05:26.17,Default,,0,0,0,,Und dann ... hab ich's vergessen.
+Dialogue: 0,0:05:27.17,0:05:28.89,Default,,0,0,0,,Gefunden!
+Dialogue: 0,0:05:36.47,0:05:38.81,Default,,0,0,0,,Wir möchten uns entschuldigen.
+Dialogue: 0,0:05:39.67,0:05:45.23,Default,,0,0,0,,Ich bin Erik, euer neuer Nachbar. Und ich hab euch gesehen. Hinter der Laterne.
+Dialogue: 0,0:05:51.09,0:05:54.25,Default,,0,0,0,,Möchtest du heute Abend zum Essen kommen?
+Dialogue: 0,0:05:54.65,0:05:56.56,Default,,0,0,0,,Gern. Ich bring den Nachtisch mit.
+Dialogue: 0,0:05:56.61,0:05:58.73,Default,,0,0,0,,Einen großen!
+Dialogue: 0,0:05:58.78,0:06:02.95,Default,,0,0,0,,Für unseren Gast: das hellste Haus der Straße!
+Dialogue: 0,0:06:03.00,0:06:07.30,Default,,0,0,0,,Komm sofort da runter!
+Dialogue: 0,0:06:20.72,0:06:23.06,Default,,0,0,0,,Oh ... danke.
+Dialogue: 0,0:06:25.38,0:06:27.25,Default,,0,0,0,,Ich hatte alles im Griff.
+Dialogue: 0,0:06:27.30,0:06:28.92,Default,,0,0,0,,Merkt man.
+Dialogue: 0,0:06:41.60,0:06:43.00,Default,,0,0,0,,Na gut.
+Dialogue: 0,0:06:49.20,0:06:51.28,Default,,0,0,0,,Er darf bleiben.
+Dialogue: 0,0:06:54.95,0:06:56.21,Default,,0,0,0,,Ein Wecker?
+Dialogue: 0,0:06:56.26,0:06:58.04,Default,,0,0,0,,Damit du's nicht vergisst.
+Dialogue: 0,0:07:05.18,0:07:07.96,Default,,0,0,0,,Das war das schönste Weihnachten überhaupt.
+Dialogue: 0,0:07:08.44,0:07:12.10,Default,,0,0,0,,Und nächstes Jahr schmück ich den Baum ganz allein ...
+Dialogue: 0,0:07:12.40,0:07:13.70,Default,,0,0,0,,NEIN!
+Dialogue: 0,0:07:18.10,0:07:20.32,Default,,0,0,0,,Wo hab ich meine Brille hingelegt?

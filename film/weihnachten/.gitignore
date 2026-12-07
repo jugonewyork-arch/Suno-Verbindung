@@ -4,3 +4,4 @@ clips/
 schnitt/*.mp4
 musik/
 geraeusche/
+__pycache__/

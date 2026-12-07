@@ -6,8 +6,8 @@
   },
   "medien": {
     "figur_papa": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
-    "figur_mama": "44c8b2e5-8493-4c28-a059-122d0e27148e",
-    "figur_jonas": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+    "figur_mama": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+    "figur_jonas": "44c8b2e5-8493-4c28-a059-122d0e27148e",
     "figur_jana": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
     "figur_jackie": "cd66d241-55ae-450e-baa9-ec676184ea0f",
     "figur_opa": "234a7481-2e3e-42ed-8bce-29205259c509",
@@ -100,5 +100,6 @@
       "job_id": "5273a34b-e2b8-432a-b593-935381aac7ba",
       "sprache": "en"
     }
-  }
+  },
+  "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert."
 }

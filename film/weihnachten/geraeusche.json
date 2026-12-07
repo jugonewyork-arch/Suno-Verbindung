@@ -1,8 +1,77 @@
 {
   "quelle": "Epidemic Sound über Higgsfield (download_sound_effect, je Video ein Download)",
   "clip01": [
-    {"datei": "lachen_gross.mp3", "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4", "titel": "Crowds, Laughter, Audience, Large, Studio", "ab_s": 21.0, "laenge_s": 3.0, "pegel_db": -2},
-    {"datei": "lachen_klein.mp3", "id": "epidemic_sound:2bf6d556-243d-456a-b785-45bc651aa17f", "titel": "Crowds, Laughter, Crowd Laughs, Small Medium Group 05", "ab_s": 26.1, "laenge_s": 3.9, "pegel_db": -4}
+    {
+      "datei": "lachen_gross.mp3",
+      "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
+      "titel": "Crowds, Laughter, Audience, Large, Studio",
+      "ab_s": 21.0,
+      "laenge_s": 3.0,
+      "pegel_db": -2
+    },
+    {
+      "datei": "lachen_klein.mp3",
+      "id": "epidemic_sound:2bf6d556-243d-456a-b785-45bc651aa17f",
+      "titel": "Crowds, Laughter, Crowd Laughs, Small Medium Group 05",
+      "ab_s": 26.1,
+      "laenge_s": 3.9,
+      "pegel_db": -4
+    }
   ],
-  "untermalung_clip01": "Hintergrund-Stem (Demucs, ohne Sprache) aus clip01_v1, +14 dB (clip01_v5), mit Limiter, unter Sprach-Stem von clip01_v2"
+  "untermalung_clip01": "Hintergrund-Stem (Demucs, ohne Sprache) aus clip01_v1, +14 dB (clip01_v5), mit Limiter, unter Sprach-Stem von clip01_v2",
+  "clip02": [
+    {
+      "datei": "clip02/schleichen.mp3",
+      "id": "epidemic_sound:e93f7f22-07aa-4178-9370-a26b78cad09d",
+      "titel": "Cartoon, Musical, Violin, Pizzicato, Sneaky",
+      "ab_s": 6.0,
+      "pegel_db": -1,
+      "wozu": "Opa schleicht zu den Keksen"
+    },
+    {
+      "datei": "clip02/lachen_klein.mp3",
+      "id": "epidemic_sound:c1f8a79e-e378-4ea9-b069-82addca4f430",
+      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 01",
+      "ab_s": 10.0,
+      "laenge_s": 3.35,
+      "pegel_db": -4,
+      "wozu": "Hamsterbacken"
+    },
+    {
+      "datei": "clip02/aufsteigen.mp3",
+      "id": "epidemic_sound:9c18069b-5033-4732-be36-b2c7233897c6",
+      "titel": "Cartoon, Musical, Ascend Then Descend, Pizzicato Strings, Tuba, Xylophone",
+      "ab_s": 14.8,
+      "laenge_s": 3.8,
+      "pegel_db": -13,
+      "wozu": "Mixer auf voller Stufe"
+    },
+    {
+      "datei": "clip02/trompete.mp3",
+      "id": "epidemic_sound:94a97ead-b030-4986-92a7-fca4642a0b97",
+      "titel": "Cartoon, Musical, Fail, Trumpet",
+      "ab_s": 19.6,
+      "pegel_db": -6,
+      "wozu": "Mehlwolke"
+    },
+    {
+      "datei": "clip02/lachen_gross.mp3",
+      "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
+      "titel": "Crowds, Laughter, Audience, Large, Studio",
+      "ab_s": 22.0,
+      "laenge_s": 2.7,
+      "pegel_db": -4,
+      "wozu": "alle weiß wie Schneemänner"
+    },
+    {
+      "datei": "clip02/lachen_applaus.mp3",
+      "id": "epidemic_sound:bd074609-9d20-4069-a346-8daf51382c3e",
+      "titel": "Crowds, Laughter, Applause, Large Audience, Short",
+      "ab_s": 28.9,
+      "laenge_s": 1.1,
+      "pegel_db": 2,
+      "wozu": "nach \"You're welcome.\""
+    }
+  ],
+  "mischung_clip02": "Originalton clip02_v1 + Effekte, alimiter, loudnorm -16 LUFS -> clips/clip02_v2_ton.mp4"
 }

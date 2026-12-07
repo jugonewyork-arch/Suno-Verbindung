@@ -1,0 +1,94 @@
+{
+  "hinweis": "Referenzbilder in 16:9, fotorealistisch, ohne Personen (außer dem Kostümblatt), ohne Text und Logos. Sie legen Schauplätze und Gegenstände für alle Clips fest.",
+  "figuren": {
+    "figur_papa": "Upload: Mann im schwarzen Trainingsanzug",
+    "figur_mama": "Upload: Frau mit geblümtem Oberteil",
+    "figur_jonas": "Upload: Kind im roten Trainingsanzug",
+    "figur_jana": "Upload: Mädchen im grauen Anzug, ca. 11 J.",
+    "figur_jackie": "Upload: junge Frau im grauen Anzug",
+    "figur_opa": "Upload: älterer Mann im blauen Anzug",
+    "figur_erik": "Upload: Mann mit blondem Zopfbart im braunen Anzug (Vorlage für das Kostümblatt)"
+  },
+  "bilder": [
+    {
+      "id": "figur_erik_kostuem",
+      "vorlage": "figur_erik",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Character reference sheet of the exact same man from the reference image (same face, blond undercut hair, blond full beard with the long single braid tied with a leather band, very large muscular build), now wearing a classic red Santa Claus suit with white fur trim, wide black belt, black boots, no hat. Layout on plain light grey studio background: front full body, side full body, back full body, and a close-up portrait. Photorealistic, soft even studio light, no text, no logos."
+    },
+    {
+      "id": "set_wohnzimmer",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Empty cozy German family living room on Christmas Eve, photorealistic film still: tall decorated Christmas tree with red and gold baubles and warm string lights, brick fireplace with stockings, beige sofa with knitted blankets, wooden floor with rug, large window showing a snowy garden, warm daylight. No people, no text."
+    },
+    {
+      "id": "set_kueche",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Empty bright family kitchen in a German house at Christmas, photorealistic film still: wooden table with cookie dough, rolling pin, star cookie cutters, baking tray with cookies, flour bag, white hand mixer in a bowl, window with snow outside, Advent wreath with candles. No people, no text."
+    },
+    {
+      "id": "set_haus_garten",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Detached two-story German family house with a dark tiled pitched roof and a white facade, seen from the snowy front garden, photorealistic film still: deep snow, two small fir trees, a snowman with a carrot nose, a wooden front door with a wreath, rain gutter along the roof, a quiet snowy street and a neighbor's house across the street. Overcast winter daylight. No people, no text."
+    },
+    {
+      "id": "set_strasse",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Quiet snowy residential street in a small German town at late afternoon, photorealistic film still: old-fashioned street lanterns already glowing, trimmed hedges, parked cars covered in snow, and at the far end of the street the warm glow of a Christmas market. No people, no text."
+    },
+    {
+      "id": "set_weihnachtsmarkt",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Traditional German Christmas market at dusk, photorealistic film still: wooden stalls with string lights, a gingerbread stall hung with large decorated gingerbread hearts, mulled wine stand, a big Christmas tree, a cobblestone square with a shiny patch of ice, light snow. Wide shot, crowd blurred in the background, no readable text."
+    },
+    {
+      "id": "set_rodelhuegel",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Wide snowy sledding hill at the edge of a small town, photorealistic film still: a long slope with bumps, groups of fir trees along the run, a big snowdrift at the bottom, overcast bright winter daylight. No people, no text."
+    },
+    {
+      "id": "set_hinterhof_scheune",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Snowy backyard of an old dark wooden barn, photorealistic film still: big barn doors, warm string lights along the roof edge, wooden barrels and a stack of firewood to hide behind, a lantern by the door, late afternoon blue hour. No people, no text."
+    },
+    {
+      "id": "set_keller",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Old family house basement, photorealistic film still: steep wooden staircase coming down from a door, wooden storage shelves with boxes and jars, one shelf covered with a grey tarp, a single bare bulb plus flashlight beam, dusty and cozy. No people, no text."
+    },
+    {
+      "id": "set_esszimmer",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Festive dining room on Christmas evening, photorealistic film still: long wooden table set for seven with white tablecloth, red napkins, candles and fir branches, an empty silver platter in the middle, and in the background through an open door the decorated Christmas tree with a pile of wrapped gifts underneath. Warm candlelight. No people, no text."
+    },
+    {
+      "id": "prop_geschenke",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Product shot of a pile of about twelve Christmas gifts on a plain light background: wrapping paper only in two patterns, dark green with small gold stars and red with white snowflakes, gold satin ribbons with bows, one large box, several medium boxes, one long thin package. Photorealistic, no text."
+    },
+    {
+      "id": "prop_sack",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Product shot of a large bulging red velvet Santa sack tied at the top with a thick golden rope, slightly worn, on a plain light background. Photorealistic, no text, no logos."
+    },
+    {
+      "id": "prop_schlitten",
+      "seitenverhaeltnis": "16:9",
+      "prompt": "Product shot of a classic wooden Alpine sled for two riders, natural wood with dark red metal runners and a long red tow rope, on a plain light background. Photorealistic, no text."
+    }
+  ],
+  "stimmen": [
+    { "id": "stimme_papa", "beschreibung": "Deutscher Mann, Mitte 40, warmer Bariton, gutmütig, etwas zu selbstsicher, leicht komisch", "probetext": "Dieses Jahr haben wir den schönsten Baum der ganzen Straße! Die Leiter wackelt nie. Ich hatte alles im Griff." },
+    { "id": "stimme_mama", "beschreibung": "Deutsche Frau, Mitte 30, warme klare Stimme, resolut, trockener Humor", "probetext": "Schatz, die Leiter wackelt. Schluss! Niemand geht hier raus, bevor das geklärt ist." },
+    { "id": "stimme_jonas", "beschreibung": "Deutsches Kind, ca. 8 Jahre, helle Stimme, frech und schnell", "probetext": "Ich will nur mal fühlen, nicht gucken! Der hat unsere Geschenke! Ich hab gewonnen." },
+    { "id": "stimme_jana", "beschreibung": "Deutsches Mädchen, ca. 11 Jahre, helle klare Stimme, klug, entschlossen", "probetext": "Die Geschenke sind weg! Dann brauchen wir einen Plan. Das war das beste Weihnachten überhaupt." },
+    { "id": "stimme_jackie", "beschreibung": "Junge deutsche Frau, ca. 18 Jahre, cool, ironisch, trocken", "probetext": "Wie viel Zucker? Fachmann. Okay. Der darf bleiben." },
+    { "id": "stimme_opa", "beschreibung": "Deutscher Mann, ca. 70 Jahre, brummiger älterer Bariton, verschmitzt, etwas heiser", "probetext": "Lasst mal den Fachmann ran. Früher hab ich Hasen gefangen. Und dann hab ich's vergessen." },
+    { "id": "stimme_erik", "beschreibung": "Deutscher Mann, ca. 45 Jahre, sehr tiefe, ruhige, warme Bassstimme", "probetext": "Das sind Spenden. Für die Kinder im Heim. Ich bin Erik, der neue Nachbar." }
+  ],
+  "musik": [
+    { "id": "A", "titel": "Weihnachtsthema", "stil": "instrumental, warm orchestral Christmas film score, celesta, sleigh bells, soft strings, glockenspiel, gentle and heartwarming, 80 bpm", "laenge": "ca. 2:30" },
+    { "id": "B", "titel": "Stummfilm-Klavier", "stil": "instrumental, playful silent-film ragtime piano, honky-tonk, comedic stops and slides, light Christmas bells, 120 bpm", "laenge": "ca. 2:30" },
+    { "id": "C", "titel": "Verfolgungsjagd", "stil": "instrumental, fast comedic chase music, pizzicato strings, sleigh bells, brass stabs, tuba, Christmas caper, 150 bpm", "laenge": "ca. 2:00" }
+  ]
+}

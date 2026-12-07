@@ -1,0 +1,117 @@
+{
+  "titel": "Die Geschenke-Jagd",
+  "modell": "seedance_2_5",
+  "einstellungen": {
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true
+  },
+  "medien_reihenfolge": {
+    "hinweis": "image_references immer in dieser Reihenfolge: 7 Figuren, dann die Referenzen des Clips. audio_references immer alle 7 Stimmen.",
+    "figuren": ["figur_papa", "figur_mama", "figur_jonas", "figur_jana", "figur_jackie", "figur_opa", "figur_erik_kostuem"],
+    "stimmen": ["stimme_papa", "stimme_mama", "stimme_jonas", "stimme_jana", "stimme_jackie", "stimme_opa", "stimme_erik"]
+  },
+  "stil": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa, @image2 Mama, @image3 Jonas (child in red tracksuit), @image4 Jana (girl, about 11, grey tracksuit), @image5 Jackie (older sister, grey tracksuit), @image6 Opa (grandfather, about 70, blue suit), @image7 Erik (giant man with blond braided beard in a red Santa suit). Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. Voices: @image1 speaks with the voice of @audio1, @image2 with @audio2, @image3 with @audio3, @image4 with @audio4, @image5 with @audio5, @image6 with @audio6, @image7 with @audio7. All dialogue is spoken in German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.",
+  "clips": [
+    {
+      "nr": 1,
+      "titel": "Die Leiter wackelt nie",
+      "musik": "A",
+      "referenzen": ["set_wohnzimmer", "prop_geschenke"],
+      "prompt": "Location: the living room @image8 on Christmas Eve morning; the gift pile @image9 lies under the tree. Only @image1 and @image2 appear.\n0-4s: Wide establishing shot of the cozy living room, snow outside the window, crackling fireplace, gift pile under the tree.\n4-10s: @image1 stands on a wobbly wooden stepladder, a string of lights around his neck, placing the star on top of the tree. @image1 says proudly: „Dieses Jahr haben wir den schönsten Baum der ganzen Straße!“\n10-16s: @image2 enters holding a coffee mug and stops. @image2: „Schatz, die Leiter wackelt.“ @image1, without looking: „Die Leiter wackelt nie.“\n16-24s: The ladder wobbles; @image1 windmills his arms like Charlie Chaplin and topples in slow motion head-first into the tree; the tree sways but stays upright, ornaments jingle.\n24-30s: Close-up: @image1 hangs upside down tangled in the light string, the lights switch on and he blinks in colors. @image1: „Siehst du? Leuchtet.“ @image2 sighs and calmly sips her coffee."
+    },
+    {
+      "nr": 2,
+      "titel": "Lasst mal den Fachmann ran",
+      "musik": "B",
+      "referenzen": ["set_kueche"],
+      "prompt": "Location: the kitchen @image8, flour everywhere. Only @image2, @image5 and @image6 appear.\n0-6s: @image2 and @image5 knead cookie dough at the table. @image5: „Wie viel Zucker?“ @image2: „Eine Tasse. Nicht Opas Tasse.“\n6-12s: @image6 sneaks behind them and stuffs cookies from the baking tray into his mouth; @image5 turns around, @image6 freezes with hamster cheeks and whistles innocently, crumbs flying.\n12-20s: @image6 grabs the hand mixer: „Lasst mal den Fachmann ran.“ He switches it to full speed, the mixer jumps out of the bowl and a huge flour cloud explodes.\n20-30s: Silence. All three stand completely white with flour like snowmen. @image5, deadpan: „Fachmann.“ @image6 coughs out a puff of flour: „Schnee zu Weihnachten. Bitte sehr.“"
+    },
+    {
+      "nr": 3,
+      "titel": "Die Geschenke sind weg!",
+      "musik": "B",
+      "referenzen": ["set_wohnzimmer"],
+      "prompt": "Location: the living room @image8 in the afternoon; the space under the tree is empty. @image1 to @image6 appear, @image7 does not.\n0-6s: @image3 and @image4 rush in with snow on their socks and run to the tree. @image3: „Ich will nur mal fühlen, nicht gucken!“\n6-12s: They skid to a halt: nothing under the tree. Fast push-in on the empty spot. @image4, shocked: „Die Geschenke … sind weg!“\n12-22s: Everyone storms in: @image1 still wrapped in the light string, @image2, @image5 and @image6 covered in white flour. Comic chaos: @image1 points at @image6: „Opa!“ @image6 points at @image3: „Jonas!“ @image3 points at @image1: „Papa!“ They spin in a circle of pointing fingers.\n22-30s: @image2 whistles loudly with two fingers, everyone freezes. @image2: „Schluss! Niemand geht hier raus, bevor das geklärt ist.“ @image4 stands at the window staring outside: „Ähm … Mama?“"
+    },
+    {
+      "nr": 4,
+      "titel": "Der Verdächtige",
+      "musik": "C",
+      "referenzen": ["set_wohnzimmer", "set_haus_garten", "prop_sack"],
+      "prompt": "Locations: inside the living room @image8 at the window, looking out onto the snowy garden @image9. @image1 to @image6 inside, @image7 outside carrying the red sack @image10.\n0-6s: @image4 presses her face against the window, the glass fogs up. Reverse shot into the snowy garden.\n6-14s: @image7, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack @image10 over his shoulder, glances around cautiously and walks on.\n14-22s: The whole family crowds at the window, heads stacked on top of each other like a totem pole. @image3: „Der hat unsere Geschenke!“ @image1: „Der ist ja riesig.“\n22-30s: @image4 pulls on her beanie with a detective look: „Dann brauchen wir einen Plan.“ @image6 tries to sneak to the sofa: „Ich hab einen Plan: Mittagsschlaf.“ @image2 pulls him back by the ear."
+    },
+    {
+      "nr": 5,
+      "titel": "Die Falle",
+      "musik": "B",
+      "referenzen": ["set_haus_garten"],
+      "prompt": "Location: the snowy front garden @image8. Only @image1, @image3, @image4 and @image5 appear.\n0-8s: Fast montage: @image3 ties a rope between two trees, @image4 balances a metal bucket above the front door, @image5 loads a wooden snowball catapult. @image4: „Wenn er zurückkommt, schnappen wir ihn!“\n8-14s: The three kids duck behind a snowman. The front door creaks. @image5 whispers: „Da kommt jemand!“\n14-24s: @image1 walks out whistling with a trash bag. Clang: the bucket drops over his head; blind, he trips over the rope, the catapult fires and a snowball hits him; he falls flat on his back into the snow.\n24-30s: @image1 lies with the bucket on his head, arms spread like a snow angel. The kids peek out. @image3: „Falscher Weihnachtsmann.“ @image1, muffled under the bucket: „Ich wollte nur den Müll rausbringen.“"
+    },
+    {
+      "nr": 6,
+      "titel": "Die Verfolgung beginnt",
+      "musik": "C",
+      "referenzen": ["set_strasse", "prop_sack"],
+      "prompt": "Location: snowy residential street with lanterns @image8, the glow of a Christmas market in the distance. @image7 carries the red sack @image9. @image1, @image3, @image4, @image5 and @image6 appear; @image6 wears a scarf over his blue suit.\n0-8s: @image7 trudges down the street with the sack. The kids peek out from behind a hedge. @image4: „Er geht zum Weihnachtsmarkt!“\n8-16s: The kids tiptoe from lamppost to lamppost; @image3 hides behind a lamppost far too thin to hide anyone.\n16-24s: Behind them @image1, with a red bucket mark on his forehead, and @image6 puff along. @image6: „Früher hab ich Hasen gefangen!“ @image1: „Opa, du hattest nie Hasen.“ @image6: „Eben. Die waren zu schnell.“\n24-30s: @image7 stops and turns around; everyone freezes in silly poses, @image6 like a statue, @image1 crouching like a garden gnome. @image7 shrugs and walks on. A crow caws."
+    },
+    {
+      "nr": 7,
+      "titel": "Chaos auf dem Weihnachtsmarkt",
+      "musik": "C",
+      "referenzen": ["set_weihnachtsmarkt", "prop_sack"],
+      "prompt": "Location: busy Christmas market with wooden stalls and string lights @image8. @image7 with the red sack @image9 disappears into the crowd. @image1, @image4 and @image6 appear.\n0-6s: Crowded market; @image7 vanishes into the crowd with the sack.\n6-16s: @image1 and @image6 carry a long wooden plank together between the stalls. Classic slapstick: @image6 turns, the plank swings, @image1 ducks; @image1 turns, the plank knocks off @image6's hat; both turn at once and the plank spins like a propeller. @image1: „Opa, nach links!“ @image6: „Welches Links?“\n16-24s: @image1 steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck.\n24-30s: @image6 puts down the plank and looks him over: „Steht dir.“ @image4 runs in and points excitedly toward a hill: „Da! Er will zum Rodelberg!“"
+    },
+    {
+      "nr": 8,
+      "titel": "Schlittenjagd",
+      "musik": "C",
+      "referenzen": ["set_rodelhuegel", "prop_schlitten", "prop_sack"],
+      "prompt": "Location: snowy sledding hill with fir trees @image8. Wooden sled @image9. @image3, @image4 and @image5 appear; @image7 with the red sack @image10 only far away below.\n0-6s: On the hilltop: far below, @image7 disappears between the fir trees with the sack. @image5: „Alle auf den Schlitten!“\n6-14s: @image5 and @image4 jump onto the wooden sled @image9; no room for @image3, who grabs the tow rope and is dragged behind on his belly like a penguin: „Wartet auf miiich!“\n14-24s: Wild action ride, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. @image4: „Links! Links!“ @image5: „Welches Links?!“\n24-30s: Hard stop in a snowdrift: @image5 and @image4 fly head-first into it, only their legs stick out. @image3 slides in slowly on his belly and stops right beside them: „Ich hab gewonnen.“"
+    },
+    {
+      "nr": 9,
+      "titel": "Erwischt!",
+      "musik": "A",
+      "referenzen": ["set_hinterhof_scheune", "prop_sack"],
+      "prompt": "Location: backyard with an old wooden barn and string lights @image8, late afternoon. All seven characters appear. Red sack @image9.\n0-6s: @image7 sets the sack down in front of the barn. The whole family jumps out from behind wooden barrels. @image1 shouts: „Halt! Keine Bewegung!“ His voice cracks.\n6-12s: @image7 turns around very calmly and raises one eyebrow. @image4: „Geben Sie sofort unsere Geschenke zurück!“\n12-20s: @image7 opens the sack: teddy bears, wooden toy cars and knitted hats, with a hand-written cardboard tag. @image7, deep and calm: „Das sind Spenden. Für die Kinder im Heim.“\n20-30s: The family looks at the ground, embarrassed; @image1 takes off his gingerbread heart. @image2: „Oh nein … Entschuldigung.“ @image3: „Und wo sind dann unsere?“ @image6 suddenly looks up, eyes wide with realization: „… Oh.“"
+    },
+    {
+      "nr": 10,
+      "titel": "Opas Versteck",
+      "musik": "B",
+      "referenzen": ["set_keller", "prop_geschenke"],
+      "prompt": "Location: basement with wooden shelves and a steep wooden staircase @image8, lit by a flashlight. The gift pile @image9. @image1 to @image6 appear, @image7 does not.\n0-6s: @image6 opens the creaking basement door, the family right behind him. @image2: „Opa. Was weißt du?“\n6-14s: @image6 pulls a tarp off a shelf: underneath lies the complete gift pile @image9. @image6: „Ich hab sie gestern versteckt. Damit keiner spickt. Jonas.“\n14-20s: @image3, outraged: „Ich spick doch nie!“ One gift has a torn corner; @image3 quickly hides a hand behind the back.\n20-30s: Everyone stares at @image6: „Und dann … hab ich's vergessen.“ @image1 slips on the top step and bumps down the whole staircase on his bottom, landing sitting right in front of the gifts: „Gefunden.“"
+    },
+    {
+      "nr": 11,
+      "titel": "Der neue Nachbar",
+      "musik": "A",
+      "referenzen": ["set_haus_garten"],
+      "prompt": "Location: the front door of the neighbor's house across the snowy street from @image8, dusk, warm light from the doorway. All seven characters appear.\n0-8s: The family stands at the door holding a plate of cookies and rings the bell. @image7 opens, his Santa jacket unbuttoned.\n8-18s: @image2 steps forward: „Wir möchten uns entschuldigen.“ @image7 laughs deeply: „Ich bin Erik, der neue Nachbar. Und ich hab euch gesehen. Hinter der Laterne.“ @image3 waves sheepishly.\n18-30s: @image1 hands over the plate; @image6 has secretly eaten almost all the cookies, only crumbs left. @image4: „Kommen Sie heute Abend zum Essen?“ @image7: „Gern. Ich bring den Nachtisch mit.“ @image6: „Einen großen!“"
+    },
+    {
+      "nr": 12,
+      "titel": "Das hellste Haus der Straße",
+      "musik": "B",
+      "referenzen": ["set_haus_garten"],
+      "prompt": "Location: the family house and snowy garden @image8 in the evening. Only @image1, @image2 and @image7 appear.\n0-8s: @image1 stands on the snowy roof holding a string of lights; @image2 in the garden below. @image1: „Für unseren Gast: das hellste Haus der Straße!“ @image2: „Komm sofort da runter!“\n8-18s: @image1 balances on the roof ridge like Charlie Chaplin, slips and catches the rain gutter; he hangs there, the lights switch on, and the gutter slowly bends down.\n18-24s: @image1 drops head-first into a big snow pile, only his legs stick out and kick.\n24-30s: @image7 walks over and pulls @image1 out by the boots like a turnip. @image1, face full of snow: „Danke. Ich hatte alles im Griff.“ @image7: „Sieht man.“"
+    },
+    {
+      "nr": 13,
+      "titel": "Die fliegende Gans",
+      "musik": "A",
+      "referenzen": ["set_esszimmer", "prop_geschenke"],
+      "prompt": "Location: festive dining room @image8 with candles; gift pile @image9 under the tree in the background. All seven characters sit at the table.\n0-8s: @image2 carries in a roast goose. Everyone: „Ohhh!“\n8-16s: @image1 tries to carve, the knife slips, the goose shoots off the plate and flies over the table in slow motion; @image6 ducks.\n16-22s: @image7 catches the goose with one hand without looking up and sets it back on the plate. @image5: „Okay. Der darf bleiben.“\n22-30s: Gift giving: @image3 tears open a detective kit, @image4 gets a magnifying glass, @image6 unwraps a big alarm clock. @image6: „Ein Wecker?“ @image2: „Gegen das Vergessen.“ Everyone laughs."
+    },
+    {
+      "nr": 14,
+      "titel": "Das beste Weihnachten",
+      "musik": "A",
+      "referenzen": ["set_haus_garten"],
+      "prompt": "Location: the family house and garden @image8 at night, gently falling snow, the light string hangs crookedly on the house. All seven characters appear holding sparklers.\n0-10s: Everyone stands together in the snowy garden with sparklers. @image4: „Das war das beste Weihnachten überhaupt.“\n10-20s: @image1 raises a finger: „Und nächstes Jahr mach ich den Baum ganz allein …“ Everyone at once: „NEIN!“ @image2 kisses @image1 on the cheek.\n20-30s: @image6 pats his pockets searching, his reading glasses sitting on his forehead: „Wo hab ich eigentlich meine Brille hingelegt?“ Everyone laughs. Final shot: the camera rises high above the house and garden into the falling snow."
+    }
+  ]
+}

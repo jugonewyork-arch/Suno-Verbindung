@@ -43,6 +43,14 @@ SCHLUSS = (
 )
 
 CLIPS = [
+    (1, "The most beautiful tree", ["set_wohnzimmer", "prop_geschenke"], """
+Location: the living room {set_wohnzimmer} on Christmas Eve morning; the gift pile {prop_geschenke} lies under the tree. Only {P} and {M} appear. {M} wears a fluffy pink bathrobe with a belt over her clothes, the floral top is not visible.
+0-4s: Wide establishing shot of the cozy living room, snow outside the window, crackling fireplace, gift pile under the tree.
+4-10s: {P} stands on a wobbly wooden stepladder, a string of lights around his neck, placing the star on top of the tree. {P} says proudly: "This year we've got the most beautiful tree on the whole street!"
+10-16s: {M} in her fluffy pink bathrobe enters holding a coffee mug and stops. {M}: "Honey, the ladder's wobbling." {P}, without looking: "The ladder never wobbles."
+16-24s: The ladder wobbles; {P} windmills his arms like Charlie Chaplin and topples in slow motion head-first into the tree; the tree sways but stays upright, ornaments jingle.
+24-30s: Close-up: {P} hangs upside down tangled in the string of lights, the lights switch on and he blinks in colors. {P}: "See? It lights up." {M} in her pink bathrobe sighs and calmly sips her coffee.
+""", {"M": "woman with black hair in a bun wearing a fluffy pink bathrobe"}),
     (2, "Let the expert handle this", ["set_kueche"], """
 Location: the kitchen {set_kueche}, flour everywhere. Only {M}, {JK} and {O} appear.
 0-6s: {M} and {JK} knead cookie dough at the table. {JK}: "How much sugar?" {M}: "One cup. Not Grandpa's cup."
@@ -135,7 +143,8 @@ Location: the family house and garden {set_haus_garten} at night, gently falling
 ]
 
 
-def baue(nr, titel, refs, text):
+def baue(nr, titel, refs, text, kleidung=None):
+    kleidung = kleidung or {}
     text = text.strip()
     besetzung = [f for f in FIGUREN if "{" + f[0] + "}" in text]
     tags = {}
@@ -146,10 +155,14 @@ def baue(nr, titel, refs, text):
     rest = set(re.findall(r"\{([A-Za-z_]+)\}", text)) - set(tags)
     assert not rest, (nr, rest)
     koerper = re.sub(r"\{([A-Za-z_]+)\}", lambda m: tags[m.group(1)], text)
-    cast = ", ".join(f"@image{i} {f[1]} ({f[4]})" for i, f in enumerate(besetzung, 1))
+    cast = ", ".join(f"@image{i} {f[1]} ({kleidung.get(f[0], f[4])})" for i, f in enumerate(besetzung, 1))
     stimmen = ", ".join(f"@image{i} speaks with the voice of @audio{i}"
                         for i, f in enumerate(besetzung, 1))
-    prompt = f"{STIL} Cast: {cast}. Voices: {stimmen}. {SCHLUSS}\n\n{koerper}"
+    schluss = SCHLUSS
+    if kleidung:
+        schluss = schluss.replace("Keep every face, hairstyle, body and outfit exactly as in the reference images;",
+                                  "Keep every face, hairstyle and body exactly as in the reference images and dress everyone as described in the cast list;")
+    prompt = f"{STIL} Cast: {cast}. Voices: {stimmen}. {schluss}\n\n{koerper}"
     medias = [{"value": IDS["medien"][f[2]], "role": "image_references"} for f in besetzung]
     medias += [{"value": IDS["medien"][r], "role": "image_references"} for r in refs]
     medias += [{"value": f[3], "role": "audio_references"} for f in besetzung]

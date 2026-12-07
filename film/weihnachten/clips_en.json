@@ -1,6 +1,47 @@
 {
  "requests": [
   {
+   "index": 1,
+   "titel": "The most beautiful tree",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3336ccbb-e94d-4310-b992-89f61fd7cf92",
+      "role": "image_references"
+     },
+     {
+      "value": "2e0600b8-6f73-43a5-b9a8-e7f41ae2a5fc",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun wearing a fluffy pink bathrobe). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2. Keep every face, hairstyle and body exactly as in the reference images and dress everyone as described in the cast list; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the living room @image3 on Christmas Eve morning; the gift pile @image4 lies under the tree. Only @image1 and @image2 appear. @image2 wears a fluffy pink bathrobe with a belt over her clothes, the floral top is not visible.\n0-4s: Wide establishing shot of the cozy living room, snow outside the window, crackling fireplace, gift pile under the tree.\n4-10s: @image1 stands on a wobbly wooden stepladder, a string of lights around his neck, placing the star on top of the tree. @image1 says proudly: \"This year we've got the most beautiful tree on the whole street!\"\n10-16s: @image2 in her fluffy pink bathrobe enters holding a coffee mug and stops. @image2: \"Honey, the ladder's wobbling.\" @image1, without looking: \"The ladder never wobbles.\"\n16-24s: The ladder wobbles; @image1 windmills his arms like Charlie Chaplin and topples in slow motion head-first into the tree; the tree sways but stays upright, ornaments jingle.\n24-30s: Close-up: @image1 hangs upside down tangled in the string of lights, the lights switch on and he blinks in colors. @image1: \"See? It lights up.\" @image2 in her pink bathrobe sighs and calmly sips her coffee."
+   }
+  },
+  {
    "index": 2,
    "titel": "Let the expert handle this",
    "params": {

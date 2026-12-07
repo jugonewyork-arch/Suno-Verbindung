@@ -76,22 +76,22 @@
   "mischung_clip02": "Originalton clip02_v1 + Effekte, alimiter, loudnorm -16 LUFS -> clips/clip02_v2_ton.mp4",
   "clip03": [
     {
-      "datei": "clip03/lachen_mittel.mp3",
-      "id": "epidemic_sound:89f11e8d-67d5-4bd4-95fb-ac1c45374a62",
-      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 08",
-      "ab_s": 13.8,
-      "laenge_s": 2.6,
-      "pegel_db": -3,
-      "wozu": "Papa in Lichterkette, Mehl-Familie stürmt rein"
-    },
-    {
       "datei": "clip03/lachen_gross.mp3",
       "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
       "titel": "Crowds, Laughter, Audience, Large, Studio",
       "ab_s": 20.9,
-      "laenge_s": 1.5,
-      "pegel_db": -5,
-      "wozu": "Fingerzeig-Kreis, Mamas Pfiff schneidet ab"
+      "laenge_s": 1.7,
+      "pegel_db": -4,
+      "wozu": "Fingerzeig-Streit (clip03_v2)"
+    },
+    {
+      "datei": "clip03/lachen_mittel.mp3",
+      "id": "epidemic_sound:89f11e8d-67d5-4bd4-95fb-ac1c45374a62",
+      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 08",
+      "ab_s": 26.0,
+      "laenge_s": 2.6,
+      "pegel_db": -3,
+      "wozu": "alle erstarrt nach Mamas Ansage (clip03_v2)"
     }
   ],
   "clip04": [

@@ -76,7 +76,7 @@
     "clip07_v1": {
       "job_id": "54b97396-61f1-4817-aa1e-34cbf1a1a347",
       "sprache": "en",
-      "ergebnis": "passt"
+      "ergebnis": "passt technisch, Szene vom Nutzer umgestaltet – neu als clip07_v2"
     },
     "clip08_v1": {
       "job_id": "be54beab-29ac-4829-8bda-b62656191d25",
@@ -160,6 +160,16 @@
       "sprache": "en",
       "inhalt": "Alle fünf über der Hecke, Kamera vor Erik, Familie schleicht hinter ihm, Verstecke Auto/Gartenzaun/Hecke/Laterne, Erik schaut links-rechts-hinten",
       "ergebnis": "Richtung stimmt ab 5,7 s (Kamera vor Erik, Familie dahinter, Verstecke, Erik schaut links/rechts/hinten); an der Hecke schauen die fünf erst in die Kamera, Erik geht hinter ihnen vorbei, ab ca. 4 s drehen sie sich um. Vom Nutzer übernommen, im Schnitt (clip06_v3_ton), Cashback bezahlt (Rest 435)"
+    },
+    "clip07_v2": {
+      "job_id": "698c7b75-32cc-4652-a13c-54825499bd74",
+      "sprache": "en",
+      "inhalt": "Familie sucht Erik auf dem Markt, Papa rutscht in den Lebkuchenstand, Jana: 'I found him! He's going up the sledding hill!'"
+    },
+    "clip08_v2": {
+      "job_id": "7235c491-c0ee-44c7-b09a-e7ea6b161296",
+      "sprache": "en",
+      "inhalt": "Jonas am Seil 'Wait for meee!', Schnitt, alle drei auf dem Schlitten, Schneewehe, Jonas: 'Again!'"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

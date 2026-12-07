@@ -91,18 +91,18 @@ Location: snowy residential street with lanterns, parked snowy cars, hedges and 
 27-30s: {E} shrugs, turns forward again and walks on toward the camera and the market. A crow caws.
 """),
     (7, "Chaos at the Christmas market", ["set_weihnachtsmarkt", "prop_sack"], """
-Location: busy Christmas market with wooden stalls and string lights {set_weihnachtsmarkt}. {E} with the red sack {prop_sack} disappears into the crowd. {P}, {JA} and {O} appear.
-0-6s: Crowded market; {E} vanishes into the crowd with the sack.
-6-16s: {P} and {O} carry a long wooden plank together between the stalls. Classic slapstick: {O} turns, the plank swings, {P} ducks; {P} turns, the plank knocks off {O}'s hat; both turn at once and the plank spins like a propeller. {P}: "Grandpa, go left!" {O}: "Which left?"
-16-24s: {P} steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck.
-24-30s: {O} puts down the plank and looks him over: "Suits you." {JA} runs in and points excitedly toward a hill: "There! He's heading for the sledding hill!"
+Location: busy Christmas market with wooden stalls and string lights {set_weihnachtsmarkt}, a snowy sledding hill visible behind the market. {E} with the red sack {prop_sack} is only seen briefly at the start. Family: only {P}, {O}, {JO}, {JK} and later {JA}, each exactly once; there are exactly three kids ({JO}, {JA}, {JK}), no duplicates, no extra children. {JA} is NOT in the scene until 21s. {O} wears a scarf over his blue suit, {P} has a red bucket mark on his forehead.
+0-5s: Wide shot of the crowded market. Far ahead, {E} with the sack on his shoulder vanishes into the crowd between the stalls.
+5-13s: {P}, {O}, {JO} and {JK} stand in the middle of the market and search: they turn in every direction, stand on tiptoe, peer between the stalls and behind a mulled-wine stand. {JK}: "Where did he go?" {O}: "A Santa at a Christmas market. Great hiding spot."
+13-21s: {P} steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck. {O} looks him over: "Suits you."
+21-30s: {JA} comes running through the crowd, out of breath, and points at the sledding hill behind the market: "I found him! He's going up the sledding hill!" {JO}, {JA} and {JK} immediately run off toward the hill. {P} with the gingerbread heart and {O} stay behind, panting. {P}: "Kids... wait..."
 """),
     (8, "Sled chase", ["set_rodelhuegel", "prop_schlitten", "prop_sack"], """
-Location: snowy sledding hill with fir trees {set_rodelhuegel}. Wooden sled {prop_schlitten}. {JO}, {JA} and {JK} appear; {E} with the red sack {prop_sack} is only seen far away below.
+Location: snowy sledding hill with fir trees {set_rodelhuegel}. Wooden sled {prop_schlitten}. Only {JO}, {JA} and {JK} appear, each exactly once; exactly three kids, no duplicates, no other people except {E} with the red sack {prop_sack}, who is only seen far away below. {JO} has dark chin-length hair with straight bangs exactly as in his reference image, never short hair.
 0-6s: On the hilltop: far below, {E} disappears between the fir trees with the sack. {JK}: "Everyone on the sled!"
-6-14s: {JK} and {JA} jump onto the wooden sled {prop_schlitten}; no room for {JO}, who grabs the tow rope and is dragged behind on his belly like a penguin: "Wait for meee!"
-14-24s: Wild action ride, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. {JA}: "Left! Left!" {JK}: "Which left?!"
-24-30s: Hard stop in a snowdrift: {JK} and {JA} fly head-first into it, only their legs stick out. {JO} slides in slowly on his belly and stops right beside them: "I win."
+6-13s: {JK} and {JA} jump onto the wooden sled {prop_schlitten} and push off; there is no room for {JO}, who grabs the tow rope and is dragged behind on his belly like a penguin: "Wait for meee!"
+13-24s: Clean cut. Now {JO} sits on the sled together with {JK} and {JA}: {JK} in front steering, {JA} in the middle, {JO} at the back holding on. Wild action ride down the hill, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. {JA}: "Left! Left!" {JK}: "Which left?!"
+24-30s: Hard stop in a snowdrift: all three fly head-first into it, only their legs stick out. {JO} pops out first, his face covered in snow, grinning: "Again!"
 """),
     (9, "Caught!", ["set_hinterhof_scheune", "prop_sack"], """
 Location: backyard with an old wooden barn and string lights {set_hinterhof_scheune}, late afternoon. {P}, {M}, {JO}, {JA}, {JK}, {O} and {E} appear. Red sack {prop_sack}.

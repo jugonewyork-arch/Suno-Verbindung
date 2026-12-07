@@ -376,7 +376,15 @@
       "role": "image_references"
      },
      {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
       "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
       "role": "image_references"
      },
      {
@@ -400,7 +408,15 @@
       "role": "audio_references"
      },
      {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
       "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
       "role": "audio_references"
      },
      {
@@ -412,7 +428,7 @@
       "role": "audio_references"
      }
     ],
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Jana (girl about 11 with long brown hair in a grey tracksuit), @image3 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image4 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: busy Christmas market with wooden stalls and string lights @image5. @image4 with the red sack @image6 disappears into the crowd. @image1, @image2 and @image3 appear.\n0-6s: Crowded market; @image4 vanishes into the crowd with the sack.\n6-16s: @image1 and @image3 carry a long wooden plank together between the stalls. Classic slapstick: @image3 turns, the plank swings, @image1 ducks; @image1 turns, the plank knocks off @image3's hat; both turn at once and the plank spins like a propeller. @image1: \"Grandpa, go left!\" @image3: \"Which left?\"\n16-24s: @image1 steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck.\n24-30s: @image3 puts down the plank and looks him over: \"Suits you.\" @image2 runs in and points excitedly toward a hill: \"There! He's heading for the sledding hill!\""
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Jonas (young boy about 8 with dark chin-length hair and straight bangs, hair exactly as in his reference image, in a red tracksuit), @image3 Jana (girl about 11 with long brown hair in a grey tracksuit), @image4 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image5 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image6 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: busy Christmas market with wooden stalls and string lights @image7, a snowy sledding hill visible behind the market. @image6 with the red sack @image8 is only seen briefly at the start. Family: only @image1, @image5, @image2, @image4 and later @image3, each exactly once; there are exactly three kids (@image2, @image3, @image4), no duplicates, no extra children. @image3 is NOT in the scene until 21s. @image5 wears a scarf over his blue suit, @image1 has a red bucket mark on his forehead.\n0-5s: Wide shot of the crowded market. Far ahead, @image6 with the sack on his shoulder vanishes into the crowd between the stalls.\n5-13s: @image1, @image5, @image2 and @image4 stand in the middle of the market and search: they turn in every direction, stand on tiptoe, peer between the stalls and behind a mulled-wine stand. @image4: \"Where did he go?\" @image5: \"A Santa at a Christmas market. Great hiding spot.\"\n13-21s: @image1 steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck. @image5 looks him over: \"Suits you.\"\n21-30s: @image3 comes running through the crowd, out of breath, and points at the sledding hill behind the market: \"I found him! He's going up the sledding hill!\" @image2, @image3 and @image4 immediately run off toward the hill. @image1 with the gingerbread heart and @image5 stay behind, panting. @image1: \"Kids... wait...\""
    }
   },
   {
@@ -473,7 +489,7 @@
       "role": "audio_references"
      }
     ],
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Jonas (young boy about 8 with dark chin-length hair and straight bangs, hair exactly as in his reference image, in a red tracksuit), @image2 Jana (girl about 11 with long brown hair in a grey tracksuit), @image3 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image4 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: snowy sledding hill with fir trees @image5. Wooden sled @image6. @image1, @image2 and @image3 appear; @image4 with the red sack @image7 is only seen far away below.\n0-6s: On the hilltop: far below, @image4 disappears between the fir trees with the sack. @image3: \"Everyone on the sled!\"\n6-14s: @image3 and @image2 jump onto the wooden sled @image6; no room for @image1, who grabs the tow rope and is dragged behind on his belly like a penguin: \"Wait for meee!\"\n14-24s: Wild action ride, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. @image2: \"Left! Left!\" @image3: \"Which left?!\"\n24-30s: Hard stop in a snowdrift: @image3 and @image2 fly head-first into it, only their legs stick out. @image1 slides in slowly on his belly and stops right beside them: \"I win.\""
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Jonas (young boy about 8 with dark chin-length hair and straight bangs, hair exactly as in his reference image, in a red tracksuit), @image2 Jana (girl about 11 with long brown hair in a grey tracksuit), @image3 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image4 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: snowy sledding hill with fir trees @image5. Wooden sled @image6. Only @image1, @image2 and @image3 appear, each exactly once; exactly three kids, no duplicates, no other people except @image4 with the red sack @image7, who is only seen far away below. @image1 has dark chin-length hair with straight bangs exactly as in his reference image, never short hair.\n0-6s: On the hilltop: far below, @image4 disappears between the fir trees with the sack. @image3: \"Everyone on the sled!\"\n6-13s: @image3 and @image2 jump onto the wooden sled @image6 and push off; there is no room for @image1, who grabs the tow rope and is dragged behind on his belly like a penguin: \"Wait for meee!\"\n13-24s: Clean cut. Now @image1 sits on the sled together with @image3 and @image2: @image3 in front steering, @image2 in the middle, @image1 at the back holding on. Wild action ride down the hill, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. @image2: \"Left! Left!\" @image3: \"Which left?!\"\n24-30s: Hard stop in a snowdrift: all three fly head-first into it, only their legs stick out. @image1 pops out first, his face covered in snow, grinning: \"Again!\""
    }
   },
   {

@@ -45,61 +45,75 @@
   "clips": {
     "clip01_v1": {
       "job_id": "5aabfb57-d433-45a2-b659-0058b16d3ecd",
-      "ergebnis": "Mama durch Jonas ersetzt; Papa-Sturz gut",
+      "ergebnis": "Jonas statt Mama (ID-Tausch), deutsch; Papa-Sturz gut",
       "cashback": true
     },
     "clip02_v1": {
       "job_id": "47d2fa82-7c78-444d-87e1-8d62dd3b1ff0",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "Jonas statt Mama (ID-Tausch) – neu machen"
     },
     "clip03_v1": {
       "job_id": "325c19ef-4ba7-4b11-b04a-1be7b0640062",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip04_v1": {
       "job_id": "84545f13-7797-44dd-a243-5182cc32c2fa",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip05_v1": {
       "job_id": "fd765a2a-1442-4444-b454-5e2160b6603f",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "fremder Junge statt Jonas (ID-Tausch) – neu machen"
     },
     "clip06_v1": {
       "job_id": "7bc8cf03-296c-4079-85c6-1ed1324991d1",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "fremder Junge statt Jonas (ID-Tausch) – neu machen"
     },
     "clip07_v1": {
       "job_id": "54b97396-61f1-4817-aa1e-34cbf1a1a347",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip08_v1": {
       "job_id": "be54beab-29ac-4829-8bda-b62656191d25",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "fremder Junge statt Jonas (ID-Tausch) – neu machen"
     },
     "clip09_v1": {
       "job_id": "863e4888-e60f-4203-840e-9a029e66ed00",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip10_v1": {
       "job_id": "d99a3a88-804e-45a9-ba3d-1aa10ee6ef96",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip11_v1": {
       "job_id": "a3b98ee2-901b-40cf-82f5-3d30e9cf3d77",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip12_v1": {
       "job_id": "ae65f96a-db00-442d-bfb9-b0cff491adbc",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "Jonas statt Mama (ID-Tausch) – neu machen"
     },
     "clip13_v1": {
       "job_id": "bc5c4d8e-1299-4fb4-ac0f-1abbcb5ed666",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     },
     "clip14_v1": {
       "job_id": "5273a34b-e2b8-432a-b593-935381aac7ba",
-      "sprache": "en"
+      "sprache": "en",
+      "ergebnis": "passt"
     }
   },
-  "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert."
+  "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",
+  "kosten_7_12": "Clips 2-14: 1.080 Credits abgebucht (Clip 12 aus Cashback); Seedance-Cashback-Guthaben danach 1.155"
 }

@@ -1,0 +1,17 @@
+{
+ "model": "happy_wan",
+ "ordner": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+ "medien_neu": {
+  "figur_mike": "4f7be318-517c-42a2-811c-4808f4a87cd2",
+  "figur_mike_a": "9abce407-3c1e-4e45-a78b-9917bbb78ee4",
+  "figur_erik_koch": "e82283f0-abeb-4c5f-88a8-cafba3a3de3d",
+  "set_erik_esszimmer": "7ec18abc-5beb-49fd-9d97-6ffa2eaf4b2c",
+  "set_erik_kueche": "bee6aac2-2a1c-4900-b57d-05777d638a4f"
+ },
+ "clips": {
+  "szene1_v1": {
+   "job_id": "f048ea81-2a0e-465d-8353-d50ebc4c811d",
+   "credits": 67.5
+  }
+ }
+}

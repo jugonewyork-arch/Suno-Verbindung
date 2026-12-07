@@ -56,7 +56,7 @@
     "clip03_v1": {
       "job_id": "325c19ef-4ba7-4b11-b04a-1be7b0640062",
       "sprache": "en",
-      "ergebnis": "passt"
+      "ergebnis": "Doppelgänger im Gewusel – neu als clip03_v2"
     },
     "clip04_v1": {
       "job_id": "84545f13-7797-44dd-a243-5182cc32c2fa",
@@ -130,6 +130,11 @@
       "sprache": "en",
       "hinweis": "Fenster zu, Kamera von draußen, Personen kommen dazu und bleiben",
       "ergebnis": "passt: Fenster zu, Familie kommt dazu und bleibt, Ohr-Gag; im Schnitt (clip04_v3_ton), Cashback bezahlt"
+    },
+    "clip03_v2": {
+      "job_id": "f17cc5d5-4a2b-418f-878c-1718809baf45",
+      "sprache": "en",
+      "hinweis": "Jana allein am Baum, ruft die anderen, alle sauber, Jana am geschlossenen Fenster"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

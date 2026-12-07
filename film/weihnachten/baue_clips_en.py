@@ -59,11 +59,13 @@ Location: the kitchen {set_kueche}, flour everywhere. Only {M}, {JK} and {O} app
 20-30s: Silence. All three stand completely white with flour like snowmen. {JK}, deadpan: "Expert." {O} coughs out a puff of flour: "Snow for Christmas. You're welcome."
 """),
     (3, "The presents are gone!", ["set_wohnzimmer"], """
-Location: the living room {set_wohnzimmer} in the afternoon; the space under the tree is empty. {P}, {M}, {JO}, {JA}, {JK} and {O} appear.
-0-6s: {JO} and {JA} rush in with snow on their socks and run to the tree. {JO}: "I just want to feel them, not peek!"
-6-12s: They skid to a halt: nothing under the tree. Fast push-in on the empty spot. {JA}, shocked: "The presents... are gone!"
-12-22s: Everyone storms in: {P} still wrapped in a string of lights, {M}, {JK} and {O} covered in white flour. Comic chaos: {P} points at {O}: "Grandpa!" {O} points at {JO}: "Jonas!" {JO} points at {P}: "Dad!" They spin in a circle of pointing fingers.
-22-30s: {M} whistles loudly with two fingers, everyone freezes. {M}: "Enough! Nobody leaves this house until we sort this out." {JA} stands at the window staring outside: "Um... Mom?"
+Location: the living room {set_wohnzimmer} in the afternoon; the space under the tree is empty. Exactly six people appear in this clip: {JA}, {JO}, {JK}, {O}, {P} and {M}. Each of them appears exactly once in every shot: no duplicates, no look-alikes, no twins. {JA} is the small girl, {JK} is the much taller young woman. Everyone wears their normal clothes, clean, no flour, no string of lights. People only join and then stay in the room; nobody leaves, nobody is replaced.
+0-7s: {JA} walks alone into the quiet living room to the tree and kneels down: nothing under the tree. Fast push-in on the empty spot. {JA}, shocked: "The presents... are gone!"
+7-10s: {JA} jumps up and shouts toward the door: "Everybody! Come quick!"
+10-15s: One after another they rush in and stay: first {JO}, then {JK}, then {O}, then {P}, then {M}. Now all six stand in a loose half circle in front of the tree.
+15-22s: Comic chaos, everyone stays in place: {P} points at {O}: "Grandpa!" {O} points at {JO}: "Jonas!" {JO} points at {P}: "Dad!" Fingers jab back and forth.
+22-27s: {M} whistles loudly with two fingers, everyone freezes mid-gesture. {M}: "Enough! Nobody leaves this house until we sort this out."
+27-30s: {JA} has walked to the large window; the window is closed, she stands behind the glass without touching it and stares outside: "Um... Mom?"
 """),
     (4, "The suspect", ["set_wohnzimmer", "set_haus_garten", "prop_sack"], """
 Locations: the living room {set_wohnzimmer} and the snowy garden {set_haus_garten} outside its large window. The window is CLOSED the whole time: one solid pane of glass, it never opens. Nobody touches the glass, hands stay away from the window, the glass never fogs up. Every window shot is filmed from outside in the garden, looking through the closed glass at the faces inside. Family members only ever join and then stay at the window; nobody leaves the row for good, nobody is replaced, nobody appears twice. {E} is outside in the garden carrying the red sack {prop_sack}.

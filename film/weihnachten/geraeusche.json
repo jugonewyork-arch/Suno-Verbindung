@@ -217,5 +217,50 @@
       "pegel_db": -8,
       "wozu": "Papa: 'Kids... wait...'"
     }
+  ],
+  "clip08": [
+    {
+      "datei": "clip08_v3/lachen_klein.mp3",
+      "id": "epidemic_sound:c1f8a79e-e378-4ea9-b069-82addca4f430",
+      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 01",
+      "ab_s": 12.15,
+      "laenge_s": 1.8,
+      "pegel_db": -6,
+      "wozu": "Jonas am Seil: 'Wait for meee!'"
+    },
+    {
+      "datei": "clip08_v3/whoosh.mp3",
+      "id": "epidemic_sound:3e9598e8-9b58-4f11-baae-1e6ce5762f12",
+      "titel": "Cartoon, Swish, Whoosh, Fast Pass",
+      "ab_s": 18.7,
+      "pegel_db": -8,
+      "wozu": "Schlitten rast am Baum vorbei"
+    },
+    {
+      "datei": "clip08_v3/plopp.mp3",
+      "id": "epidemic_sound:7d87eb08-8097-4abc-ac2a-c6d6b1c1d4c6",
+      "titel": "Cartoon, Pop, Pull Out, Release, Plop",
+      "ab_s": 23.85,
+      "pegel_db": -5,
+      "wozu": "Aufprall in der Schneewehe"
+    },
+    {
+      "datei": "clip08_v3/lachen_mittel.mp3",
+      "id": "epidemic_sound:89f11e8d-67d5-4bd4-95fb-ac1c45374a62",
+      "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 08",
+      "ab_s": 25.0,
+      "laenge_s": 2.3,
+      "pegel_db": -3,
+      "wozu": "nur noch Beine schauen heraus"
+    },
+    {
+      "datei": "clip08_v3/lachen_applaus.mp3",
+      "id": "epidemic_sound:bd074609-9d20-4069-a346-8daf51382c3e",
+      "titel": "Crowds, Laughter, Applause, Large Audience, Short",
+      "ab_s": 29.15,
+      "laenge_s": 0.85,
+      "pegel_db": -4,
+      "wozu": "Jonas: 'Again!'"
+    }
   ]
 }

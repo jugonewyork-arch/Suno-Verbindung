@@ -19,7 +19,6 @@
   Längen und Auflösungen vergleichen und dem Nutzer vorlegen; nichts starten ohne seine Zusage.
 - Songs bleiben privat, solange der Nutzer nichts anderes sagt. Welche der zwei Versionen
   eines Songs ins Album kommt, entscheidet der Nutzer selbst.
-- Higgsfield-Erzeugungen nicht mehr aus dem Seedance-Cashback bezahlen (Wunsch des Nutzers vom
-  7. Dezember 2026). Higgsfield zieht den Cashback bei Seedance automatisch zuerst ab, eine Wahl
-  gibt es nicht; solange Cashback-Guthaben da ist, keine Seedance-Erzeugung starten, ohne den
-  Nutzer ausdrücklich darauf hinzuweisen und seine Zusage zu haben.
+- Videoclips für den Weihnachtsfilm weiter mit Seedance 2.5, 30 s, 480p erzeugen. Dass Higgsfield
+  dabei automatisch zuerst den Seedance-Cashback abbucht, ist erlaubt (Entscheidung des Nutzers
+  vom 7. Dezember 2026). Vor jedem Clip trotzdem Preis nennen und die Zusage des Nutzers einholen.

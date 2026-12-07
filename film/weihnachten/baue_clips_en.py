@@ -20,7 +20,7 @@ FIGUREN = [  # Platzhalter, Name, Bild, Stimme (kurz, mp3), Beschreibung
     ("M", "Mama", "figur_mama", "e077de2e-a67f-401a-9801-5d11ad4a6048",
      "woman with black hair in a bun and a floral top"),
     ("JO", "Jonas", "figur_jonas", "55e553a6-372d-493c-82e7-4c32536dd75b",
-     "young boy in a red tracksuit"),
+     "young boy about 8 with dark chin-length hair and straight bangs, hair exactly as in his reference image, in a red tracksuit"),
     ("JA", "Jana", "figur_jana", "953eb113-eb1b-467c-968d-dd20dab47dbe",
      "girl about 11 with long brown hair in a grey tracksuit"),
     ("JK", "Jackie", "figur_jackie", "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
@@ -76,18 +76,19 @@ Locations: the living room {set_wohnzimmer} and the snowy garden {set_haus_garte
 23-30s: Same shot, all five stay in the row. {O}: "I've got a plan: nap time." He turns and tiptoes away into the room; {M} reaches over, grabs him by the ear and pulls him straight back into his place between {P} and {M}. All five stand in the row at the closed window again.
 """),
     (5, "The trap", ["set_haus_garten"], """
-Location: the snowy front garden {set_haus_garten}. Only {P}, {JO}, {JA} and {JK} appear.
+Location: the snowy front garden {set_haus_garten}. Only {P}, {JO}, {JA} and {JK} appear, each exactly once; nobody else, no duplicates, no adults besides {P}.
 0-8s: Fast montage: {JO} ties a rope between two trees, {JA} balances a metal bucket above the front door, {JK} loads a wooden snowball catapult. {JA}: "When he comes back, we'll catch him!"
 8-14s: The three kids duck behind a snowman. The front door creaks. {JK} whispers: "Someone's coming!"
 14-24s: {P} walks out whistling with a trash bag. Clang: the bucket drops over his head; blind, he trips over the rope, the catapult fires and a snowball hits him; he falls flat on his back into the snow.
 24-30s: {P} lies with the bucket on his head, arms spread like a snow angel. The kids peek out. {JO}: "Wrong Santa." {P}, muffled under the bucket: "I was just taking out the trash."
 """),
     (6, "The chase begins", ["set_strasse", "prop_sack"], """
-Location: snowy residential street with lanterns {set_strasse}, the glow of a Christmas market in the distance. {E} carries the red sack {prop_sack}. {P}, {JO}, {JA}, {JK} and {O} appear; {O} wears a scarf over his blue suit.
-0-8s: {E} trudges down the street with the sack. The kids peek out from behind a hedge. {JA}: "He's going to the Christmas market!"
-8-16s: The kids tiptoe from lamppost to lamppost; {JO} hides behind a lamppost far too thin to hide anyone.
-16-24s: Behind them {P}, with a red bucket mark on his forehead, and {O} puff along. {O}: "Back in my day I caught rabbits!" {P}: "Grandpa, you never had rabbits." {O}: "Exactly. They were too fast."
-24-30s: {E} stops and turns around; everyone freezes in silly poses, {O} like a statue, {P} crouching like a garden gnome. {E} shrugs and walks on. A crow caws.
+Location: snowy residential street with lanterns, parked snowy cars and garden fences {set_strasse}, the glow of a Christmas market far down the street. {E} carries the red sack {prop_sack}. Only {JO}, {JA}, {JK}, {P} and {O} follow him, each exactly once; there are exactly three kids ({JO}, {JA}, {JK}), no duplicates, no extra children. {O} wears a scarf over his blue suit. {E} always walks AWAY from the family toward the market: we see his back, the family follows behind him at a distance.
+0-7s: {E} trudges down the street away from the camera with the sack on his shoulder. In the foreground {JO}, {JA} and {JK} peek out from behind a hedge, watching his back. {JA}: "He's going to the Christmas market!"
+7-14s: The three kids sneak after him from lamppost to lamppost, always behind him; {JO} hides behind a lamppost far too thin to hide anyone. {E} keeps walking away without noticing.
+14-21s: Further behind, {P} with a red bucket mark on his forehead and {O} puff along after the kids. {O}: "Back in my day I caught rabbits!" {P}: "Grandpa, you never had rabbits." {O}: "Exactly. They were too fast."
+21-26s: Far ahead, {E} suddenly stops. Instantly everyone dives for cover: {JO} jumps behind a parked car, {JA} and {JK} leap behind a garden fence, {P} dives head-first into a snowy hedge, {O} squeezes behind a lamppost.
+26-30s: {E} turns around, looks left, looks right: the street is empty, nobody to be seen. He shrugs, turns back and walks on toward the market. A crow caws.
 """),
     (7, "Chaos at the Christmas market", ["set_weihnachtsmarkt", "prop_sack"], """
 Location: busy Christmas market with wooden stalls and string lights {set_weihnachtsmarkt}. {E} with the red sack {prop_sack} disappears into the crowd. {P}, {JA} and {O} appear.

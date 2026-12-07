@@ -66,12 +66,12 @@
     "clip05_v1": {
       "job_id": "fd765a2a-1442-4444-b454-5e2160b6603f",
       "sprache": "en",
-      "ergebnis": "fremder Junge statt Jonas (ID-Tausch) – neu machen"
+      "ergebnis": "Jonas falsch (Vorlagen vertauscht), Mama-Figur hinter Schneemann – neu als clip05_v2"
     },
     "clip06_v1": {
       "job_id": "7bc8cf03-296c-4079-85c6-1ed1324991d1",
       "sprache": "en",
-      "ergebnis": "fremder Junge statt Jonas (ID-Tausch) – neu machen"
+      "ergebnis": "Jana doppelt, Jonas falsch, Erik läuft auf die Familie zu – neu als clip06_v2"
     },
     "clip07_v1": {
       "job_id": "54b97396-61f1-4817-aa1e-34cbf1a1a347",
@@ -142,6 +142,16 @@
       "sprache": "en",
       "hinweis": "wie v2, aber Jana bleibt im Raum und ruft von dort; Mama vor 15 s",
       "ergebnis": "Jana bleibt im Raum; Geschenke unter dem Baum in den ersten 7 s per Bildausschnitt versteckt; im Schnitt (clip03_v4_ton), Cashback bezahlt (lange Warteschlange)"
+    },
+    "clip05_v2": {
+      "job_id": "b6a0c079-9ced-408e-9ec7-f08074d95b56",
+      "sprache": "en",
+      "hinweis": "richtige Jonas-Vorlage, nur vier Personen"
+    },
+    "clip06_v2": {
+      "job_id": "435841df-76b7-4fce-8f0e-d8ca36fea6aa",
+      "sprache": "en",
+      "hinweis": "drei Kinder, Erik geht weg, alle verstecken sich, er schaut links/rechts und geht weiter"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

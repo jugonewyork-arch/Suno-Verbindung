@@ -1,0 +1,8 @@
+{
+  "quelle": "Epidemic Sound über Higgsfield (download_sound_effect, je Video ein Download)",
+  "clip01": [
+    {"datei": "lachen_gross.mp3", "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4", "titel": "Crowds, Laughter, Audience, Large, Studio", "ab_s": 21.0, "laenge_s": 3.0, "pegel_db": -4},
+    {"datei": "lachen_klein.mp3", "id": "epidemic_sound:2bf6d556-243d-456a-b785-45bc651aa17f", "titel": "Crowds, Laughter, Crowd Laughs, Small Medium Group 05", "ab_s": 26.1, "laenge_s": 3.9, "pegel_db": -6}
+  ],
+  "untermalung_clip01": "Hintergrund-Stem (Demucs, ohne Sprache) aus clip01_v1, +4 dB, unter Sprach-Stem von clip01_v2"
+}

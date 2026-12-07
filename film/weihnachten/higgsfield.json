@@ -32,7 +32,14 @@
     "stimme_jackie": "cf96d943-78af-4bdc-a5cc-a9fcc42358d3",
     "stimme_opa": "cc97754b-a412-4d5a-846e-1954c58bb7cf",
     "stimme_erik": "9b870979-fd1e-4790-8370-b14ae22694bb",
-    "stimme_papa_dunkel_higgsfield": "f8ed2828-c00c-404d-bec2-3dd90e493f26"
+    "stimme_papa_dunkel_higgsfield": "f8ed2828-c00c-404d-bec2-3dd90e493f26",
+    "kurz_papa": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+    "kurz_mama": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+    "kurz_jonas": "55e553a6-372d-493c-82e7-4c32536dd75b",
+    "kurz_jana": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+    "kurz_jackie": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+    "kurz_opa": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+    "kurz_erik": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd"
   },
   "hinweis": "figur_* sind Upload-Medien-IDs, alle anderen sind Job-IDs (in medias[].value verwendbar).",
   "clips": {
@@ -40,6 +47,58 @@
       "job_id": "5aabfb57-d433-45a2-b659-0058b16d3ecd",
       "ergebnis": "Mama durch Jonas ersetzt; Papa-Sturz gut",
       "cashback": true
+    },
+    "clip02_v1": {
+      "job_id": "47d2fa82-7c78-444d-87e1-8d62dd3b1ff0",
+      "sprache": "en"
+    },
+    "clip03_v1": {
+      "job_id": "325c19ef-4ba7-4b11-b04a-1be7b0640062",
+      "sprache": "en"
+    },
+    "clip04_v1": {
+      "job_id": "84545f13-7797-44dd-a243-5182cc32c2fa",
+      "sprache": "en"
+    },
+    "clip05_v1": {
+      "job_id": "fd765a2a-1442-4444-b454-5e2160b6603f",
+      "sprache": "en"
+    },
+    "clip06_v1": {
+      "job_id": "7bc8cf03-296c-4079-85c6-1ed1324991d1",
+      "sprache": "en"
+    },
+    "clip07_v1": {
+      "job_id": "54b97396-61f1-4817-aa1e-34cbf1a1a347",
+      "sprache": "en"
+    },
+    "clip08_v1": {
+      "job_id": "be54beab-29ac-4829-8bda-b62656191d25",
+      "sprache": "en"
+    },
+    "clip09_v1": {
+      "job_id": "863e4888-e60f-4203-840e-9a029e66ed00",
+      "sprache": "en"
+    },
+    "clip10_v1": {
+      "job_id": "d99a3a88-804e-45a9-ba3d-1aa10ee6ef96",
+      "sprache": "en"
+    },
+    "clip11_v1": {
+      "job_id": "a3b98ee2-901b-40cf-82f5-3d30e9cf3d77",
+      "sprache": "en"
+    },
+    "clip12_v1": {
+      "job_id": "ae65f96a-db00-442d-bfb9-b0cff491adbc",
+      "sprache": "en"
+    },
+    "clip13_v1": {
+      "job_id": "bc5c4d8e-1299-4fb4-ac0f-1abbcb5ed666",
+      "sprache": "en"
+    },
+    "clip14_v1": {
+      "job_id": "5273a34b-e2b8-432a-b593-935381aac7ba",
+      "sprache": "en"
     }
   }
 }

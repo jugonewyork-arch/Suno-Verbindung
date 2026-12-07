@@ -1,0 +1,176 @@
+"""Baut film/weihnachten/clips_en.json: englische Seedance-Prompts für Clip 2–14.
+
+Pro Clip werden nur die Figuren übergeben, die darin vorkommen. Die @image-Nummern
+werden pro Clip neu vergeben (erst Figuren, dann Schauplatz und Gegenstände), die
+Stimmen (@audio) folgen in derselben Reihenfolge wie die Figuren.
+
+Platzhalter in den Texten: {P} Papa, {M} Mama, {JO} Jonas, {JA} Jana, {JK} Jackie,
+{O} Opa, {E} Erik; {set_…}/{prop_…} für Referenzbilder.
+"""
+import json
+import re
+from pathlib import Path
+
+HIER = Path(__file__).parent
+IDS = json.loads((HIER / "higgsfield.json").read_text())
+
+FIGUREN = [  # Platzhalter, Name, Bild, Stimme (kurz, mp3), Beschreibung
+    ("P", "Papa", "figur_papa", "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+     "man in a plain black tracksuit"),
+    ("M", "Mama", "figur_mama", "e077de2e-a67f-401a-9801-5d11ad4a6048",
+     "woman with black hair in a bun and a floral top"),
+    ("JO", "Jonas", "figur_jonas", "55e553a6-372d-493c-82e7-4c32536dd75b",
+     "young boy in a red tracksuit"),
+    ("JA", "Jana", "figur_jana", "953eb113-eb1b-467c-968d-dd20dab47dbe",
+     "girl about 11 with long brown hair in a grey tracksuit"),
+    ("JK", "Jackie", "figur_jackie", "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+     "older sister, young woman with long dark hair in a grey tracksuit"),
+    ("O", "Grandpa", "figur_opa", "bcc95ffd-973f-4672-82e1-4a64957afed7",
+     "grandfather about 70 with a grey beard in a blue suit"),
+    ("E", "Erik", "figur_erik_kostuem", "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+     "giant man with a blond braided beard in a red Santa suit"),
+]
+
+STIL = (
+    "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, "
+    "physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts."
+)
+SCHLUSS = (
+    "Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits "
+    "are plain with three side stripes and no logos. All dialogue is spoken in natural English with "
+    "accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no "
+    "background music. No subtitles, no on-screen text, no logos."
+)
+
+CLIPS = [
+    (2, "Let the expert handle this", ["set_kueche"], """
+Location: the kitchen {set_kueche}, flour everywhere. Only {M}, {JK} and {O} appear.
+0-6s: {M} and {JK} knead cookie dough at the table. {JK}: "How much sugar?" {M}: "One cup. Not Grandpa's cup."
+6-12s: {O} sneaks behind them and stuffs cookies from the baking tray into his mouth; {JK} turns around, {O} freezes with hamster cheeks and whistles innocently, crumbs flying.
+12-20s: {O} grabs the hand mixer: "Let the expert handle this." He switches it to full speed, the mixer jumps out of the bowl and a huge flour cloud explodes.
+20-30s: Silence. All three stand completely white with flour like snowmen. {JK}, deadpan: "Expert." {O} coughs out a puff of flour: "Snow for Christmas. You're welcome."
+"""),
+    (3, "The presents are gone!", ["set_wohnzimmer"], """
+Location: the living room {set_wohnzimmer} in the afternoon; the space under the tree is empty. {P}, {M}, {JO}, {JA}, {JK} and {O} appear.
+0-6s: {JO} and {JA} rush in with snow on their socks and run to the tree. {JO}: "I just want to feel them, not peek!"
+6-12s: They skid to a halt: nothing under the tree. Fast push-in on the empty spot. {JA}, shocked: "The presents... are gone!"
+12-22s: Everyone storms in: {P} still wrapped in a string of lights, {M}, {JK} and {O} covered in white flour. Comic chaos: {P} points at {O}: "Grandpa!" {O} points at {JO}: "Jonas!" {JO} points at {P}: "Dad!" They spin in a circle of pointing fingers.
+22-30s: {M} whistles loudly with two fingers, everyone freezes. {M}: "Enough! Nobody leaves this house until we sort this out." {JA} stands at the window staring outside: "Um... Mom?"
+"""),
+    (4, "The suspect", ["set_wohnzimmer", "set_haus_garten", "prop_sack"], """
+Locations: inside the living room {set_wohnzimmer} at the window, looking out onto the snowy garden {set_haus_garten}. {P}, {M}, {JO}, {JA}, {JK} and {O} are inside; {E} is outside carrying the red sack {prop_sack}.
+0-6s: {JA} presses her face against the window, the glass fogs up. Reverse shot into the snowy garden.
+6-14s: {E}, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack {prop_sack} over his shoulder, glances around cautiously and walks on.
+14-22s: The whole family crowds at the window, heads stacked on top of each other like a totem pole. {JO}: "He's got our presents!" {P}: "He's huge."
+22-30s: {JA} pulls on her beanie with a detective look: "Then we need a plan." {O} tries to sneak to the sofa: "I've got a plan: nap time." {M} pulls him back by the ear.
+"""),
+    (5, "The trap", ["set_haus_garten"], """
+Location: the snowy front garden {set_haus_garten}. Only {P}, {JO}, {JA} and {JK} appear.
+0-8s: Fast montage: {JO} ties a rope between two trees, {JA} balances a metal bucket above the front door, {JK} loads a wooden snowball catapult. {JA}: "When he comes back, we'll catch him!"
+8-14s: The three kids duck behind a snowman. The front door creaks. {JK} whispers: "Someone's coming!"
+14-24s: {P} walks out whistling with a trash bag. Clang: the bucket drops over his head; blind, he trips over the rope, the catapult fires and a snowball hits him; he falls flat on his back into the snow.
+24-30s: {P} lies with the bucket on his head, arms spread like a snow angel. The kids peek out. {JO}: "Wrong Santa." {P}, muffled under the bucket: "I was just taking out the trash."
+"""),
+    (6, "The chase begins", ["set_strasse", "prop_sack"], """
+Location: snowy residential street with lanterns {set_strasse}, the glow of a Christmas market in the distance. {E} carries the red sack {prop_sack}. {P}, {JO}, {JA}, {JK} and {O} appear; {O} wears a scarf over his blue suit.
+0-8s: {E} trudges down the street with the sack. The kids peek out from behind a hedge. {JA}: "He's going to the Christmas market!"
+8-16s: The kids tiptoe from lamppost to lamppost; {JO} hides behind a lamppost far too thin to hide anyone.
+16-24s: Behind them {P}, with a red bucket mark on his forehead, and {O} puff along. {O}: "Back in my day I caught rabbits!" {P}: "Grandpa, you never had rabbits." {O}: "Exactly. They were too fast."
+24-30s: {E} stops and turns around; everyone freezes in silly poses, {O} like a statue, {P} crouching like a garden gnome. {E} shrugs and walks on. A crow caws.
+"""),
+    (7, "Chaos at the Christmas market", ["set_weihnachtsmarkt", "prop_sack"], """
+Location: busy Christmas market with wooden stalls and string lights {set_weihnachtsmarkt}. {E} with the red sack {prop_sack} disappears into the crowd. {P}, {JA} and {O} appear.
+0-6s: Crowded market; {E} vanishes into the crowd with the sack.
+6-16s: {P} and {O} carry a long wooden plank together between the stalls. Classic slapstick: {O} turns, the plank swings, {P} ducks; {P} turns, the plank knocks off {O}'s hat; both turn at once and the plank spins like a propeller. {P}: "Grandpa, go left!" {O}: "Which left?"
+16-24s: {P} steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck.
+24-30s: {O} puts down the plank and looks him over: "Suits you." {JA} runs in and points excitedly toward a hill: "There! He's heading for the sledding hill!"
+"""),
+    (8, "Sled chase", ["set_rodelhuegel", "prop_schlitten", "prop_sack"], """
+Location: snowy sledding hill with fir trees {set_rodelhuegel}. Wooden sled {prop_schlitten}. {JO}, {JA} and {JK} appear; {E} with the red sack {prop_sack} is only seen far away below.
+0-6s: On the hilltop: far below, {E} disappears between the fir trees with the sack. {JK}: "Everyone on the sled!"
+6-14s: {JK} and {JA} jump onto the wooden sled {prop_schlitten}; no room for {JO}, who grabs the tow rope and is dragged behind on his belly like a penguin: "Wait for meee!"
+14-24s: Wild action ride, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. {JA}: "Left! Left!" {JK}: "Which left?!"
+24-30s: Hard stop in a snowdrift: {JK} and {JA} fly head-first into it, only their legs stick out. {JO} slides in slowly on his belly and stops right beside them: "I win."
+"""),
+    (9, "Caught!", ["set_hinterhof_scheune", "prop_sack"], """
+Location: backyard with an old wooden barn and string lights {set_hinterhof_scheune}, late afternoon. {P}, {M}, {JO}, {JA}, {JK}, {O} and {E} appear. Red sack {prop_sack}.
+0-6s: {E} sets the sack down in front of the barn. The whole family jumps out from behind wooden barrels. {P} shouts: "Stop! Don't move!" His voice cracks.
+6-12s: {E} turns around very calmly and raises one eyebrow. {JA}: "Give us back our presents right now!"
+12-20s: {E} opens the sack: teddy bears, wooden toy cars and knitted hats, with a hand-written cardboard tag. {E}, deep and calm: "These are donations. For the children's home."
+20-30s: The family looks at the ground, embarrassed; {P} takes off his gingerbread heart. {M}: "Oh no... we're so sorry." {JO}: "Then where are ours?" {O} suddenly looks up, eyes wide with realization: "...Oh."
+"""),
+    (10, "Grandpa's hiding place", ["set_keller", "prop_geschenke"], """
+Location: basement with wooden shelves and a steep wooden staircase {set_keller}, lit by a flashlight. The gift pile {prop_geschenke}. {P}, {M}, {JO}, {JA}, {JK} and {O} appear.
+0-6s: {O} opens the creaking basement door, the family right behind him. {M}: "Grandpa. What do you know?"
+6-14s: {O} pulls a tarp off a shelf: underneath lies the complete gift pile {prop_geschenke}. {O}: "I hid them yesterday. So nobody would peek. Jonas."
+14-20s: {JO}, outraged: "I never peek!" One gift has a torn corner; {JO} quickly hides a hand behind his back.
+20-30s: Everyone stares at {O}: "And then... I forgot." {P} slips on the top step and bumps down the whole staircase on his bottom, landing sitting right in front of the gifts: "Found them."
+"""),
+    (11, "The new neighbor", ["set_haus_garten"], """
+Location: the front door of the neighbor's house across the snowy street from {set_haus_garten}, dusk, warm light from the doorway. {P}, {M}, {JO}, {JA}, {JK}, {O} and {E} appear.
+0-8s: The family stands at the door holding a plate of cookies and rings the bell. {E} opens, his Santa jacket unbuttoned.
+8-18s: {M} steps forward: "We'd like to apologize." {E} laughs deeply: "I'm Erik, your new neighbor. And I saw you. Behind the lamppost." {JO} waves sheepishly.
+18-30s: {P} hands over the plate; {O} has secretly eaten almost all the cookies, only crumbs left. {JA}: "Would you like to come for dinner tonight?" {E}: "Gladly. I'll bring dessert." {O}: "A big one!"
+"""),
+    (12, "The brightest house on the street", ["set_haus_garten"], """
+Location: the family house and snowy garden {set_haus_garten} in the evening. Only {P}, {M} and {E} appear.
+0-8s: {P} stands on the snowy roof holding a string of lights; {M} in the garden below. {P}: "For our guest: the brightest house on the street!" {M}: "Get down here right now!"
+8-18s: {P} balances on the roof ridge like Charlie Chaplin, slips and catches the rain gutter; he hangs there, the lights switch on, and the gutter slowly bends down.
+18-24s: {P} drops head-first into a big snow pile, only his legs stick out and kick.
+24-30s: {E} walks over and pulls {P} out by the boots like a turnip. {P}, face full of snow: "Thanks. I had everything under control." {E}: "I can tell."
+"""),
+    (13, "The flying goose", ["set_esszimmer", "prop_geschenke"], """
+Location: festive dining room {set_esszimmer} with candles; gift pile {prop_geschenke} under the tree in the background. {P}, {M}, {JO}, {JA}, {JK}, {O} and {E} sit at the table.
+0-8s: {M} carries in a roast goose. Everyone: "Ohhh!"
+8-16s: {P} tries to carve, the knife slips, the goose shoots off the plate and flies over the table in slow motion; {O} ducks.
+16-22s: {E} catches the goose with one hand without looking up and sets it back on the plate. {JK}: "Okay. He can stay."
+22-30s: Gift giving: {JO} tears open a detective kit, {JA} gets a magnifying glass, {O} unwraps a big alarm clock. {O}: "An alarm clock?" {M}: "So you won't forget." Everyone laughs.
+"""),
+    (14, "The best Christmas", ["set_haus_garten"], """
+Location: the family house and garden {set_haus_garten} at night, gently falling snow, the string of lights hangs crookedly on the house. {P}, {M}, {JO}, {JA}, {JK}, {O} and {E} appear holding sparklers.
+0-10s: Everyone stands together in the snowy garden with sparklers. {JA}: "This was the best Christmas ever."
+10-20s: {P} raises a finger: "And next year I'll do the tree all by myself..." Everyone at once: "NO!" {M} kisses {P} on the cheek.
+20-30s: {O} pats his pockets searching, his reading glasses sitting on his forehead: "Where did I put my glasses?" Everyone laughs. Final shot: the camera rises high above the house and garden into the falling snow.
+"""),
+]
+
+
+def baue(nr, titel, refs, text):
+    text = text.strip()
+    besetzung = [f for f in FIGUREN if "{" + f[0] + "}" in text]
+    tags = {}
+    for i, f in enumerate(besetzung, 1):
+        tags[f[0]] = f"@image{i}"
+    for j, r in enumerate(refs, len(besetzung) + 1):
+        tags[r] = f"@image{j}"
+    rest = set(re.findall(r"\{([A-Za-z_]+)\}", text)) - set(tags)
+    assert not rest, (nr, rest)
+    koerper = re.sub(r"\{([A-Za-z_]+)\}", lambda m: tags[m.group(1)], text)
+    cast = ", ".join(f"@image{i} {f[1]} ({f[4]})" for i, f in enumerate(besetzung, 1))
+    stimmen = ", ".join(f"@image{i} speaks with the voice of @audio{i}"
+                        for i, f in enumerate(besetzung, 1))
+    prompt = f"{STIL} Cast: {cast}. Voices: {stimmen}. {SCHLUSS}\n\n{koerper}"
+    medias = [{"value": IDS["medien"][f[2]], "role": "image_references"} for f in besetzung]
+    medias += [{"value": IDS["medien"][r], "role": "image_references"} for r in refs]
+    medias += [{"value": f[3], "role": "audio_references"} for f in besetzung]
+    return {
+        "index": nr,
+        "titel": titel,
+        "params": {
+            "model": "seedance_2_5", "mode": "omni_reference", "duration": 30,
+            "resolution": "480p", "aspect_ratio": "16:9", "generate_audio": True,
+            "use_unlim": False, "folder_id": IDS["projekt"]["folder_id"],
+            "medias": medias, "prompt": prompt,
+        },
+    }
+
+
+if __name__ == "__main__":
+    clips = [baue(*c) for c in CLIPS]
+    for c in clips:
+        assert len(c["params"]["prompt"]) < 5000, c["index"]
+    (HIER / "clips_en.json").write_text(json.dumps({"requests": clips}, ensure_ascii=False, indent=1))
+    for c in clips:
+        n_img = sum(m["role"] == "image_references" for m in c["params"]["medias"])
+        n_aud = sum(m["role"] == "audio_references" for m in c["params"]["medias"])
+        print(c["index"], c["titel"], f"{n_img} Bilder, {n_aud} Stimmen, {len(c['params']['prompt'])} Zeichen")

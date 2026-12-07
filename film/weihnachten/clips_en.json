@@ -1,0 +1,881 @@
+{
+ "requests": [
+  {
+   "index": 2,
+   "titel": "Let the expert handle this",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "0ee66aa8-e8b0-4b12-a9f2-162f2e8c0125",
+      "role": "image_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Mama (woman with black hair in a bun and a floral top), @image2 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image3 Grandpa (grandfather about 70 with a grey beard in a blue suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the kitchen @image4, flour everywhere. Only @image1, @image2 and @image3 appear.\n0-6s: @image1 and @image2 knead cookie dough at the table. @image2: \"How much sugar?\" @image1: \"One cup. Not Grandpa's cup.\"\n6-12s: @image3 sneaks behind them and stuffs cookies from the baking tray into his mouth; @image2 turns around, @image3 freezes with hamster cheeks and whistles innocently, crumbs flying.\n12-20s: @image3 grabs the hand mixer: \"Let the expert handle this.\" He switches it to full speed, the mixer jumps out of the bowl and a huge flour cloud explodes.\n20-30s: Silence. All three stand completely white with flour like snowmen. @image2, deadpan: \"Expert.\" @image3 coughs out a puff of flour: \"Snow for Christmas. You're welcome.\""
+   }
+  },
+  {
+   "index": 3,
+   "titel": "The presents are gone!",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "3336ccbb-e94d-4310-b992-89f61fd7cf92",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the living room @image7 in the afternoon; the space under the tree is empty. @image1, @image2, @image3, @image4, @image5 and @image6 appear.\n0-6s: @image3 and @image4 rush in with snow on their socks and run to the tree. @image3: \"I just want to feel them, not peek!\"\n6-12s: They skid to a halt: nothing under the tree. Fast push-in on the empty spot. @image4, shocked: \"The presents... are gone!\"\n12-22s: Everyone storms in: @image1 still wrapped in a string of lights, @image2, @image5 and @image6 covered in white flour. Comic chaos: @image1 points at @image6: \"Grandpa!\" @image6 points at @image3: \"Jonas!\" @image3 points at @image1: \"Dad!\" They spin in a circle of pointing fingers.\n22-30s: @image2 whistles loudly with two fingers, everyone freezes. @image2: \"Enough! Nobody leaves this house until we sort this out.\" @image4 stands at the window staring outside: \"Um... Mom?\""
+   }
+  },
+  {
+   "index": 4,
+   "titel": "The suspect",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "3336ccbb-e94d-4310-b992-89f61fd7cf92",
+      "role": "image_references"
+     },
+     {
+      "value": "eb592973-c58a-4fba-9a32-0a8752f81ed9",
+      "role": "image_references"
+     },
+     {
+      "value": "068314dd-7f4b-4d90-af64-edc6dfe7df53",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image7 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6, @image7 speaks with the voice of @audio7. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocations: inside the living room @image8 at the window, looking out onto the snowy garden @image9. @image1, @image2, @image3, @image4, @image5 and @image6 are inside; @image7 is outside carrying the red sack @image10.\n0-6s: @image4 presses her face against the window, the glass fogs up. Reverse shot into the snowy garden.\n6-14s: @image7, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack @image10 over his shoulder, glances around cautiously and walks on.\n14-22s: The whole family crowds at the window, heads stacked on top of each other like a totem pole. @image3: \"He's got our presents!\" @image1: \"He's huge.\"\n22-30s: @image4 pulls on her beanie with a detective look: \"Then we need a plan.\" @image6 tries to sneak to the sofa: \"I've got a plan: nap time.\" @image2 pulls him back by the ear."
+   }
+  },
+  {
+   "index": 5,
+   "titel": "The trap",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "eb592973-c58a-4fba-9a32-0a8752f81ed9",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Jonas (young boy in a red tracksuit), @image3 Jana (girl about 11 with long brown hair in a grey tracksuit), @image4 Jackie (older sister, young woman with long dark hair in a grey tracksuit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the snowy front garden @image5. Only @image1, @image2, @image3 and @image4 appear.\n0-8s: Fast montage: @image2 ties a rope between two trees, @image3 balances a metal bucket above the front door, @image4 loads a wooden snowball catapult. @image3: \"When he comes back, we'll catch him!\"\n8-14s: The three kids duck behind a snowman. The front door creaks. @image4 whispers: \"Someone's coming!\"\n14-24s: @image1 walks out whistling with a trash bag. Clang: the bucket drops over his head; blind, he trips over the rope, the catapult fires and a snowball hits him; he falls flat on his back into the snow.\n24-30s: @image1 lies with the bucket on his head, arms spread like a snow angel. The kids peek out. @image2: \"Wrong Santa.\" @image1, muffled under the bucket: \"I was just taking out the trash.\""
+   }
+  },
+  {
+   "index": 6,
+   "titel": "The chase begins",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "9219ce50-c971-45ae-bb55-92959fce469a",
+      "role": "image_references"
+     },
+     {
+      "value": "068314dd-7f4b-4d90-af64-edc6dfe7df53",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Jonas (young boy in a red tracksuit), @image3 Jana (girl about 11 with long brown hair in a grey tracksuit), @image4 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image5 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image6 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: snowy residential street with lanterns @image7, the glow of a Christmas market in the distance. @image6 carries the red sack @image8. @image1, @image2, @image3, @image4 and @image5 appear; @image5 wears a scarf over his blue suit.\n0-8s: @image6 trudges down the street with the sack. The kids peek out from behind a hedge. @image3: \"He's going to the Christmas market!\"\n8-16s: The kids tiptoe from lamppost to lamppost; @image2 hides behind a lamppost far too thin to hide anyone.\n16-24s: Behind them @image1, with a red bucket mark on his forehead, and @image5 puff along. @image5: \"Back in my day I caught rabbits!\" @image1: \"Grandpa, you never had rabbits.\" @image5: \"Exactly. They were too fast.\"\n24-30s: @image6 stops and turns around; everyone freezes in silly poses, @image5 like a statue, @image1 crouching like a garden gnome. @image6 shrugs and walks on. A crow caws."
+   }
+  },
+  {
+   "index": 7,
+   "titel": "Chaos at the Christmas market",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "dbf4ef12-7ec5-4baa-a9e3-e36d9b490e83",
+      "role": "image_references"
+     },
+     {
+      "value": "068314dd-7f4b-4d90-af64-edc6dfe7df53",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Jana (girl about 11 with long brown hair in a grey tracksuit), @image3 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image4 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: busy Christmas market with wooden stalls and string lights @image5. @image4 with the red sack @image6 disappears into the crowd. @image1, @image2 and @image3 appear.\n0-6s: Crowded market; @image4 vanishes into the crowd with the sack.\n6-16s: @image1 and @image3 carry a long wooden plank together between the stalls. Classic slapstick: @image3 turns, the plank swings, @image1 ducks; @image1 turns, the plank knocks off @image3's hat; both turn at once and the plank spins like a propeller. @image1: \"Grandpa, go left!\" @image3: \"Which left?\"\n16-24s: @image1 steps onto a patch of ice, slides across the square like on skates and spins into the gingerbread stall, coming out with a big gingerbread heart hanging around his neck.\n24-30s: @image3 puts down the plank and looks him over: \"Suits you.\" @image2 runs in and points excitedly toward a hill: \"There! He's heading for the sledding hill!\""
+   }
+  },
+  {
+   "index": 8,
+   "titel": "Sled chase",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "0b638dd2-6a23-48df-b04e-e02ecffba99d",
+      "role": "image_references"
+     },
+     {
+      "value": "fdd144bb-8df6-43b5-9301-b84321a38295",
+      "role": "image_references"
+     },
+     {
+      "value": "068314dd-7f4b-4d90-af64-edc6dfe7df53",
+      "role": "image_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Jonas (young boy in a red tracksuit), @image2 Jana (girl about 11 with long brown hair in a grey tracksuit), @image3 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image4 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: snowy sledding hill with fir trees @image5. Wooden sled @image6. @image1, @image2 and @image3 appear; @image4 with the red sack @image7 is only seen far away below.\n0-6s: On the hilltop: far below, @image4 disappears between the fir trees with the sack. @image3: \"Everyone on the sled!\"\n6-14s: @image3 and @image2 jump onto the wooden sled @image6; no room for @image1, who grabs the tow rope and is dragged behind on his belly like a penguin: \"Wait for meee!\"\n14-24s: Wild action ride, camera tracking alongside, snow spraying, the sled jumps over a bump and swerves between the trees. @image2: \"Left! Left!\" @image3: \"Which left?!\"\n24-30s: Hard stop in a snowdrift: @image3 and @image2 fly head-first into it, only their legs stick out. @image1 slides in slowly on his belly and stops right beside them: \"I win.\""
+   }
+  },
+  {
+   "index": 9,
+   "titel": "Caught!",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "e0e1e4e4-a7e5-4bd5-b514-a15e09b385f3",
+      "role": "image_references"
+     },
+     {
+      "value": "068314dd-7f4b-4d90-af64-edc6dfe7df53",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image7 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6, @image7 speaks with the voice of @audio7. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: backyard with an old wooden barn and string lights @image8, late afternoon. @image1, @image2, @image3, @image4, @image5, @image6 and @image7 appear. Red sack @image9.\n0-6s: @image7 sets the sack down in front of the barn. The whole family jumps out from behind wooden barrels. @image1 shouts: \"Stop! Don't move!\" His voice cracks.\n6-12s: @image7 turns around very calmly and raises one eyebrow. @image4: \"Give us back our presents right now!\"\n12-20s: @image7 opens the sack: teddy bears, wooden toy cars and knitted hats, with a hand-written cardboard tag. @image7, deep and calm: \"These are donations. For the children's home.\"\n20-30s: The family looks at the ground, embarrassed; @image1 takes off his gingerbread heart. @image2: \"Oh no... we're so sorry.\" @image3: \"Then where are ours?\" @image6 suddenly looks up, eyes wide with realization: \"...Oh.\""
+   }
+  },
+  {
+   "index": 10,
+   "titel": "Grandpa's hiding place",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "54508561-9820-400d-886c-01b05dc7e77b",
+      "role": "image_references"
+     },
+     {
+      "value": "2e0600b8-6f73-43a5-b9a8-e7f41ae2a5fc",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: basement with wooden shelves and a steep wooden staircase @image7, lit by a flashlight. The gift pile @image8. @image1, @image2, @image3, @image4, @image5 and @image6 appear.\n0-6s: @image6 opens the creaking basement door, the family right behind him. @image2: \"Grandpa. What do you know?\"\n6-14s: @image6 pulls a tarp off a shelf: underneath lies the complete gift pile @image8. @image6: \"I hid them yesterday. So nobody would peek. Jonas.\"\n14-20s: @image3, outraged: \"I never peek!\" One gift has a torn corner; @image3 quickly hides a hand behind his back.\n20-30s: Everyone stares at @image6: \"And then... I forgot.\" @image1 slips on the top step and bumps down the whole staircase on his bottom, landing sitting right in front of the gifts: \"Found them.\""
+   }
+  },
+  {
+   "index": 11,
+   "titel": "The new neighbor",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "eb592973-c58a-4fba-9a32-0a8752f81ed9",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image7 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6, @image7 speaks with the voice of @audio7. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the front door of the neighbor's house across the snowy street from @image8, dusk, warm light from the doorway. @image1, @image2, @image3, @image4, @image5, @image6 and @image7 appear.\n0-8s: The family stands at the door holding a plate of cookies and rings the bell. @image7 opens, his Santa jacket unbuttoned.\n8-18s: @image2 steps forward: \"We'd like to apologize.\" @image7 laughs deeply: \"I'm Erik, your new neighbor. And I saw you. Behind the lamppost.\" @image3 waves sheepishly.\n18-30s: @image1 hands over the plate; @image6 has secretly eaten almost all the cookies, only crumbs left. @image4: \"Would you like to come for dinner tonight?\" @image7: \"Gladly. I'll bring dessert.\" @image6: \"A big one!\""
+   }
+  },
+  {
+   "index": 12,
+   "titel": "The brightest house on the street",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "eb592973-c58a-4fba-9a32-0a8752f81ed9",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the family house and snowy garden @image4 in the evening. Only @image1, @image2 and @image3 appear.\n0-8s: @image1 stands on the snowy roof holding a string of lights; @image2 in the garden below. @image1: \"For our guest: the brightest house on the street!\" @image2: \"Get down here right now!\"\n8-18s: @image1 balances on the roof ridge like Charlie Chaplin, slips and catches the rain gutter; he hangs there, the lights switch on, and the gutter slowly bends down.\n18-24s: @image1 drops head-first into a big snow pile, only his legs stick out and kick.\n24-30s: @image3 walks over and pulls @image1 out by the boots like a turnip. @image1, face full of snow: \"Thanks. I had everything under control.\" @image3: \"I can tell.\""
+   }
+  },
+  {
+   "index": 13,
+   "titel": "The flying goose",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "8beae21f-fea0-4cc3-be9e-316d530b52a3",
+      "role": "image_references"
+     },
+     {
+      "value": "2e0600b8-6f73-43a5-b9a8-e7f41ae2a5fc",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image7 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6, @image7 speaks with the voice of @audio7. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: festive dining room @image8 with candles; gift pile @image9 under the tree in the background. @image1, @image2, @image3, @image4, @image5, @image6 and @image7 sit at the table.\n0-8s: @image2 carries in a roast goose. Everyone: \"Ohhh!\"\n8-16s: @image1 tries to carve, the knife slips, the goose shoots off the plate and flies over the table in slow motion; @image6 ducks.\n16-22s: @image7 catches the goose with one hand without looking up and sets it back on the plate. @image5: \"Okay. He can stay.\"\n22-30s: Gift giving: @image3 tears open a detective kit, @image4 gets a magnifying glass, @image6 unwraps a big alarm clock. @image6: \"An alarm clock?\" @image2: \"So you won't forget.\" Everyone laughs."
+   }
+  },
+  {
+   "index": 14,
+   "titel": "The best Christmas",
+   "params": {
+    "model": "seedance_2_5",
+    "mode": "omni_reference",
+    "duration": 30,
+    "resolution": "480p",
+    "aspect_ratio": "16:9",
+    "generate_audio": true,
+    "use_unlim": false,
+    "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
+    "medias": [
+     {
+      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+      "role": "image_references"
+     },
+     {
+      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+      "role": "image_references"
+     },
+     {
+      "value": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+      "role": "image_references"
+     },
+     {
+      "value": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+      "role": "image_references"
+     },
+     {
+      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+      "role": "image_references"
+     },
+     {
+      "value": "234a7481-2e3e-42ed-8bce-29205259c509",
+      "role": "image_references"
+     },
+     {
+      "value": "a93b9d5e-c18e-4a59-8ad4-00644f3bb9ba",
+      "role": "image_references"
+     },
+     {
+      "value": "eb592973-c58a-4fba-9a32-0a8752f81ed9",
+      "role": "image_references"
+     },
+     {
+      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
+      "role": "audio_references"
+     },
+     {
+      "value": "e077de2e-a67f-401a-9801-5d11ad4a6048",
+      "role": "audio_references"
+     },
+     {
+      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
+      "role": "audio_references"
+     },
+     {
+      "value": "953eb113-eb1b-467c-968d-dd20dab47dbe",
+      "role": "audio_references"
+     },
+     {
+      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
+      "role": "audio_references"
+     },
+     {
+      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
+      "role": "audio_references"
+     },
+     {
+      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
+      "role": "audio_references"
+     }
+    ],
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image7 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6, @image7 speaks with the voice of @audio7. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocation: the family house and garden @image8 at night, gently falling snow, the string of lights hangs crookedly on the house. @image1, @image2, @image3, @image4, @image5, @image6 and @image7 appear holding sparklers.\n0-10s: Everyone stands together in the snowy garden with sparklers. @image4: \"This was the best Christmas ever.\"\n10-20s: @image1 raises a finger: \"And next year I'll do the tree all by myself...\" Everyone at once: \"NO!\" @image2 kisses @image1 on the cheek.\n20-30s: @image6 pats his pockets searching, his reading glasses sitting on his forehead: \"Where did I put my glasses?\" Everyone laughs. Final shot: the camera rises high above the house and garden into the falling snow."
+   }
+  }
+ ]
+}

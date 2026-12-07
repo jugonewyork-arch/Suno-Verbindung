@@ -184,6 +184,12 @@
       "sprache": "en",
       "inhalt": "wie v2, Papa ohne Stirnfleck, Lebkuchenherz handgroß",
       "ergebnis": "passt: kein Stirnfleck, Herz handgroß, Jana ab 21 s; im Schnitt als clip07_v3_ton, Cashback bezahlt (Rest 75)"
+    },
+    "clip06_hecke": {
+      "job_id": "82fdfd2d-3ef6-4de7-9d28-13a0df4fac8e",
+      "sprache": "en",
+      "dauer_s": 10,
+      "inhalt": "Ersatz für clip06_v3 0-5,7 s: Papa ohne Stirnfleck, Erik läuft vor der Hecke vorbei, Familie schleicht durchs Gartentor hinterher (Prompt in clip06_hecke_prompts.json)"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

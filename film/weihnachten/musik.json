@@ -1,0 +1,6 @@
+{
+  "hinweis": "Suno v6, instrumental, privat. Je Stück zwei Versionen; Download durch den Nutzer auf suno.com (Konto hat 0 Download-Credits). Kosten: 30 Suno-Credits.",
+  "A_weihnachtsthema": {"clips": [1, 9, 10, 11, 13, 14], "versionen": ["1a086c7a-d3ae-4a03-94a2-fcbecd9ede95", "cac7fdbd-ca58-4ace-85a2-a7b076d80216"], "dauer_s": 150},
+  "B_stummfilm_klavier": {"clips": [2, 3, 5, 10, 12], "versionen": ["90e7dd20-4dcd-4252-a74b-99f779d8915e", "006a006b-1f3b-43d9-a64e-a08fa41bd35e"], "dauer_s": 150},
+  "C_verfolgungsjagd": {"clips": [4, 6, 7, 8], "versionen": ["5b94355d-ac79-47a2-afff-0e0243d30556", "59c0ae8b-6704-4ac1-8b35-bfbbcd6ec455"], "dauer_s": 110}
+}

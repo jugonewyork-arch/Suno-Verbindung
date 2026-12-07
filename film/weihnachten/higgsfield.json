@@ -31,7 +31,15 @@
     "stimme_jana": "fbf43667-4fce-455a-b0ee-15dc2205f182",
     "stimme_jackie": "cf96d943-78af-4bdc-a5cc-a9fcc42358d3",
     "stimme_opa": "cc97754b-a412-4d5a-846e-1954c58bb7cf",
-    "stimme_erik": "9b870979-fd1e-4790-8370-b14ae22694bb"
+    "stimme_erik": "9b870979-fd1e-4790-8370-b14ae22694bb",
+    "stimme_papa_dunkel_higgsfield": "f8ed2828-c00c-404d-bec2-3dd90e493f26"
   },
-  "hinweis": "figur_* sind Upload-Medien-IDs, alle anderen sind Job-IDs (in medias[].value verwendbar)."
+  "hinweis": "figur_* sind Upload-Medien-IDs, alle anderen sind Job-IDs (in medias[].value verwendbar).",
+  "clips": {
+    "clip01_v1": {
+      "job_id": "5aabfb57-d433-45a2-b659-0058b16d3ecd",
+      "ergebnis": "Mama durch Jonas ersetzt; Papa-Sturz gut",
+      "cashback": true
+    }
+  }
 }

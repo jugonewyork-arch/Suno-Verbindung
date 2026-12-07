@@ -1,0 +1,12 @@
+{
+  "projekt": { "name": "Weihnachtsfilm – Die Geschenke-Jagd", "project_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f", "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f" },
+  "medien": {
+    "figur_papa": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
+    "figur_mama": "44c8b2e5-8493-4c28-a059-122d0e27148e",
+    "figur_jonas": "13ba0e98-ca04-4545-84bb-dc275f87c7a7",
+    "figur_jana": "3b9073cf-2bcc-40d6-89d4-c6000ce69bc0",
+    "figur_jackie": "cd66d241-55ae-450e-baa9-ec676184ea0f",
+    "figur_opa": "234a7481-2e3e-42ed-8bce-29205259c509",
+    "figur_erik": "b52964dc-9a0a-4194-aa40-147950bb7631"
+  }
+}

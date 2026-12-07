@@ -12,8 +12,8 @@ schnee = Schnee(120, 7)
 szenen = [('clip01_v5.mp4', 14.5), ('clip02_v2_ton.mp4', 14.5), ('clip05_v2_ton.mp4', 17.0),
           ('clip07_v3_ton.mp4', 14.0), ('clip08_v3_ton.mp4', 20.0), ('clip13_v1.mp4', 10.0)]
 SZ = 6.0                       # Sekunden je Szene
-FW, FH = 448, 252              # Fenstergroesse
-FX, FY = 36, 112
+FW, FH = 416, 234              # Fenstergroesse
+FX, FY = 28, 118
 
 zeilen = [('h1', 'Die Geschenke-Jagd'), ('', ''), ('h2', 'Mitwirkende'), ('r', 'Papa'), ('r', 'Mama'), ('r', 'Opa'),
           ('r', 'Jonas'), ('r', 'Jana'), ('r', 'Jackie'), ('r', 'Erik'), ('k', 'als Weihnachtsmann'), ('k', 'und neuer Nachbar'),
@@ -81,7 +81,7 @@ for i in range(N1):
     aus = rolle.crop((0, oy, RW, oy + H))
     a = Image.composite(aus.getchannel('A'), Image.new('L', (RW, H), 0), maske)
     aus.putalpha(a)
-    bg.alpha_composite(aus, (W - RW - 30, 0))
+    bg.alpha_composite(aus, (W - RW - 12, 0))
     im = bg.convert('RGB')
     if t < 0.5: im = blende(im, (0, 0, 0), 1 - t / 0.5)
     if t > 35.5: im = blende(im, (255, 255, 255), (t - 35.5) / 0.5)

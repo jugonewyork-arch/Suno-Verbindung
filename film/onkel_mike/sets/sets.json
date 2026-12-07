@@ -1,0 +1,32 @@
+[
+ {
+  "prompt": "cinematic film still, photorealistic, 35mm, warm christmas evening light, elegant festive dining room in a private house, long table set for nine with white tablecloth, crystal glasses, silver cutlery, candles, crystal chandelier, christmas tree in the corner, dark wood panelling, empty room, no people",
+  "out": "erik_esszimmer_5.png",
+  "seed": 5
+ },
+ {
+  "prompt": "cinematic film still, photorealistic, 35mm, warm christmas evening light, elegant festive dining room in a private house, long table set for nine with white tablecloth, crystal glasses, silver cutlery, candles, crystal chandelier, christmas tree in the corner, dark wood panelling, empty room, no people",
+  "out": "erik_esszimmer_17.png",
+  "seed": 17
+ },
+ {
+  "prompt": "cinematic film still, photorealistic, 35mm, warm christmas evening light, elegant festive dining room in a private house, long table set for nine with white tablecloth, crystal glasses, silver cutlery, candles, crystal chandelier, christmas tree in the corner, dark wood panelling, empty room, no people",
+  "out": "erik_esszimmer_29.png",
+  "seed": 29
+ },
+ {
+  "prompt": "cinematic film still, photorealistic, 35mm, warm christmas evening light, large professional stainless steel kitchen in a private house, gas range with copper pots hanging above, marble counter, christmas garland, warm evening light, empty room, no people",
+  "out": "erik_kueche_5.png",
+  "seed": 5
+ },
+ {
+  "prompt": "cinematic film still, photorealistic, 35mm, warm christmas evening light, large professional stainless steel kitchen in a private house, gas range with copper pots hanging above, marble counter, christmas garland, warm evening light, empty room, no people",
+  "out": "erik_kueche_17.png",
+  "seed": 17
+ },
+ {
+  "prompt": "cinematic film still, photorealistic, 35mm, warm christmas evening light, large professional stainless steel kitchen in a private house, gas range with copper pots hanging above, marble counter, christmas garland, warm evening light, empty room, no people",
+  "out": "erik_kueche_29.png",
+  "seed": 29
+ }
+]

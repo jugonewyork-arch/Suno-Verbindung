@@ -1,4 +1,4 @@
-file '../clips/clip01_v1.mp4'
+file '../clips/clip01_v2.mp4'
 file '../clips/clip02_v1.mp4'
 file '../clips/clip03_v1.mp4'
 file '../clips/clip04_v1.mp4'

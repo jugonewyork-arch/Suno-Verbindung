@@ -164,12 +164,19 @@
     "clip07_v2": {
       "job_id": "698c7b75-32cc-4652-a13c-54825499bd74",
       "sprache": "en",
-      "inhalt": "Familie sucht Erik auf dem Markt, Papa rutscht in den Lebkuchenstand, Jana: 'I found him! He's going up the sledding hill!'"
+      "inhalt": "Familie sucht Erik auf dem Markt, Papa rutscht in den Lebkuchenstand, Jana: 'I found him! He's going up the sledding hill!'",
+      "ergebnis": "passt: Jana erst ab 21 s, Kinder rennen los; im Schnitt als clip07_v2_ton, Cashback bezahlt"
     },
     "clip08_v2": {
       "job_id": "7235c491-c0ee-44c7-b09a-e7ea6b161296",
       "sprache": "en",
-      "inhalt": "Jonas am Seil 'Wait for meee!', Schnitt, alle drei auf dem Schlitten, Schneewehe, Jonas: 'Again!'"
+      "inhalt": "Jonas am Seil 'Wait for meee!', Schnitt, alle drei auf dem Schlitten, Schneewehe, Jonas: 'Again!'",
+      "ergebnis": "Fehler: vier Kinder (Mädchen doppelt), Jonas nach Schnitt weiter am Seil – neu als clip08_v3"
+    },
+    "clip08_v3": {
+      "job_id": "121da1fd-d941-4a3b-9b23-bb7710112994",
+      "sprache": "en",
+      "inhalt": "strenger: genau drei Personen, nach dem Schnitt sitzt Jonas hinten auf dem Schlitten"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

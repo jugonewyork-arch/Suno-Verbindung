@@ -61,9 +61,9 @@ Location: the kitchen {set_kueche}, flour everywhere. Only {M}, {JK} and {O} app
     (3, "The presents are gone!", ["set_wohnzimmer"], """
 Location: the living room {set_wohnzimmer} in the afternoon; the space under the tree is empty. Exactly six people appear in this clip: {JA}, {JO}, {JK}, {O}, {P} and {M}. Each of them appears exactly once in every shot: no duplicates, no look-alikes, no twins. {JA} is the small girl, {JK} is the much taller young woman. Everyone wears their normal clothes, clean, no flour, no string of lights. People only join and then stay in the room; nobody leaves, nobody is replaced.
 0-7s: {JA} walks alone into the quiet living room to the tree and kneels down: nothing under the tree. Fast push-in on the empty spot. {JA}, shocked: "The presents... are gone!"
-7-10s: {JA} jumps up and shouts toward the door: "Everybody! Come quick!"
-10-15s: One after another they rush in and stay: first {JO}, then {JK}, then {O}, then {P}, then {M}. Now all six stand in a loose half circle in front of the tree.
-15-22s: Comic chaos, everyone stays in place: {P} points at {O}: "Grandpa!" {O} points at {JO}: "Jonas!" {JO} points at {P}: "Dad!" Fingers jab back and forth.
+7-10s: {JA} jumps up but stays standing next to the tree, cups her hands around her mouth and shouts toward the open door: "Everybody! Come quick!" She never leaves the room; she stays in the picture for the whole clip.
+10-15s: One after another they rush in through the door and stay: first {JO}, then {JK}, then {O}, then {P}, and last {M}, all before 15 seconds. Now all six, including {JA}, stand in a loose half circle in front of the tree.
+15-22s: Comic chaos, everyone stays in place, {JA} watches wide-eyed in the middle: {P} points at {O}: "Grandpa!" {O} points at {JO}: "Jonas!" {JO} points at {P}: "Dad!" Fingers jab back and forth.
 22-27s: {M} whistles loudly with two fingers, everyone freezes mid-gesture. {M}: "Enough! Nobody leaves this house until we sort this out."
 27-30s: {JA} has walked to the large window; the window is closed, she stands behind the glass without touching it and stares outside: "Um... Mom?"
 """),

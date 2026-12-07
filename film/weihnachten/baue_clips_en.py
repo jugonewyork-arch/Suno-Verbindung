@@ -66,11 +66,11 @@ Location: the living room {set_wohnzimmer} in the afternoon; the space under the
 22-30s: {M} whistles loudly with two fingers, everyone freezes. {M}: "Enough! Nobody leaves this house until we sort this out." {JA} stands at the window staring outside: "Um... Mom?"
 """),
     (4, "The suspect", ["set_wohnzimmer", "set_haus_garten", "prop_sack"], """
-Locations: inside the living room {set_wohnzimmer} at the window, looking out onto the snowy garden {set_haus_garten}. {P}, {M}, {JO}, {JA}, {JK} and {O} are inside; {E} is outside carrying the red sack {prop_sack}.
-0-6s: {JA} presses her face against the window, the glass fogs up. Reverse shot into the snowy garden.
+Locations: inside the living room {set_wohnzimmer} at the window, looking out onto the snowy garden {set_haus_garten}. Inside are only {JA}, {JO}, {P}, {O} and {M}; every person appears exactly once in every shot, no duplicates, no look-alikes. {E} is outside carrying the red sack {prop_sack}.
+0-6s: Medium shot from inside: {JA} stands at the window with both palms flat on the glass, her face a hand's width away from the pane, not touching it; her breath fogs a small spot on the glass while she squints outside. Reverse shot into the snowy garden.
 6-14s: {E}, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack {prop_sack} over his shoulder, glances around cautiously and walks on.
-14-22s: The whole family crowds at the window, heads stacked on top of each other like a totem pole. {JO}: "He's got our presents!" {P}: "He's huge."
-22-30s: {JA} pulls on her beanie with a detective look: "Then we need a plan." {O} tries to sneak to the sofa: "I've got a plan: nap time." {M} pulls him back by the ear.
+14-22s: Shot from outside through the window: only three people stand side by side in one row at the window, {JO} on the left, {JA} in the middle, {P} on the right, nobody else. {JO}: "He's got our presents!" {P}, wide-eyed: "He's huge."
+22-30s: {JA} turns around and pulls on her red beanie with a detective look: "Then we need a plan." Behind her {O} tiptoes toward the sofa: "I've got a plan: nap time." {M} walks in and pulls him back by the ear. Exactly five people in this shot: {JA}, {JO}, {P}, {O} and {M}, each once.
 """),
     (5, "The trap", ["set_haus_garten"], """
 Location: the snowy front garden {set_haus_garten}. Only {P}, {JO}, {JA} and {JK} appear.

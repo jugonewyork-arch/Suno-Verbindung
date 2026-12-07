@@ -185,10 +185,6 @@
       "role": "image_references"
      },
      {
-      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
-      "role": "image_references"
-     },
-     {
       "value": "234a7481-2e3e-42ed-8bce-29205259c509",
       "role": "image_references"
      },
@@ -225,10 +221,6 @@
       "role": "audio_references"
      },
      {
-      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
-      "role": "audio_references"
-     },
-     {
       "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
       "role": "audio_references"
      },
@@ -237,7 +229,7 @@
       "role": "audio_references"
      }
     ],
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Jackie (older sister, young woman with long dark hair in a grey tracksuit), @image6 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image7 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6, @image7 speaks with the voice of @audio7. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocations: inside the living room @image8 at the window, looking out onto the snowy garden @image9. @image1, @image2, @image3, @image4, @image5 and @image6 are inside; @image7 is outside carrying the red sack @image10.\n0-6s: @image4 presses her face against the window, the glass fogs up. Reverse shot into the snowy garden.\n6-14s: @image7, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack @image10 over his shoulder, glances around cautiously and walks on.\n14-22s: The whole family crowds at the window, heads stacked on top of each other like a totem pole. @image3: \"He's got our presents!\" @image1: \"He's huge.\"\n22-30s: @image4 pulls on her beanie with a detective look: \"Then we need a plan.\" @image6 tries to sneak to the sofa: \"I've got a plan: nap time.\" @image2 pulls him back by the ear."
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Papa (man in a plain black tracksuit), @image2 Mama (woman with black hair in a bun and a floral top), @image3 Jonas (young boy in a red tracksuit), @image4 Jana (girl about 11 with long brown hair in a grey tracksuit), @image5 Grandpa (grandfather about 70 with a grey beard in a blue suit), @image6 Erik (giant man with a blond braided beard in a red Santa suit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3, @image4 speaks with the voice of @audio4, @image5 speaks with the voice of @audio5, @image6 speaks with the voice of @audio6. Keep every face, hairstyle, body and outfit exactly as in the reference images; all tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural English with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nLocations: inside the living room @image7 at the window, looking out onto the snowy garden @image8. Inside are only @image4, @image3, @image1, @image5 and @image2; every person appears exactly once in every shot, no duplicates, no look-alikes. @image6 is outside carrying the red sack @image9.\n0-6s: Medium shot from inside: @image4 stands at the window with both palms flat on the glass, her face a hand's width away from the pane, not touching it; her breath fogs a small spot on the glass while she squints outside. Reverse shot into the snowy garden.\n6-14s: @image6, a giant Santa with a blond braided beard, trudges through the garden carrying the bulging red sack @image9 over his shoulder, glances around cautiously and walks on.\n14-22s: Shot from outside through the window: only three people stand side by side in one row at the window, @image3 on the left, @image4 in the middle, @image1 on the right, nobody else. @image3: \"He's got our presents!\" @image1, wide-eyed: \"He's huge.\"\n22-30s: @image4 turns around and pulls on her red beanie with a detective look: \"Then we need a plan.\" Behind her @image5 tiptoes toward the sofa: \"I've got a plan: nap time.\" @image2 walks in and pulls him back by the ear. Exactly five people in this shot: @image4, @image3, @image1, @image5 and @image2, each once."
    }
   },
   {

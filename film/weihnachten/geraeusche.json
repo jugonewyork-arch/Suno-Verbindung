@@ -79,19 +79,19 @@
       "datei": "clip03/lachen_gross.mp3",
       "id": "epidemic_sound:686c70cf-a6fa-4e97-b802-e04bced081d4",
       "titel": "Crowds, Laughter, Audience, Large, Studio",
-      "ab_s": 20.9,
-      "laenge_s": 1.7,
+      "ab_s": 21.4,
+      "laenge_s": 1.8,
       "pegel_db": -4,
-      "wozu": "Fingerzeig-Streit (clip03_v2)"
+      "wozu": "nach dem Fingerzeig-Streit (clip03_v3)"
     },
     {
       "datei": "clip03/lachen_mittel.mp3",
       "id": "epidemic_sound:89f11e8d-67d5-4bd4-95fb-ac1c45374a62",
       "titel": "Crowds, Laughter, Audience, Comedy Club, 200 People, Komedia Comic Boom, Brighton 08",
-      "ab_s": 26.0,
-      "laenge_s": 2.6,
+      "ab_s": 26.65,
+      "laenge_s": 2.1,
       "pegel_db": -3,
-      "wozu": "alle erstarrt nach Mamas Ansage (clip03_v2)"
+      "wozu": "nach Mamas Ansage (clip03_v3)"
     }
   ],
   "clip04": [
@@ -113,5 +113,6 @@
       "pegel_db": -3,
       "wozu": "Opa schleicht weg, Mama zieht ihn am Ohr zurück (clip04_v3)"
     }
-  ]
+  ],
+  "bildausschnitt_clip03_v3": "0-4,6 s Ausschnitt 560x315 ab (0,120), 4,6-7,04 s Ausschnitt 752x423 ab (0,0), jeweils auf 854x480 hochskaliert: versteckt Geschenke unter dem Baum -> clips/clip03_v3_zoom.mp4"
 }

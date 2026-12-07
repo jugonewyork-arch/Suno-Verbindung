@@ -135,12 +135,13 @@
       "job_id": "f17cc5d5-4a2b-418f-878c-1718809baf45",
       "sprache": "en",
       "hinweis": "Jana allein am Baum, ruft die anderen, alle sauber, Jana am geschlossenen Fenster",
-      "ergebnis": "keine Doppelgänger; Jana läuft raus und fehlt beim Streit, Mama kommt erst ~21 s; im Schnitt (clip03_v3_ton), Cashback bezahlt"
+      "ergebnis": "ersetzt durch clip03_v3"
     },
     "clip03_v3": {
       "job_id": "f8b4d818-4dc1-4f7d-8818-9542ea8c703a",
       "sprache": "en",
-      "hinweis": "wie v2, aber Jana bleibt im Raum und ruft von dort; Mama vor 15 s"
+      "hinweis": "wie v2, aber Jana bleibt im Raum und ruft von dort; Mama vor 15 s",
+      "ergebnis": "Jana bleibt im Raum; Geschenke unter dem Baum in den ersten 7 s per Bildausschnitt versteckt; im Schnitt (clip03_v4_ton), Cashback bezahlt (lange Warteschlange)"
     }
   },
   "hinweis_tausch": "figur_mama/figur_jonas waren bis 7.12. vertauscht (Ursache für Jonas statt Mama in Clip 1, 2, 12); korrigiert.",

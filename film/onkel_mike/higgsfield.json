@@ -11,6 +11,39 @@
  "clips": {
   "szene1_v1": {
    "job_id": "f048ea81-2a0e-465d-8353-d50ebc4c811d",
+   "credits": 67.5,
+   "ergebnis": "gut, deutsch, Text stimmt"
+  },
+  "szene2_v1": {
+   "job_id": "9ceb3590-dcb6-4424-8563-c853e9a37ae3",
+   "credits": 67.5
+  },
+  "szene3_v1": {
+   "job_id": "431b6a17-ceee-4766-8de1-0aad87781786",
+   "credits": 67.5
+  },
+  "szene4_v1": {
+   "job_id": "95d1cc08-215e-4f7b-a102-afefa29e46f0",
+   "credits": 67.5
+  },
+  "szene5_v1": {
+   "job_id": "f938aed5-a5af-4411-8549-7c863f226512",
+   "credits": 67.5
+  },
+  "szene6_v1": {
+   "job_id": "40da992c-b57f-44c3-8acf-1c61bd219cf9",
+   "credits": 67.5
+  },
+  "szene7_v1": {
+   "job_id": "e0ce1a57-5269-42ff-b27a-e8b2b486c71d",
+   "credits": 67.5
+  },
+  "szene8_v1": {
+   "job_id": "2c63429a-8223-4a68-b7cb-1b84b5e10a4d",
+   "credits": 67.5
+  },
+  "szene9_v1": {
+   "job_id": "f4ff1997-2771-42ca-8da2-672bd00d660c",
    "credits": 67.5
   }
  }

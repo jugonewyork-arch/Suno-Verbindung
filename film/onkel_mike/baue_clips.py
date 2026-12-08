@@ -32,14 +32,14 @@ FIGUREN = {  # Platzhalter: (Name, Bild, Stimme, Beschreibung)
     "MI": ("Uncle Mike", "figur_mike", "kurz_opa",
            "tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron"),
     "E": ("Erik", "figur_erik", "kurz_erik",
-          "giant man with a blond braided beard in a red-and-white knitted Christmas sweater with a reindeer pattern"),
+          "giant man, 2.10 m tall, with a blond braided beard in a red-and-white knitted Christmas sweater with a reindeer pattern"),
     "EK": ("Erik", "figur_erik_koch", "kurz_erik",
-           "giant man with a blond braided beard in an elegant black chef's jacket and black apron"),
+           "giant man, 2.10 m tall, with a blond braided beard in an elegant black chef's jacket and black apron"),
 }
 
 STIL = ("Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, "
         "physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts.")
-SCHLUSS = ("Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, taller than everyone. "
+SCHLUSS = ("Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. "
            "Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain "
            "with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate "
            "lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. "

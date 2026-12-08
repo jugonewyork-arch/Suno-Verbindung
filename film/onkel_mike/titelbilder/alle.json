@@ -1,0 +1,52 @@
+[
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, cozy family kitchen at christmas, pots, pans and ladles flying through the air, a cloud of flour, cookie dough, warm light, snowy window",
+  "out": "kueche_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, cozy family kitchen at christmas, pots, pans and ladles flying through the air, a cloud of flour, cookie dough, warm light, snowy window",
+  "out": "kueche_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, christmas market at dusk, wooden stall with a big red lobster in an ice display, roast turkeys hanging, fairy lights, snow falling",
+  "out": "markt_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, christmas market at dusk, wooden stall with a big red lobster in an ice display, roast turkeys hanging, fairy lights, snow falling",
+  "out": "markt_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a frying pan with a huge burst of flames on a kitchen stove, a tall white chef's toque flying, sparks like stars, christmas kitchen",
+  "out": "flambe_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a frying pan with a huge burst of flames on a kitchen stove, a tall white chef's toque flying, sparks like stars, christmas kitchen",
+  "out": "flambe_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a huge golden roast turkey on a silver platter on a festive christmas dinner table, candles, chandelier, elegant dining room, snow outside",
+  "out": "truthahn_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a huge golden roast turkey on a silver platter on a festive christmas dinner table, candles, chandelier, elegant dining room, snow outside",
+  "out": "truthahn_23.png",
+  "seed": 23
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a tall white chef's toque and a wooden cooking spoon on a festive christmas table, golden stars, sparkling christmas lights, empty space at the top, no text",
+  "out": "titel_11.png",
+  "seed": 11
+ },
+ {
+  "prompt": "children's picture book illustration, watercolor and gouache, soft warm colors, whimsical, cozy christmas, a tall white chef's toque and a wooden cooking spoon on a festive christmas table, golden stars, sparkling christmas lights, empty space at the top, no text",
+  "out": "titel_23.png",
+  "seed": 23
+ }
+]

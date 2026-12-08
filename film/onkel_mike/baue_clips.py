@@ -27,7 +27,7 @@ FIGUREN = {  # Platzhalter: (Name, Bild, Stimme, Beschreibung)
     "P": ("Papa", "figur_papa", "kurz_papa", "man, 1.76 m tall, in a plain black tracksuit"),
     "M": ("Mama", "figur_mama", "kurz_mama", "petite woman, only 1.56 m tall, with straight shoulder-length black hair, a cream silk blouse, navy trousers and beige flats"),
     "JO": ("Jonas", "figur_jonas", "kurz_jonas",
-           "young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit"),
+           "young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit and white sports sneakers (never barefoot, never in socks or slippers)"),
     "JA": ("Jana", "figur_jana", "kurz_jana", "girl about 11, 1.45 m tall, with long brown hair in a grey tracksuit"),
     "JK": ("Jackie", "figur_jackie", "kurz_jackie",
            "older sister, young woman, 1.60 m tall, with long straight dark brown hair, pink hoop earrings, an oversized pink blazer over a black top, light acid-wash high-waist jeans with a black belt and white sneakers (same face and outfit as the reference, but filmed with clean modern colours, not the reference photo's vintage tint)"),

@@ -22,3 +22,7 @@
 - Videoclips für den Weihnachtsfilm weiter mit Seedance 2.5, 30 s, 480p erzeugen. Dass Higgsfield
   dabei automatisch zuerst den Seedance-Cashback abbucht, ist erlaubt (Entscheidung des Nutzers
   vom 7. Dezember 2026). Vor jedem Clip trotzdem Preis nennen und die Zusage des Nutzers einholen.
+- Figuren für künftige Familienfilme (Wunsch des Nutzers vom 8. Dezember 2026): Mama mit der Referenz
+  `film/onkel_mike/referenzen/mama_neu.png` (Higgsfield d8514465-66c9-4a05-a682-307b49508b74), Jackie mit
+  `film/onkel_mike/referenzen/jackie_neu.png` (Higgsfield 996c4770-1091-47e7-97e4-af8f06257ef1), Jonas immer in
+  Sportschuhen. Größen: Mama 1,56 m, Papa 1,76, Onkel Mike/Opa 1,89, Jackie 1,60, Jana 1,45, Jonas 1,30, Erik 2,10 m.

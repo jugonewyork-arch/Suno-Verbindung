@@ -15,22 +15,30 @@ ALT = json.loads((HIER.parent / "weihnachten" / "higgsfield.json").read_text())[
 NEU = {
     "figur_mike": "4f7be318-517c-42a2-811c-4808f4a87cd2",       # Seedream: Opa als Koch (Variante B)
     "figur_erik_koch": "e82283f0-abeb-4c5f-88a8-cafba3a3de3d",  # Seedream: Erik in schwarzer Kochjacke
-    "figur_mama": "d8514465-66c9-4a05-a682-307b49508b74",       # neue Mama-Referenz vom Nutzer (8.12.2026)
-    "figur_jackie": "996c4770-1091-47e7-97e4-af8f06257ef1",     # neue Jackie-Referenz vom Nutzer (8.12.2026)
     "set_erik_esszimmer": "7ec18abc-5beb-49fd-9d97-6ffa2eaf4b2c",
     "set_erik_kueche": "bee6aac2-2a1c-4900-b57d-05777d638a4f",
 }
-IDS = {**ALT, **NEU}
+# Neue Looks vom Nutzer (8.12.2026): ab dem nächsten Film verwenden. Dieser Film bleibt bei den
+# alten Looks, weil Szene 1–9 schon damit gedreht sind (Entscheidung des Nutzers vom 8.12.2026).
+NEUE_LOOKS = False
+NEU_REFERENZEN = {
+    "figur_mama": "d8514465-66c9-4a05-a682-307b49508b74",       # referenzen/mama_neu.png
+    "figur_jackie": "996c4770-1091-47e7-97e4-af8f06257ef1",     # referenzen/jackie_neu.png
+}
+IDS = {**ALT, **NEU, **(NEU_REFERENZEN if NEUE_LOOKS else {})}
 ORDNER = "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f"
 
 FIGUREN = {  # Platzhalter: (Name, Bild, Stimme, Beschreibung)
     "P": ("Papa", "figur_papa", "kurz_papa", "man, 1.76 m tall, in a plain black tracksuit"),
-    "M": ("Mama", "figur_mama", "kurz_mama", "petite woman, only 1.56 m tall, with straight shoulder-length black hair, a cream silk blouse, navy trousers and beige flats"),
+    "M": ("Mama", "figur_mama", "kurz_mama", ("petite woman, only 1.56 m tall, with straight shoulder-length black hair, a cream silk blouse, navy trousers and beige flats"
+          if NEUE_LOOKS else "petite woman, only 1.56 m tall, with black hair in a bun and a floral top")),
     "JO": ("Jonas", "figur_jonas", "kurz_jonas",
-           "young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit and white sports sneakers (never barefoot, never in socks or slippers)"),
+           "young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit"
+           + (" and white sports sneakers (never barefoot, never in socks or slippers)" if NEUE_LOOKS else "")),
     "JA": ("Jana", "figur_jana", "kurz_jana", "girl about 11, 1.45 m tall, with long brown hair in a grey tracksuit"),
     "JK": ("Jackie", "figur_jackie", "kurz_jackie",
-           "older sister, young woman, 1.60 m tall, with long straight dark brown hair, pink hoop earrings, an oversized pink blazer over a black top, light acid-wash high-waist jeans with a black belt and white sneakers (same face and outfit as the reference, but filmed with clean modern colours, not the reference photo's vintage tint)"),
+           ("older sister, young woman, 1.60 m tall, with long straight dark brown hair, pink hoop earrings, an oversized pink blazer over a black top, light acid-wash high-waist jeans with a black belt and white sneakers (same face and outfit as the reference, but filmed with clean modern colours, not the reference photo's vintage tint)"
+            if NEUE_LOOKS else "older sister, young woman, 1.60 m tall, with long dark hair in a grey tracksuit")),
     "MI": ("Uncle Mike", "figur_mike", "kurz_opa",
            "tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron"),
     "E": ("Erik", "figur_erik", "kurz_erik",

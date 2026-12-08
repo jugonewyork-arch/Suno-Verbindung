@@ -48,5 +48,17 @@
     }
   },
   "figur_mama_neu": "d8514465-66c9-4a05-a682-307b49508b74 (Referenz vom Nutzer, ab 8.12.2026 für Mama in allen Filmen)",
-  "figur_jackie_neu": "996c4770-1091-47e7-97e4-af8f06257ef1 (Referenz vom Nutzer, ab 8.12.2026 für Jackie)"
+  "figur_jackie_neu": "996c4770-1091-47e7-97e4-af8f06257ef1 (Referenz vom Nutzer, ab 8.12.2026 für Jackie)",
+  "pruefung_szenen_2_9": {
+    "2": "Weihnachtsmarkt, Hummer zwickt Papa, Papa im Schnee – gut; Jonas-Jacke mit Adidas-Logo",
+    "3": "Pizzateig an der Decke, fällt Mike auf den Kopf – gut; Jackie noch alt (grauer Anzug)",
+    "4": "Hummer 'Klaus' im Wohnzimmer – gut; Adidas-Logo bei Jonas",
+    "5": "Flambé + Mehlexplosion – sehr gut",
+    "6": "Truthahn passt nicht in den Ofen, Erik draußen mit Truthahn – gut",
+    "7": "Erik und Mike im Garten – Text gut, aber zu viele Mädchen (Jana/Jackie mehrfach), Erik kaum größer als Mike",
+    "8": "Kochduell in Eriks Profiküche – sehr gut, Erik in schwarzer Kochjacke",
+    "9": "Festessen im Esszimmer, Torte explodiert – gut; Adidas-Logo bei Jonas",
+    "ton": "alle Dialoge auf Deutsch und verständlich (Whisper medium)",
+    "alle": "Mama und Jackie noch mit alten Referenzen; Jonas ohne gezielte Sportschuhe"
+  }
 }

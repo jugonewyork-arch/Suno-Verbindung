@@ -82,5 +82,17 @@
       "6V": "Erik mit Truthahn, Mike und Papa am Küchenfenster – gut",
       "ergebnis": "Ausgabe je 15,04 s nur neue Handlung; Rohschnitt v2 = 7:46"
     }
+  },
+  "musik": {
+    "vorspann": "308b73a4-c250-4ba8-ab97-99642896654c (30 s)",
+    "abspann": "a3e895f0-9933-4daf-99fa-b62db6a4a31e (45 s)",
+    "modell": "elevenlabs_music_v2_5",
+    "kosten": 10.9
+  },
+  "endfassung": {
+    "datei": "schnitt/Onkel_Mike_der_Sternekoch_Endfassung.mp4",
+    "dauer_s": 540.58,
+    "sync": "0 ms an 26 Messpunkten",
+    "titelbilder": "kueche_11, markt_23, flambe_23, truthahn_11, titel_11 (SDXL-Turbo lokal); Logo und Schlussbild vom ersten Film"
   }
 }

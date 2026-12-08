@@ -26,6 +26,10 @@ NEU_REFERENZEN = {
     "figur_jackie": "996c4770-1091-47e7-97e4-af8f06257ef1",     # referenzen/jackie_neu.png
 }
 IDS = {**ALT, **NEU, **(NEU_REFERENZEN if NEUE_LOOKS else {})}
+# Ausgangsvideo der Verlängerungen: letzte 15 s jeder Szene als Upload (max. 45,0 s erlaubt,
+# die Szenen haben 45,04 s)
+JOBS = {"1": "e3215a38-04b3-42c6-9833-059183432fba", "3": "70bf5644-a36a-4977-b470-c5646cc5ae31",
+        "4": "49561692-29c4-4a77-844a-306b27b42031", "6": "31df02be-7641-4f2f-88c5-c6a23e579d9a"}
 ORDNER = "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f"
 
 FIGUREN = {  # Platzhalter: (Name, Bild, Stimme, Beschreibung)
@@ -168,6 +172,16 @@ def baue(text, sets, figuren):
     return kopf + "\n\n" + t, medias
 
 
+def baue_verlaengerung(text, figuren):
+    """Happy-Wan-Verlängerung nimmt nur das Ausgangsvideo an (keine Bild-/Stimmreferenzen):
+    Figuren werden mit Namen und Aussehen beschrieben, Stimmen kommen aus dem Video."""
+    beschr = [f"{FIGUREN[k][0]} ({FIGUREN[k][3]})" for k in figuren]
+    t = re.sub(r"\{(\w+)\}", lambda m: FIGUREN[m.group(1)][0], text.strip())
+    kopf = (f"{STIL} People in this scene: {', '.join(beschr)}. Every person keeps exactly the face, voice, "
+            f"body and outfit they have in the input video. {SCHLUSS}")
+    return kopf + "\n\n" + t
+
+
 def figuren_in(text):
     return [k for k in FIGUREN if "{" + k + "}" in text]
 
@@ -180,10 +194,10 @@ for nr, titel, sets, text in SZENEN:
         "generate_audio": True, "folder_id": ORDNER, "prompt": prompt, "medias": medias}})
     if nr in VERLAENGERUNG:
         vtext = VERLAENGERUNG[nr]
-        vprompt, vmedias = baue(vtext, [], FIG_VERL[nr])
+        vprompt = baue_verlaengerung(vtext, FIG_VERL[nr])
         out.append({"szene": nr + "V", "titel": titel + " (Verlängerung)", "params": {
             "model": "happy_wan", "mode": "video_extend", "duration": 15, "resolution": "480p",
             "aspect_ratio": "16:9", "generate_audio": True, "folder_id": ORDNER, "prompt": vprompt,
-            "medias": [{"value": "<JOB_ID_SZENE_" + nr + ">", "role": "video_references"}] + vmedias}})
+            "medias": [{"value": JOBS.get(nr, "<JOB_ID_SZENE_" + nr + ">"), "role": "video_references"}]}})
 (HIER / "clips.json").write_text(json.dumps({"requests": out}, ensure_ascii=False, indent=1))
 print(len(out), "Clips")

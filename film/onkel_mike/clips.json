@@ -79,35 +79,11 @@
     "aspect_ratio": "16:9",
     "generate_audio": true,
     "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), @image2 Papa (man, 1.76 m tall, in a plain black tracksuit), @image3 Jackie (older sister, young woman, 1.60 m tall, with long dark hair in a grey tracksuit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same place, same people, same clothes, same lighting.\n0-8s: Everyone marches off along the snowy path in a line like soldiers, @image1 in front waving a ladle like a baton: \"Tempo, Tempo!\" @image2, still with the pot on his head, walks straight into the lamppost with a loud bong.\n8-15s: @image2 wobbles, lifts the pot a little and says weakly: \"Ich hab nichts gesehen.\" @image3 takes him by the arm and leads him on.",
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. People in this scene: Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), Papa (man, 1.76 m tall, in a plain black tracksuit), Jackie (older sister, young woman, 1.60 m tall, with long dark hair in a grey tracksuit). Every person keeps exactly the face, voice, body and outfit they have in the input video. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same place, same people, same clothes, same lighting.\n0-8s: Everyone marches off along the snowy path in a line like soldiers, Uncle Mike in front waving a ladle like a baton: \"Tempo, Tempo!\" Papa, still with the pot on his head, walks straight into the lamppost with a loud bong.\n8-15s: Papa wobbles, lifts the pot a little and says weakly: \"Ich hab nichts gesehen.\" Jackie takes him by the arm and leads him on.",
     "medias": [
      {
-      "value": "<JOB_ID_SZENE_1>",
+      "value": "e3215a38-04b3-42c6-9833-059183432fba",
       "role": "video_references"
-     },
-     {
-      "value": "4f7be318-517c-42a2-811c-4808f4a87cd2",
-      "role": "image_references"
-     },
-     {
-      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
-      "role": "image_references"
-     },
-     {
-      "value": "cd66d241-55ae-450e-baa9-ec676184ea0f",
-      "role": "image_references"
-     },
-     {
-      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
-      "role": "audio_references"
-     },
-     {
-      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
-      "role": "audio_references"
-     },
-     {
-      "value": "1a1e9cd2-63b2-43f6-8c0f-95b80e4468b0",
-      "role": "audio_references"
      }
     ]
    }
@@ -235,27 +211,11 @@
     "aspect_ratio": "16:9",
     "generate_audio": true,
     "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), @image2 Jonas (young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same kitchen, same people, same clothes.\n0-8s: While everyone laughs at @image1, close-up of the counter: the live lobster quietly climbs out of the shopping bag, slides down to the floor and scuttles towards the door.\n8-15s: @image2 notices it, points and says: \"Ähm ... Onkel Mike? Der Hummer haut ab!\" @image1 turns around with dough still on his head: \"Hinterher!\"",
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. People in this scene: Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), Jonas (young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit). Every person keeps exactly the face, voice, body and outfit they have in the input video. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same kitchen, same people, same clothes.\n0-8s: While everyone laughs at Uncle Mike, close-up of the counter: the live lobster quietly climbs out of the shopping bag, slides down to the floor and scuttles towards the door.\n8-15s: Jonas notices it, points and says: \"Ähm ... Onkel Mike? Der Hummer haut ab!\" Uncle Mike turns around with dough still on his head: \"Hinterher!\"",
     "medias": [
      {
-      "value": "<JOB_ID_SZENE_3>",
+      "value": "70bf5644-a36a-4977-b470-c5646cc5ae31",
       "role": "video_references"
-     },
-     {
-      "value": "4f7be318-517c-42a2-811c-4808f4a87cd2",
-      "role": "image_references"
-     },
-     {
-      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
-      "role": "image_references"
-     },
-     {
-      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
-      "role": "audio_references"
-     },
-     {
-      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
-      "role": "audio_references"
      }
     ]
    }
@@ -339,35 +299,11 @@
     "aspect_ratio": "16:9",
     "generate_audio": true,
     "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), @image2 Papa (man, 1.76 m tall, in a plain black tracksuit), @image3 Jonas (young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same living room, same people, same clothes.\n0-8s: The lobster Klaus now sits in a washing tub with water next to the Christmas tree; @image3 carefully puts a tiny Santa hat on it; everyone kneels around the tub.\n8-15s: @image1 stands up and rubs his hands: \"Plan B: Flambé!\" @image2, nervously: \"Plan B klingt gefährlich.\"",
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. People in this scene: Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), Papa (man, 1.76 m tall, in a plain black tracksuit), Jonas (young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit). Every person keeps exactly the face, voice, body and outfit they have in the input video. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same living room, same people, same clothes.\n0-8s: The lobster Klaus now sits in a washing tub with water next to the Christmas tree; Jonas carefully puts a tiny Santa hat on it; everyone kneels around the tub.\n8-15s: Uncle Mike stands up and rubs his hands: \"Plan B: Flambé!\" Papa, nervously: \"Plan B klingt gefährlich.\"",
     "medias": [
      {
-      "value": "<JOB_ID_SZENE_4>",
+      "value": "49561692-29c4-4a77-844a-306b27b42031",
       "role": "video_references"
-     },
-     {
-      "value": "4f7be318-517c-42a2-811c-4808f4a87cd2",
-      "role": "image_references"
-     },
-     {
-      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
-      "role": "image_references"
-     },
-     {
-      "value": "44c8b2e5-8493-4c28-a059-122d0e27148e",
-      "role": "image_references"
-     },
-     {
-      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
-      "role": "audio_references"
-     },
-     {
-      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
-      "role": "audio_references"
-     },
-     {
-      "value": "55e553a6-372d-493c-82e7-4c32536dd75b",
-      "role": "audio_references"
      }
     ]
    }
@@ -491,35 +427,11 @@
     "aspect_ratio": "16:9",
     "generate_audio": true,
     "folder_id": "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f",
-    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. Cast: @image1 Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), @image2 Papa (man, 1.76 m tall, in a plain black tracksuit), @image3 Erik (giant man, 2.10 m tall, with a blond braided beard in a red-and-white knitted Christmas sweater with a reindeer pattern). Voices: @image1 speaks with the voice of @audio1, @image2 speaks with the voice of @audio2, @image3 speaks with the voice of @audio3. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same place, same people, same clothes.\n0-8s: @image1 and @image2 lean out of the kitchen window. @image1: \"Guter Fang!\" @image3 inspects the turkey like an expert: \"Zu wenig Butter. Zu viel Kraft.\"\n8-15s: @image1, offended: \"Und wer sind Sie?\" @image3 smiles and lifts the turkey like a trophy: \"Erik. Ich wohne nebenan.\"",
+    "prompt": "Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts. People in this scene: Uncle Mike (tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron), Papa (man, 1.76 m tall, in a plain black tracksuit), Erik (giant man, 2.10 m tall, with a blond braided beard in a red-and-white knitted Christmas sweater with a reindeer pattern). Every person keeps exactly the face, voice, body and outfit they have in the input video. Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, 2.10 m tall, clearly taller than everyone. Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. No subtitles, no on-screen text, no logos.\n\nContinue this exact scene seamlessly for 15 more seconds, same place, same people, same clothes.\n0-8s: Uncle Mike and Papa lean out of the kitchen window. Uncle Mike: \"Guter Fang!\" Erik inspects the turkey like an expert: \"Zu wenig Butter. Zu viel Kraft.\"\n8-15s: Uncle Mike, offended: \"Und wer sind Sie?\" Erik smiles and lifts the turkey like a trophy: \"Erik. Ich wohne nebenan.\"",
     "medias": [
      {
-      "value": "<JOB_ID_SZENE_6>",
+      "value": "31df02be-7641-4f2f-88c5-c6a23e579d9a",
       "role": "video_references"
-     },
-     {
-      "value": "4f7be318-517c-42a2-811c-4808f4a87cd2",
-      "role": "image_references"
-     },
-     {
-      "value": "2656ce17-381f-43b8-b3c5-82c455d13dbc",
-      "role": "image_references"
-     },
-     {
-      "value": "b52964dc-9a0a-4194-aa40-147950bb7631",
-      "role": "image_references"
-     },
-     {
-      "value": "bcc95ffd-973f-4672-82e1-4a64957afed7",
-      "role": "audio_references"
-     },
-     {
-      "value": "8edf2746-9096-4fb3-9abd-71b5b0c9e153",
-      "role": "audio_references"
-     },
-     {
-      "value": "0f29e7e0-8f37-499e-9d73-e8bf3b8e0cbd",
-      "role": "audio_references"
      }
     ]
    }

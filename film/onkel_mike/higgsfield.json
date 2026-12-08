@@ -60,5 +60,20 @@
     "9": "Festessen im Esszimmer, Torte explodiert – gut; Adidas-Logo bei Jonas",
     "ton": "alle Dialoge auf Deutsch und verständlich (Whisper medium)",
     "alle": "Mama und Jackie noch mit alten Referenzen; Jonas ohne gezielte Sportschuhe"
+  },
+  "verlaengerungen": {
+    "hinweis": "Happy-Wan-Verlängerung: nur Ausgangsvideo (max. 45,0 s), keine Bild-/Stimmreferenzen; deshalb die letzten 15 s jeder Szene hochgeladen (clips/szeneN_ende15.mp4)",
+    "eingang": {
+      "1": "e3215a38-04b3-42c6-9833-059183432fba",
+      "3": "70bf5644-a36a-4977-b470-c5646cc5ae31",
+      "4": "49561692-29c4-4a77-844a-306b27b42031",
+      "6": "31df02be-7641-4f2f-88c5-c6a23e579d9a"
+    },
+    "jobs": {
+      "1V": "63e99a47-ef6b-4fc2-b443-025396daff19",
+      "3V": "4bd10157-787d-4db8-a430-afc34936a826",
+      "4V": "33932170-eda4-4fea-8689-e392c90e2311",
+      "6V": "f4504cd2-49e3-4b37-ad31-588d29504a3e"
+    }
   }
 }

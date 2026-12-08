@@ -22,15 +22,15 @@ IDS = {**ALT, **NEU}
 ORDNER = "f5a45e8d-9e5f-48f3-8789-27e2f850ec5f"
 
 FIGUREN = {  # Platzhalter: (Name, Bild, Stimme, Beschreibung)
-    "P": ("Papa", "figur_papa", "kurz_papa", "man in a plain black tracksuit"),
-    "M": ("Mama", "figur_mama", "kurz_mama", "woman with black hair in a bun and a floral top"),
+    "P": ("Papa", "figur_papa", "kurz_papa", "man, 1.76 m tall, in a plain black tracksuit"),
+    "M": ("Mama", "figur_mama", "kurz_mama", "petite woman, only 1.56 m tall, with black hair in a bun and a floral top"),
     "JO": ("Jonas", "figur_jonas", "kurz_jonas",
-           "young boy about 8 with dark chin-length hair and straight bangs, in a red tracksuit"),
-    "JA": ("Jana", "figur_jana", "kurz_jana", "girl about 11 with long brown hair in a grey tracksuit"),
+           "young boy about 8, 1.30 m tall, with dark chin-length hair and straight bangs, in a red tracksuit"),
+    "JA": ("Jana", "figur_jana", "kurz_jana", "girl about 11, 1.45 m tall, with long brown hair in a grey tracksuit"),
     "JK": ("Jackie", "figur_jackie", "kurz_jackie",
-           "older sister, young woman with long dark hair in a grey tracksuit"),
+           "older sister, young woman, 1.60 m tall, with long dark hair in a grey tracksuit"),
     "MI": ("Uncle Mike", "figur_mike", "kurz_opa",
-           "man about 70 with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron"),
+           "tall man about 70, 1.89 m, with a grey beard in a white chef's jacket, tall white chef's toque, red neckerchief and white apron"),
     "E": ("Erik", "figur_erik", "kurz_erik",
           "giant man with a blond braided beard in a red-and-white knitted Christmas sweater with a reindeer pattern"),
     "EK": ("Erik", "figur_erik_koch", "kurz_erik",
@@ -39,7 +39,8 @@ FIGUREN = {  # Platzhalter: (Name, Bild, Stimme, Beschreibung)
 
 STIL = ("Live-action cinematic Christmas family comedy, 16:9, warm cozy lighting, 35mm film look, "
         "physical slapstick timing like classic silent-film comedy, multi-shot with clean cuts.")
-SCHLUSS = ("Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain "
+SCHLUSS = ("Body heights must stay consistent: Uncle Mike 1.89 m is the tallest of the family, Papa 1.76 m, Jackie 1.60 m, Mama 1.56 m, Jana 1.45 m, Jonas 1.30 m; Erik is a giant, taller than everyone. "
+           "Keep every face, hairstyle, body and outfit exactly as in the reference images; tracksuits are plain "
            "with three side stripes and no logos. All dialogue is spoken in natural, clear German with accurate "
            "lip sync, only by the named speaker. Audio: dialogue and sound effects only, no background music. "
            "No subtitles, no on-screen text, no logos.")

@@ -91,8 +91,9 @@
   },
   "endfassung": {
     "datei": "schnitt/Onkel_Mike_der_Sternekoch_Endfassung.mp4",
-    "dauer_s": 540.58,
-    "sync": "0 ms an 26 Messpunkten",
-    "titelbilder": "kueche_11, markt_23, flambe_23, truthahn_11, titel_11 (SDXL-Turbo lokal); Logo und Schlussbild vom ersten Film"
+    "dauer_s": 529.5,
+    "sync": "< 1 ms an allen Clip-Stücken",
+    "titelbilder": "kueche_11, markt_23, flambe_23, truthahn_11, titel_11 (SDXL-Turbo lokal); Logo und Schlussbild vom ersten Film",
+    "schnitte": "fremder Mann statt Papa entfernt: 4V ab 8,21 s, 6V 0–2,0 s und 7,96–10,21 s (Nutzerwunsch 8.12.2026)"
   }
 }

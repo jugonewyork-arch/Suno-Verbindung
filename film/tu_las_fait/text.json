@@ -1,0 +1,27 @@
+{
+ "titel_fr": "Tu l'as fait",
+ "titel_de": "Du hast es getan",
+ "zeilen": [
+  {"s": 0.00, "e": 3.60, "fr": "Tu l'as fait, mais c'est toujours la même fin", "de": "Du hast es getan, doch es bleibt dasselbe Ende"},
+  {"s": 3.60, "e": 7.15, "fr": "qui recommence, tu n'entends pas ma peine", "de": "das von vorn beginnt – du hörst meinen Kummer nicht"},
+  {"s": 7.15, "e": 11.60, "fr": "On en fait quoi ? Est-ce que tu m'aimes ?", "de": "Was machen wir daraus? Liebst du mich?"},
+  {"s": 11.60, "e": 14.80, "fr": "On va où ? On verra bien", "de": "Wohin gehen wir? Wir werden sehen"},
+  {"s": 14.80, "e": 19.10, "fr": "On ira d'abord chez toi ou chez moi", "de": "Gehen wir erst zu dir oder zu mir?"},
+  {"s": 19.10, "e": 24.40, "fr": "Dis-moi tout, j'ai envie de toi", "de": "Erzähl mir alles – ich sehne mich nach dir"},
+  {"s": 24.70, "e": 30.75, "fr": "J'aime tes yeux quand ils me regardent comme ça", "de": "Ich liebe deine Augen, wenn sie mich so ansehen"},
+  {"s": 30.75, "e": 37.30, "fr": "J'te suivrai au bout du monde s'il le faut", "de": "Ich folge dir bis ans Ende der Welt, wenn es sein muss"},
+  {"s": 38.20, "e": 42.25, "fr": "On ira danser jusqu'au petit matin", "de": "Wir tanzen bis zum frühen Morgen"},
+  {"s": 42.25, "e": 46.30, "fr": "Faire des projets, se dire qu'on s'aime", "de": "Pläne schmieden, uns sagen, dass wir uns lieben"},
+  {"s": 46.30, "e": 50.00, "fr": "Se promettre d'être là, à la vie, à la mort", "de": "Uns versprechen, füreinander da zu sein – im Leben und im Tod"},
+  {"s": 50.00, "e": 54.20, "fr": "Et puis recommencer", "de": "Und dann von vorn beginnen"},
+  {"s": 54.20, "e": 57.55, "fr": "Encore plus fort", "de": "Noch stärker als zuvor"},
+  {"s": 57.55, "e": 61.95, "fr": "J'écris ton nom au creux de mes pensées", "de": "Ich schreibe deinen Namen tief in meine Gedanken"},
+  {"s": 61.95, "e": 64.75, "fr": "Je danse avec toi", "de": "Ich tanze mit dir"},
+  {"s": 64.75, "e": 70.30, "fr": "Je t'aime", "de": "Ich liebe dich"},
+  {"s": 70.30, "e": 75.25, "fr": "J'ai pris ton nom sur mon cœur à jamais", "de": "Deinen Namen trage ich für immer auf meinem Herzen"},
+  {"s": 75.25, "e": 82.00, "fr": "Tu es ma moitié, mon autre moi", "de": "Du bist meine Hälfte, mein anderes Ich"},
+  {"s": 82.80, "e": 89.90, "fr": "Dans le silence de nos nuits étoilées", "de": "In der Stille unserer Sternennächte"},
+  {"s": 89.90, "e": 96.50, "fr": "J'écris ton nom pour l'éternité", "de": "schreibe ich deinen Namen für die Ewigkeit"}
+ ],
+ "hinweis": "Text nach Whisper (Gesang mit Demucs getrennt). Unsicher: Zeile 11 'mal' -> 'là', Zeile 16 'Je t'aimais' -> 'Je t'aime', Zeile 17 'pris'. Zeitstempel = erstes Wort jeder Zeile."
+}

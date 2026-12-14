@@ -14,3 +14,8 @@ Suno: v6, erzeugt am 14.12.2026, privat.
 - Version A: 1fe25d94-bdd1-4bf8-a20c-428710aa25e4 (3:35, ausklingend)
 - Version B: e269acff-1044-4989-bf3e-1c749a6df6f7 (3:35, ausgeblendet)
 - Vorher abgelehnt (Filter „copyrighted material“, keine Credits): Goethe „Nähe des Geliebten“.
+
+Video: Paris-Video (wie Psalm 16) mit Motion-Graphik des Liedtexts nach Sunos Wort-Zeitpunkten
+(`motion_ut.py`, `text.json`), 720x1280, letztes Bild auf 3:35 verlängert. In Suno als Visual hochgeladen
+(Asset ast_01a27332-68b0-7385-b835-47504df0bdbf) und mit Version A zusammengeschnitten
+(Render ast_01a27334-49d8-7d2b-9da7-70e6845a7edf, Editor https://suno.com/visual/cmp_01a27334-47ec-7a96-aec3-3f26057ae5c2).

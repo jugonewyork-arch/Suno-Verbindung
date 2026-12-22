@@ -1,6 +1,6 @@
 # Weihnachts-Hook „O selige Nacht“
 
-Stand 22. Dezember 2026. Noch nichts erzeugt: Es fehlen die Zusage zum Preis und die MP3 des Liedes.
+Verworfen am 22. Dezember 2026: Das Lied ist nicht zum Download freigeschaltet. Nichts erzeugt.
 
 - **Lied:** „O selige Nacht – Christoph Bernhard Verspoell“, Suno 7f5422fa-2a38-48b0-8182-48db2c057a69
 - **Stelle:** Strophe 1, 11,1 s bis 36,1 s (25 s). Gesang von 11,33 s bis 34,55 s, Strophe 2 beginnt erst bei 37,22 s.

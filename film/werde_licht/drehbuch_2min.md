@@ -1,6 +1,6 @@
 # „Mache dich auf, werde licht“ – Video von 2 Minuten
 
-Stand 22. Dezember 2026. Clip 1 ist erzeugt (26 Credits), siehe Abschnitt „Erzeugt“.
+Stand 22. Dezember 2026. Beendet: Der Nutzer möchte kein Mitsingen mehr. Nur Clip 1 wurde erzeugt (26 Credits). Weiter mit `film/new_york_60er`.
 
 - **Lied:** Suno ea20f790-9ef6-41f1-861c-3aea6f33972b, Ausschnitt 21,6–139,8 s (118,2 s), am Ende 2 s ausgeblendet
 - **Stimme:** ein Mann (hoher Tenor), vom Nutzer am 22. Dezember 2026 bestätigt; Sunos Hörassistent lag mit „Frau“ falsch. Der Mann singt die Hauptstimme, ab und zu singt ein Chor im Hintergrund (Angabe des Nutzers). Die Frau spielt mit geschlossenem Mund. Der Chor sind die Leute mit den Laternen, klein und unscharf hinter dem Paar.

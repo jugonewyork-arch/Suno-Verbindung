@@ -5,7 +5,7 @@ Ersetzt „O selige Nacht“, weil dieses Lied bei Suno nicht zum Download freig
 
 - **Lied:** „Jesaja 60 – Mache dich auf werde licht“, Suno ea20f790-9ef6-41f1-861c-3aea6f33972b (bereits freigeschaltet, privat)
 - **Stelle:** Schlussrefrain 347,95 s bis Liedende 371,64 s, mit Stille auf 24 s ergänzt
-- **Stimmen:** Frau und Mann (laut Suno-Hörassistent)
+- **Stimmen:** unsicher. Suno-Hörassistent sagte für den Schlussrefrain erst „Frau und Mann“, bei der genaueren Abfrage „nur Frau“. Fast das ganze Lied klingt für ihn nach einer Frau solo (192–204 s Chor).
 - **Modell:** Muse Video 2 (Higgsfield `muse_video_2_0`), 9:16, 720p, 24 s
 - **Referenzen (Higgsfield):** Mann a1c319b2-a2c5-4238-8323-250af29e898f, Frau a7e1d19d-9959-4e0c-a465-f5f61b6b7090
 

@@ -1,6 +1,6 @@
 # „Mache dich auf, werde licht“ – Video von 2 Minuten
 
-Stand 22. Dezember 2026. Noch nichts erzeugt, es fehlt die Zusage zum Preis (119 Credits).
+Stand 22. Dezember 2026. Clip 1 ist erzeugt (26 Credits), siehe Abschnitt „Erzeugt“.
 
 - **Lied:** Suno ea20f790-9ef6-41f1-861c-3aea6f33972b, Ausschnitt 21,6–139,8 s (118,2 s), am Ende 2 s ausgeblendet
 - **Stimme:** ein Mann (hoher Tenor), vom Nutzer am 22. Dezember 2026 bestätigt; Sunos Hörassistent lag mit „Frau“ falsch. Der Mann singt die Hauptstimme, ab und zu singt ein Chor im Hintergrund (Angabe des Nutzers). Die Frau spielt mit geschlossenem Mund. Der Chor sind die Leute mit den Laternen, klein und unscharf hinter dem Paar.
@@ -28,3 +28,11 @@ Stand 22. Dezember 2026. Noch nichts erzeugt, es fehlt die Zusage zum Preis (119
 | 5 | 0,4–3,4 · 8,7–11,6 | ab 11,6 |
 
 Die vollständigen Anweisungen an Muse Video 2 stehen in `prompts.py` und `prompts.json`.
+
+## Erzeugt
+
+- **Clip 1:** Higgsfield-Auftrag f395bc96-1b68-4684-aaf1-822c75844781, 26 Credits, Liedausschnitt ab9654db-4cfe-4812-8fdc-dae68e3bb66c.
+  - Einstellung 1 (0–11,875 s): gut, Ton deckungsgleich mit dem Lied.
+  - Einstellung 2 (dunkel, 11,875–20,875 s): Muse hat das Lied umgebaut, der Mund ist bei 13,7–17 s und ab 19 s zu, obwohl gesungen wird. Neu drehen: Lied 11,875–20,55 s im Clip, 9 s = 9 Credits.
+  - Einstellung 3 (Stern, 20,875–26 s): gut, im Schnitt 0,33 s früher setzen.
+- **Lehre:** Ab etwa 12 s hält sich Muse nicht mehr genau an den Ton. Die übrigen Clips in Stücke von höchstens 16 s teilen, Schnitt in den Pausen: 47,3 / 61,4 / 70,2 / 83,9 / 96,2 / 112,0 / 125,8 / 139,8 s = 15 + 9 + 14 + 13 + 16 + 14 + 14 = 95 Credits.

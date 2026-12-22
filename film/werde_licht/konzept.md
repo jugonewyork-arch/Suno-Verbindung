@@ -1,6 +1,6 @@
 # Weihnachts-Hook „Mache dich auf, werde licht“
 
-Stand 22. Dezember 2026. Noch nichts erzeugt, es fehlt die Zusage zum Preis (24 Credits).
+Ersetzt am 22. Dezember 2026 durch das 2-Minuten-Video (drehbuch_2min.md). Nichts erzeugt.
 Ersetzt „O selige Nacht“, weil dieses Lied bei Suno nicht zum Download freigeschaltet ist.
 
 - **Lied:** „Jesaja 60 – Mache dich auf werde licht“, Suno ea20f790-9ef6-41f1-861c-3aea6f33972b (bereits freigeschaltet, privat)

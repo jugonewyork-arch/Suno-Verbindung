@@ -1,28 +1,35 @@
-# „Bells Across the Snow“ – New York, Heiligabend 1962
+# „A Lover to His Rhyme“ – New York, Heiligabend 1962
 
-Stand 22. Dezember 2026. Noch nichts erzeugt, es fehlt die Zusage zum Preis (144 Credits).
+Stand 22. Dezember 2026. Das Lied ist fertig, vom Video ist noch nichts erzeugt. Es fehlt die Zusage zum Preis (175 Credits).
 
-- **Lied:** Suno 9a05b5b1-37db-49f6-b052-bd69b03f3d74, 139,6 s, 98,95 Schläge pro Minute. Text: Frances Ridley Havergal (1836–1879).
-- **Ton für den Schnitt:** vier Ausschnitte aus den Higgsfield-Medien des Nutzers (515f0bac…, 2d0e8b33…, 2212d2c9…, 3eb4d96c…), zusammen genau 139,6 s.
-- **Modell:** Muse Video 2, 9:16, 720p, 13 Clips, 144 s = 144 Credits. Niemand singt, der Ton der Clips wird verworfen.
+- **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
+  - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)
+  - B: 13d769b4-7dc4-41ca-93f0-4ed00af52caa, 168,2 s
+- **Verworfen:** „Christmas Fancies“ (Ella Wheeler Wilcox), e2349500-99ec-45a7-8624-e47443a4e067 und 818b0bc6-4a62-4c0d-baa0-064eabfc15d0, weil beide länger als 3 Minuten sind.
+- **Offen:** Der Suno-Download von Fassung A braucht ein Download-Guthaben, das Konto hat gerade 0.
+- **Modell:** Muse Video 2, 9:16, 720p, 17 Clips, 175 s = 175 Credits. Niemand singt, der Ton der Clips wird verworfen.
 - **Referenzen:** Mann a1c319b2-a2c5-4238-8323-250af29e898f, Frau a7e1d19d-9959-4e0c-a465-f5f61b6b7090
-- **Geschichte:** Ein Paar hat sich vor Jahren verloren. An Heiligabend suchen beide einander an den Orten, an denen sie glücklich waren, verpassen sich immer wieder, und die Glocken führen sie zusammen.
-- **Schnitt:** alle Szenenwechsel liegen auf einem Taktschlag.
+- **Geschichte:** Ein Jahr nach einem Streit schickt er ihr sein Gedicht als Brief. Der Brief reist durch New York, gewinnt ihr ein Lächeln ab und führt die beiden wieder zusammen.
+- **Schnitt:** Jeder Szenenwechsel liegt auf dem ersten Schlag eines Taktes.
 
 | Clip | Zeit im Lied | Länge | Szene | Ort | Liedzeile |
 |---|---|---|---|---|---|
-| 1 | 0.00–10.94 | 11 s | Ankunft | Fähre, Freiheitsstatue, Skyline | (Musik) |
-| 2 | 10.94–20.65 | 10 s | Knapp vorbei | Grand Central Terminal | Is it really come again, with its memories … with its joy and with its pain |
-| 3 | 20.65–30.35 | 10 s | Der Kranz | Fifth Avenue | There’s a minor in the carol … with the holly wreath to-night |
-| 4 | 30.35–41.26 | 11 s | Stille | Bow Bridge, Central Park | And the hush is never broken … to the bells across the snow |
-| 5 | 41.26–50.96 | 10 s | Rückblende 1 | Washington Square Arch, Greenwich Village | ’Tis not so very long since other voices blended with the carol and the song |
-| 6 | 50.96–60.67 | 10 s | Rückblende 2 | Eisbahn am Rockefeller Center | If we could but hear them singing … if we could but see the radiance |
-| 7 | 60.67–70.97 | 11 s | Die Träne | Brooklyn Bridge | There would be no sigh to smother, no hidden tear to flow |
-| 8 | 70.97–81.28 | 11 s | Da ist sie! | Times Square | (Musik) |
-| 9 | 81.28–90.99 | 10 s | Die Türen schließen | Alte U-Bahn-Station | (Musik) |
-| 10 | 90.99–100.69 | 10 s | Ohne Hoffnung | Empire State Building | This never more can be; we cannot bring again the days of our unshadowed glee |
-| 11 | 100.69–110.39 | 10 s | Die Glocken | St. Patrick’s Cathedral und Flatiron Building | But Christmas, happy Christmas … brings holy gladness still |
-| 12 | 110.39–120.09 | 10 s | Wiedersehen | Weihnachtsbaum am Rockefeller Center | For peace and hope may brighten, and patient love may glow |
-| 13 | 120.09–139.60 | 20 s | Heimweg | Pferdekutsche, Bow Bridge, Skyline | As we listen in the starlight to the bells across the snow |
+| 1 | 0:00.00–0:08.53 | 9 s | Ankunft | Fähre, Freiheitsstatue, Skyline | (Vorspiel) |
+| 2 | 0:08.53–0:16.97 | 9 s | Die letzten Zeilen | Grand Central Terminal | (Vorspiel) |
+| 3 | 0:16.97–0:25.40 | 9 s | Der Bote | Fifth Avenue und Brownstone-Haus | Go seek her out, my rhyme, her of the cruel heart |
+| 4 | 0:25.40–0:33.87 | 9 s | Der Brief reist | Washington Square Arch, Greenwich Village | And with your softest chime, and with your blandest art |
+| 5 | 0:33.87–0:46.63 | 13 s | Rückblende | Eisbahn am Rockefeller Center | Plead that this merry time may see her frowns depart |
+| 6 | 0:46.63–0:55.12 | 9 s | Der Brief kommt an | Brooklyn Heights mit Brooklyn Bridge | And whisper, ah, so low! (And mark ye if she sigh!) |
+| 7 | 0:55.12–1:03.63 | 9 s | Mistelzweige | Schaufenster an der Fifth Avenue | That sprays of mistletoe are plucked to hang on high |
+| 8 | 1:03.63–1:16.44 | 13 s | Er wartet | Times Square und Flatiron Building | That holly berries glow, that Christmas-tide is nigh |
+| 9 | 1:16.44–1:27.18 | 11 s | Die Stadt leuchtet | Empire State Building, Checker-Taxi | (Zwischenspiel) |
+| 10 | 1:27.18–1:37.97 | 11 s | Ohne Hoffnung | Aussichtsplattform des Empire State Building | (Zwischenspiel) |
+| 11 | 1:37.97–1:46.66 | 9 s | Das Lächeln | Brooklyn Bridge | And if ye win one smile, O speed ye hither swift! |
+| 12 | 1:46.66–1:55.37 | 9 s | Gesenkter Blick | Bow Bridge, Central Park | From eyes cast down the while the aching gloom will lift |
+| 13 | 1:55.37–2:06.29 | 11 s | Der Schnee blüht | Ulmenallee „The Mall“, Central Park | And in the orchard aisle will flower the frozen drift |
+| 14 | 2:06.29–2:15.03 | 9 s | Wiedersehen | Ulmenallee, Nahaufnahme | More I that ray will prize than pearls of orient birth |
+| 15 | 2:15.03–2:23.81 | 9 s | Der Himmel strahlt | St. Patrick’s Cathedral, Baum am Rockefeller Center | ’Twill set the wintry skies a-dazzle over earth |
+| 16 | 2:23.81–2:32.63 | 9 s | Heimfahrt | Pferdekutsche am Central Park | And love, in lilied guise, will light the Christmas hearth |
+| 17 | 2:32.63–2:48.80 | 17 s | Das Weihnachtsfeuer | Brownstone-Wohnung, Brooklyn Bridge, Skyline | And love, in lilied guise, will light the Christmas hearth |
 
 Die vollständigen Anweisungen stehen in `prompts.py` und `prompts.json`.

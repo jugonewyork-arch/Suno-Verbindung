@@ -1,58 +1,72 @@
-"""Anweisungen fuer Muse Video 2: „Bells Across the Snow“, New York im Winter 1962. Aufruf: python3 prompts.py"""
+"""Anweisungen fuer Muse Video 2: „A Lover to His Rhyme“, New York im Winter 1962. Aufruf: python3 prompts.py"""
 import json, math, pathlib
 LOOK = ('Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, snowy Christmas Eve 1962. '
- 'The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.')
-NOW = 'He wears a tailored dark charcoal-navy wool overcoat, burgundy scarf and a grey felt hat. She wears a forest-green wool coat, cream knit scarf and cream wool gloves.'
-PAST = 'A happy memory from years before: warm golden faded color, soft glow. He wears a light grey wool coat without a hat, she wears a red wool coat with a white scarf.'
+ 'The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly. '
+ 'Important prop: a folded cream letter tied with a thin red ribbon and a small sprig of holly.')
+NOW = 'He wears a tailored dark charcoal-navy wool overcoat and a burgundy scarf. She wears a forest-green wool coat, cream knit scarf and cream wool gloves.'
+PAST = 'A memory from one year before: warm golden faded color, soft glow. He wears a light grey wool coat, she wears a red wool coat with a white scarf.'
+HOME = 'Indoors: he wears a white shirt and dark sweater, she wears an elegant dark green 1960s dress with long sleeves.'
 END = ('Look: authentic 1960s color film, 35mm grain, rich Kodachrome-like tones, soft falling snow, period cars, hats and coats of 1962, old street lamps. '
  'Strictly no modern buildings, no modern cars, no phones, no screens. No readable text, no brand logos. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic.')
 S = [
- (0.00, 10.94, NOW, 'Ankunft', 'Fähre, Freiheitsstatue, Skyline', '(Musik)',
-  '0:00-0:05: wide shot at blue dusk, a 1960s harbor ferry glides past the snow-dusted Statue of Liberty toward the lower Manhattan skyline of 1962. 0:05-0:11: on deck he stands alone at the rail with a small leather suitcase, looks at an old black-and-white photograph of himself and the woman, then up at the city, hopeful and nervous.'),
- (10.94, 20.65, NOW, 'Knapp vorbei', 'Grand Central Terminal', 'Is it really come again, with its memories … with its joy and with its pain',
-  '0:00-0:05: main concourse of Grand Central Terminal, shafts of light, crowds in winter coats, he walks through with his suitcase and looks for one face; around him other couples embrace. 0:05-0:10: the camera glides past the round clock on the information booth and finds the woman on the other side, walking away; they pass within a few steps and do not see each other.'),
- (20.65, 30.35, NOW, 'Der Kranz', 'Fifth Avenue', 'There’s a minor in the carol … with the holly wreath to-night',
-  '0:00-0:05: snowy Fifth Avenue at dusk, glowing department store Christmas windows, period taxis, she walks slowly among cheerful shoppers. 0:05-0:10: she stops at a green holly wreath with red berries, touches it gently with her glove; her thoughtful, sad face is reflected in the window glass.'),
- (30.35, 41.26, NOW, 'Stille', 'Bow Bridge, Central Park', 'And the hush is never broken … to the bells across the snow',
-  '0:00-0:06: Bow Bridge in Central Park in deep untouched snow at twilight, bare trees, she stands alone in the middle of the bridge, complete stillness. 0:06-0:11: the first bright star appears above the old apartment towers beyond the park; she lifts her head as if she heard distant bells and looks at the star.'),
- (41.26, 50.96, PAST, 'Rückblende 1', 'Washington Square Arch, Greenwich Village', '’Tis not so very long since other voices blended with the carol and the song',
-  '0:00-0:05: under the Washington Square Arch in Greenwich Village young people with an acoustic guitar and lanterns stand in the snow, the couple arrives arm in arm, laughing. 0:05-0:10: he puts a small sprig of holly in her hair, she laughs, they look at each other in love.'),
- (50.96, 60.67, PAST, 'Rückblende 2', 'Eisbahn am Rockefeller Center', 'If we could but hear them singing … if we could but see the radiance',
-  '0:00-0:07: the couple skates hand in hand on the ice rink at Rockefeller Center below the giant lighted Christmas tree and the golden statue, they spin and laugh. 0:07-0:10: close-up of their gloved hands holding each other, then the hands slowly slip apart and the light fades to cold blue.'),
- (60.67, 70.97, NOW, 'Die Träne', 'Brooklyn Bridge', 'There would be no sigh to smother, no hidden tear to flow',
-  '0:00-0:06: the wooden walkway of the Brooklyn Bridge in falling snow at night, gothic stone towers and cables, she walks alone toward the camera, the 1962 Manhattan skyline glitters behind her. 0:06-0:11: close-up, a single tear on her cheek, she wipes it away and smiles bravely at the lights.'),
- (70.97, 81.28, NOW, 'Da ist sie!', 'Times Square', '(Musik)',
-  '0:00-0:04: Times Square at night in the snow, glowing 1960s neon lights with abstract unreadable shapes, big yellow Checker taxis, he sits in the back of a taxi and looks out of the window. 0:04-0:07: he suddenly sees the green coat and cream scarf in the crowd, his eyes widen. 0:07-0:11: he jumps out into the snow and pushes through the crowd, but she has disappeared; he turns around searching.'),
- (81.28, 90.99, NOW, 'Die Türen schließen', 'Alte U-Bahn-Station', '(Musik)',
-  '0:00-0:04: an old tiled New York subway station of the 1960s, he runs down the stairs holding his hat. 0:04-0:10: she stands inside a vintage subway car, the doors close, their eyes meet through the window, both lay a hand on the glass for a moment, then the train pulls away and he is left alone on the platform.'),
- (90.99, 100.69, NOW, 'Ohne Hoffnung', 'Empire State Building', 'This never more can be; we cannot bring again the days of our unshadowed glee',
-  '0:00-0:04: aerial view of the snow-covered Empire State Building at night above the lights of 1962 Manhattan. 0:04-0:10: on its open observation deck he stands alone in the wind, looks at the old photograph, closes his eyes and lowers his head; snowflakes land on the picture.'),
- (100.69, 110.39, NOW, 'Die Glocken', 'St. Patrick’s Cathedral und Flatiron Building', 'But Christmas, happy Christmas … brings holy gladness still',
-  '0:00-0:04: the bells swing in the snowy spires of St. Patrick’s Cathedral, warm light pours out of the open doors on Fifth Avenue. 0:04-0:07: beside the Flatiron Building she stops in the snow, hears the bells and begins to smile. 0:07-0:10: on another snowy avenue he hears them too, looks up and starts to run.'),
- (110.39, 120.09, NOW, 'Wiedersehen', 'Weihnachtsbaum am Rockefeller Center', 'For peace and hope may brighten, and patient love may glow',
-  '0:00-0:04: the plaza at Rockefeller Center at night, the giant lighted Christmas tree, falling snow; the crowd parts and the two see each other from opposite sides. 0:04-0:10: they run toward each other, his hat falls into the snow, they embrace tightly under the tree while the camera circles them, tears of joy.'),
- (120.09, 139.60, NOW, 'Heimweg', 'Pferdekutsche, Bow Bridge, Skyline', 'As we listen in the starlight to the bells across the snow',
-  '0:00-0:07: a horse-drawn carriage rolls through snowy Central Park, the couple sits close together under a blanket, her head on his shoulder. 0:07-0:13: hand in hand they stand on Bow Bridge in the starlight and look at each other, forehead to forehead. 0:13-0:20: the camera rises slowly above the bridge and the white park until the whole glittering 1962 Manhattan skyline lies under one bright star.'),
+ (0, 8.53, NOW, 'Ankunft', 'Fähre, Freiheitsstatue, Skyline', '(Vorspiel)',
+  '0:00-0:04: blue winter dusk, a 1960s harbor ferry glides past the snow-dusted Statue of Liberty toward the lower Manhattan skyline of 1962. 0:04-0:09: he stands at the rail holding the cream letter with the red ribbon, looks at the city, hopeful and nervous.'),
+ (8.53, 16.97, NOW, 'Die letzten Zeilen', 'Grand Central Terminal', '(Vorspiel)',
+  '0:00-0:04: main concourse of Grand Central Terminal, tall windows, shafts of light, round clock, crowd in winter coats. 0:04-0:09: he sits on a wooden bench, writes the last line of the letter with a fountain pen, looks at a small black-and-white photo of the two of them, then ties the red ribbon.'),
+ (16.97, 25.40, NOW, 'Der Bote', 'Fifth Avenue und Brownstone-Haus', 'Go seek her out, my rhyme, her of the cruel heart',
+  '0:00-0:05: snowy Fifth Avenue with period cars, he hands the letter to a friendly adult bicycle messenger in a flat cap, who nods and rides off. 0:05-0:09: in a tall window of a snowy Brooklyn Heights brownstone she stands with crossed arms, frowning, sad and proud, looking into the snow.'),
+ (25.40, 33.87, NOW, 'Der Brief reist', 'Washington Square Arch, Greenwich Village', 'And with your softest chime, and with your blandest art',
+  '0:00-0:05: the bicycle messenger rides under the lit Washington Square Arch in Greenwich Village, past a small brass band and people with lanterns, ringing his bicycle bell. 0:05-0:09: close-up of the letter with holly in his shoulder bag, snowflakes landing on the red ribbon, townhouses of Greenwich Village gliding by.'),
+ (33.87, 46.63, PAST, 'Rückblende', 'Eisbahn am Rockefeller Center', 'Plead that this merry time may see her frowns depart',
+  '0:00-0:07: the couple skates hand in hand on the ice rink at Rockefeller Center below the giant lighted Christmas tree and the golden statue, spinning and laughing. 0:07-0:13: at the edge of the rink a silent quarrel, he looks at his watch and turns to leave, she lets go of his hand, turns away hurt and walks off alone through the snow while the light fades to cold blue.'),
+ (46.63, 55.12, NOW, 'Der Brief kommt an', 'Brooklyn Heights mit Brooklyn Bridge', 'And whisper, ah, so low! (And mark ye if she sigh!)',
+  '0:00-0:04: she opens the door of the brownstone, the Brooklyn Bridge glows at the end of the snowy street, the letter lies on the snowy doorstep. 0:04-0:09: close-up, she unties the ribbon, reads silently, sighs softly, her breath visible in the cold air.'),
+ (55.12, 63.63, NOW, 'Mistelzweige', 'Schaufenster an der Fifth Avenue', 'That sprays of mistletoe are plucked to hang on high',
+  '0:00-0:05: she walks along glowing department store Christmas windows on Fifth Avenue, the letter in her hand. 0:05-0:09: she stops under a big hanging bunch of mistletoe at a shop entrance, looks up, remembers, her frown begins to soften.'),
+ (63.63, 76.44, NOW, 'Er wartet', 'Times Square und Flatiron Building', 'That holly berries glow, that Christmas-tide is nigh',
+  '0:00-0:06: Times Square at night in the snow, glowing 1960s neon with abstract unreadable shapes, big yellow Checker taxis, he walks alone through the crowd and buys a sprig of red holly from a street stall. 0:06-0:13: beside the snowy Flatiron Building he stands under a street lamp with the holly in his hand, waiting, looking at every passer-by.'),
+ (76.44, 87.18, NOW, 'Die Stadt leuchtet', 'Empire State Building, Checker-Taxi', '(Zwischenspiel)',
+  '0:00-0:05: majestic aerial flight around the snow-covered Empire State Building above the lights of 1962 Manhattan. 0:05-0:11: she sits in the back of a Checker taxi with the letter on her lap, city lights sliding over her face, undecided.'),
+ (87.18, 97.97, NOW, 'Ohne Hoffnung', 'Aussichtsplattform des Empire State Building', '(Zwischenspiel)',
+  '0:00-0:06: he stands alone on the open observation deck of the Empire State Building in wind and snow, the glittering city below. 0:06-0:11: close-up, he looks at the holly in his hand, lowers his head and slowly walks away.'),
+ (97.97, 106.66, NOW, 'Das Lächeln', 'Brooklyn Bridge', 'And if ye win one smile, O speed ye hither swift!',
+  '0:00-0:05: on the wooden walkway of the Brooklyn Bridge between the gothic towers, snow falling, she reads the last line of the letter and for the first time smiles, radiant. 0:05-0:09: she presses the letter to her heart and starts to run toward Manhattan, coat and scarf flying.'),
+ (106.66, 115.37, NOW, 'Gesenkter Blick', 'Bow Bridge, Central Park', 'From eyes cast down the while the aching gloom will lift',
+  '0:00-0:05: he stands alone on Bow Bridge in snowy Central Park, eyes cast down, the old apartment towers behind bare trees. 0:05-0:09: he hears footsteps in the snow, slowly raises his eyes, his face lights up in disbelief.'),
+ (115.37, 126.29, NOW, 'Der Schnee blüht', 'Ulmenallee „The Mall“, Central Park', 'And in the orchard aisle will flower the frozen drift',
+  '0:00-0:05: the long elm avenue of The Mall in Central Park at night, frost on the branches begins to sparkle and looks like white blossoms, street lamps glow. 0:05-0:11: he stands at one end, she at the other end of the avenue, they see each other and run toward each other through a swirl of glittering snow.'),
+ (126.29, 135.03, NOW, 'Wiedersehen', 'Ulmenallee, Nahaufnahme', 'More I that ray will prize than pearls of orient birth',
+  '0:00-0:04: they stop one step apart, she smiles at him, he tucks the sprig of holly on her coat. 0:04-0:09: they embrace tightly, camera circles them slowly, tears of joy, snow sparkling like pearls in her black hair.'),
+ (135.03, 143.81, NOW, 'Der Himmel strahlt', 'St. Patrick’s Cathedral, Baum am Rockefeller Center', '’Twill set the wintry skies a-dazzle over earth',
+  '0:00-0:04: swinging bells and snowy twin spires of St. Patrick’s Cathedral on Fifth Avenue, warm light from the open doors. 0:04-0:09: the couple stands arm in arm before the giant Christmas tree at Rockefeller Center as all its lights blaze up, the snowy night sky above them glitters.'),
+ (143.81, 152.63, NOW, 'Heimfahrt', 'Pferdekutsche am Central Park', 'And love, in lilied guise, will light the Christmas hearth',
+  '0:00-0:09: a horse-drawn carriage with lanterns rolls along snowy Central Park past the old Plaza Hotel, the couple sits close together under a blanket, her head on his shoulder, both smiling peacefully.'),
+ (152.63, 168.80, HOME, 'Das Weihnachtsfeuer', 'Brownstone-Wohnung, Brooklyn Bridge, Skyline', 'And love, in lilied guise, will light the Christmas hearth',
+  '0:00-0:07: a cozy 1960s brownstone living room, he lights the fire in the fireplace, she places the cream letter with the red ribbon on the mantelpiece between white lilies and candles. 0:07-0:11: they stand arm in arm before the fire, forehead to forehead, smiling. 0:11-0:17: the camera glides back through the frosty window into the snow and rises until the Brooklyn Bridge and the glittering 1962 Manhattan skyline lie under one bright star.'),
 ]
 if __name__ == '__main__':
     out = []
     for n, (a, b, kleid, titel, ort, text, bild) in enumerate(S, 1):
-        d = math.ceil(b - a - .01)
-        out.append(dict(clip=n, titel=titel, ort=ort, lied_von=a, lied_bis=b, duration=d, zeile=text, prompt='\n'.join([LOOK, kleid, bild, END])))
+        assert n == 1 or a == S[n-2][1]
+        out.append(dict(clip=n, titel=titel, ort=ort, lied_von=a, lied_bis=b, duration=math.ceil(b - a), zeile=text, prompt='\n'.join([LOOK, kleid, bild, END])))
     h = pathlib.Path(__file__).parent
     (h/'prompts.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
     ges = sum(o['duration'] for o in out)
-    rows = '\n'.join(f"| {o['clip']} | {o['lied_von']:.2f}–{o['lied_bis']:.2f} | {o['duration']} s | {o['titel']} | {o['ort']} | {o['zeile']} |" for o in out)
-    (h/'drehbuch.md').write_text(f"""# „Bells Across the Snow“ – New York, Heiligabend 1962
+    mmss = lambda t: f'{int(t//60)}:{t%60:05.2f}'
+    rows = '\n'.join(f"| {o['clip']} | {mmss(o['lied_von'])}–{mmss(o['lied_bis'])} | {o['duration']} s | {o['titel']} | {o['ort']} | {o['zeile']} |" for o in out)
+    (h/'drehbuch.md').write_text(f"""# „A Lover to His Rhyme“ – New York, Heiligabend 1962
 
-Stand 22. Dezember 2026. Noch nichts erzeugt, es fehlt die Zusage zum Preis ({ges} Credits).
+Stand 22. Dezember 2026. Das Lied ist fertig, vom Video ist noch nichts erzeugt. Es fehlt die Zusage zum Preis ({ges} Credits).
 
-- **Lied:** Suno 9a05b5b1-37db-49f6-b052-bd69b03f3d74, 139,6 s, 98,95 Schläge pro Minute. Text: Frances Ridley Havergal (1836–1879).
-- **Ton für den Schnitt:** vier Ausschnitte aus den Higgsfield-Medien des Nutzers (515f0bac…, 2d0e8b33…, 2212d2c9…, 3eb4d96c…), zusammen genau 139,6 s.
+- **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
+  - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)
+  - B: 13d769b4-7dc4-41ca-93f0-4ed00af52caa, 168,2 s
+- **Verworfen:** „Christmas Fancies“ (Ella Wheeler Wilcox), e2349500-99ec-45a7-8624-e47443a4e067 und 818b0bc6-4a62-4c0d-baa0-064eabfc15d0, weil beide länger als 3 Minuten sind.
+- **Offen:** Der Suno-Download von Fassung A braucht ein Download-Guthaben, das Konto hat gerade 0.
 - **Modell:** Muse Video 2, 9:16, 720p, {len(out)} Clips, {ges} s = {ges} Credits. Niemand singt, der Ton der Clips wird verworfen.
 - **Referenzen:** Mann a1c319b2-a2c5-4238-8323-250af29e898f, Frau a7e1d19d-9959-4e0c-a465-f5f61b6b7090
-- **Geschichte:** Ein Paar hat sich vor Jahren verloren. An Heiligabend suchen beide einander an den Orten, an denen sie glücklich waren, verpassen sich immer wieder, und die Glocken führen sie zusammen.
-- **Schnitt:** alle Szenenwechsel liegen auf einem Taktschlag.
+- **Geschichte:** Ein Jahr nach einem Streit schickt er ihr sein Gedicht als Brief. Der Brief reist durch New York, gewinnt ihr ein Lächeln ab und führt die beiden wieder zusammen.
+- **Schnitt:** Jeder Szenenwechsel liegt auf dem ersten Schlag eines Taktes.
 
 | Clip | Zeit im Lied | Länge | Szene | Ort | Liedzeile |
 |---|---|---|---|---|---|
@@ -60,4 +74,4 @@ Stand 22. Dezember 2026. Noch nichts erzeugt, es fehlt die Zusage zum Preis ({ge
 
 Die vollständigen Anweisungen stehen in `prompts.py` und `prompts.json`.
 """)
-    print(len(out), ges, [o['duration'] for o in out], max(len(o['prompt']) for o in out))
+    print(len(out), ges, max(len(o['prompt']) for o in out))

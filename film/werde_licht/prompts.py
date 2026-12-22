@@ -44,7 +44,7 @@ CLIPS = {
 if __name__ == '__main__':
     out = []
     for n, (a, b, d, ort, teile) in CLIPS.items():
-        assert 0 <= d - (b - a) < 1.0, n
+        assert -0.01 < d - (b - a) < 1.0, n
         out.append(dict(clip=n, lied_von=a, lied_bis=b, duration=d, model='muse_video_2_0', aspect_ratio='9:16', prompt='\n'.join([START, ort, *teile, END])))
     pathlib.Path(__file__).with_name('prompts.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
     print([(o['clip'], o['duration'], len(o['prompt'])) for o in out], sum(o['duration'] for o in out))

@@ -2,7 +2,7 @@
 import json, math, pathlib
 LOOK = ('Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, snowy Christmas Eve 1962. '
  '{WER}'
- 'Important prop: a folded cream letter tied with a thin red ribbon and a small sprig of holly.')
+ '{BRIEF}')
 NOW = 'He wears a tailored dark charcoal-navy wool overcoat and a burgundy scarf. She wears a forest-green wool coat, cream knit scarf and cream wool gloves.'
 PAST = 'A memory from one year before: warm golden faded color, soft glow. He wears a light grey wool coat, she wears a red wool coat with a white scarf.'
 HOME = 'Indoors: he wears a white shirt and dark sweater, she wears an elegant dark green 1960s dress with long sleeves.'
@@ -12,6 +12,10 @@ WER = {'beide': 'The man is the person in the first reference image, the woman i
  'er': 'The man is the person in the reference image; keep his face exactly. ',
  'sie': 'The woman is the person in the reference image; keep her face exactly. ',
  'keiner': ''}
+BRIEF = 'Important prop: a folded cream letter tied with a thin red ribbon and a small sprig of holly.'
+OHNE_BRIEF = {8, 10, 12, 13, 14, 15, 16}  # Clip 5 zeigt ihn versehentlich, die Regel kam erst nach der Probe
+BLICK = ' Wide establishing views show the landmark clearly. Nobody ever looks into the camera.'  # ab der zweiten Runde
+PROBE = {3, 5, 8, 14}
 SOLO = {1: 'er', 2: 'er', 4: 'keiner', 6: 'sie', 7: 'sie', 8: 'er', 9: 'sie', 10: 'er', 11: 'sie', 12: 'er'}
 KLEID = {'er': 'He wears a tailored dark charcoal-navy wool overcoat and a burgundy scarf.',
  'sie': 'She wears a forest-green wool coat, cream knit scarf and cream wool gloves.',
@@ -59,7 +63,7 @@ if __name__ == '__main__':
     for n, (a, b, kleid, titel, ort, text, bild) in enumerate(S, 1):
         assert n == 1 or a == S[n-2][1]
         wer = SOLO.get(n, 'beide'); kleid = KLEID.get(wer, kleid)
-        out.append(dict(clip=n, titel=titel, ort=ort, lied_von=a, lied_bis=b, duration=math.ceil(b - a), zeile=text, referenzen=REF[wer], prompt='\n'.join([LOOK.replace('{WER}', WER[wer]), kleid, bild, END])))
+        out.append(dict(clip=n, titel=titel, ort=ort, lied_von=a, lied_bis=b, duration=math.ceil(b - a), zeile=text, referenzen=REF[wer], prompt='\n'.join([LOOK.replace('{WER}', WER[wer]).replace('{BRIEF}', '' if n in OHNE_BRIEF else BRIEF).strip(), kleid, bild, END + ('' if n in PROBE else BLICK)])))
     h = pathlib.Path(__file__).parent
     (h/'prompts.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
     ges = sum(o['duration'] for o in out)
@@ -67,7 +71,7 @@ if __name__ == '__main__':
     rows = '\n'.join(f"| {o['clip']} | {mmss(o['lied_von'])}–{mmss(o['lied_bis'])} | {o['duration']} s | {o['titel']} | {o['ort']} | {o['zeile']} |" for o in out)
     (h/'drehbuch.md').write_text(f"""# „A Lover to His Rhyme“ – New York, Heiligabend 1962
 
-Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat {ges} Credits für das Video zugesagt. Zuerst laufen die Clips 3, 5, 8 und 14 als Probe.
+Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat {ges} Credits für das Video zugesagt. Alle 17 Clips sind gestartet, die Higgsfield-Kennungen stehen in `jobs.json`.
 
 - **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
   - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)

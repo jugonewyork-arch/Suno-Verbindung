@@ -74,8 +74,7 @@ def szene(n):
             m = np.clip((r[..., 2] - r[..., 0])/25, 0, 1)*np.clip((hell - 60)/30, 0, 1)
             warm = hell[..., None]*np.array([.75, .58, .36]); m = m[..., None]
             f[i, int(.42*H):int(.60*H), :int(.45*W)] = np.clip(r*(1-m) + warm*m, 0, 255)
-    if n == 1:
-        for i in range(24): f[i] = (f[i]*(i/24)).astype(np.uint8)
+    # Clip 1 ohne Aufblende: Das erste Bild ist in Suno das Vorschaubild des Hooks
     if n == len(S):
         for i in range(36): f[-1-i] = (f[-1-i]*(i/36)).astype(np.uint8)
     p = D/f'fertig_{n:02d}.mp4'
@@ -86,5 +85,5 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(3) as ex: list(ex.map(szene, nur))
     l = D/'liste.txt'; l.write_text(''.join(f"file '{D}/fertig_{n:02d}.mp4'\n" for n in range(1, len(S)+1)))
     if all((D/f'fertig_{n:02d}.mp4').exists() for n in range(1, len(S)+1)):
-        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(l), '-c:v', 'libx264', '-crf', '19', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(OUT)], check=True)
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(l), '-c:v', 'libx264', '-crf', '19', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(OUT)], check=True)
         print('fertig', OUT)

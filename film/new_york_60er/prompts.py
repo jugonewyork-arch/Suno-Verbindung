@@ -75,7 +75,9 @@ Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat {ges} Credits für 
 
 Im Schnitt behoben: Clip 5 ohne den Brief in der Rückblende, Clip 8 endet vor dem Blick in die Kamera, Clip 13 vor der Umarmung, Clip 9 anfangs ohne heutige Hochhäuser, Clip 2 ohne bunte Bildschirme. Clip 17 zeigte am Ende die heutige Skyline; dort steht jetzt der Anfang von Clip 1 mit einem Stern.
 
-Offen: Version A des Lieds unterlegen (ab 0:00, ohne Versatz), sobald Suno den Download wieder erlaubt oder der Nutzer die MP3 schickt.
+Fassung mit Ton: in Suno mit `video-assemble` kostenlos aus dem stummen Video und Version A zusammengesetzt (Rendering ast_01a29ffb-07f1-76de-94db-a0e77cb085f9, Bearbeitung cmp_01a29ffb-0622-73d8-9a19-55ccec1582aa). Die erste Fassung ast_01a29ff7-760e-783f-b1e0-2296f580bf76 hat ein schwarzes Vorschaubild und kann weg. Beides ist nicht veröffentlicht.
+
+Offen: Hook in der Suno-App veröffentlichen (kann nur der Nutzer). Datei mit Ton herunterladen, sobald Suno den Download wieder erlaubt.
 
 - **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
   - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)

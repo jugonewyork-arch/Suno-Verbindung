@@ -1,18 +1,28 @@
 """Anweisungen fuer Muse Video 2: „A Lover to His Rhyme“, New York im Winter 1962. Aufruf: python3 prompts.py"""
 import json, math, pathlib
 LOOK = ('Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, snowy Christmas Eve 1962. '
- 'The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly. '
+ '{WER}'
  'Important prop: a folded cream letter tied with a thin red ribbon and a small sprig of holly.')
 NOW = 'He wears a tailored dark charcoal-navy wool overcoat and a burgundy scarf. She wears a forest-green wool coat, cream knit scarf and cream wool gloves.'
 PAST = 'A memory from one year before: warm golden faded color, soft glow. He wears a light grey wool coat, she wears a red wool coat with a white scarf.'
 HOME = 'Indoors: he wears a white shirt and dark sweater, she wears an elegant dark green 1960s dress with long sleeves.'
 END = ('Look: authentic 1960s color film, 35mm grain, rich Kodachrome-like tones, soft falling snow, period cars, hats and coats of 1962, old street lamps. '
  'Strictly no modern buildings, no modern cars, no phones, no screens. No readable text, no brand logos. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic.')
+WER = {'beide': 'The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly. ',
+ 'er': 'The man is the person in the reference image; keep his face exactly. ',
+ 'sie': 'The woman is the person in the reference image; keep her face exactly. ',
+ 'keiner': ''}
+SOLO = {1: 'er', 2: 'er', 4: 'keiner', 6: 'sie', 7: 'sie', 8: 'er', 9: 'sie', 10: 'er', 11: 'sie', 12: 'er'}
+KLEID = {'er': 'He wears a tailored dark charcoal-navy wool overcoat and a burgundy scarf.',
+ 'sie': 'She wears a forest-green wool coat, cream knit scarf and cream wool gloves.',
+ 'keiner': 'The messenger is an adult man in a brown wool jacket and flat cap.'}
+REF = {'er': ['a1c319b2-a2c5-4238-8323-250af29e898f'], 'sie': ['a7e1d19d-9959-4e0c-a465-f5f61b6b7090'], 'keiner': []}
+REF['beide'] = REF['er'] + REF['sie']
 S = [
  (0, 8.53, NOW, 'Ankunft', 'Fähre, Freiheitsstatue, Skyline', '(Vorspiel)',
   '0:00-0:04: blue winter dusk, a 1960s harbor ferry glides past the snow-dusted Statue of Liberty toward the lower Manhattan skyline of 1962. 0:04-0:09: he stands at the rail holding the cream letter with the red ribbon, looks at the city, hopeful and nervous.'),
  (8.53, 16.97, NOW, 'Die letzten Zeilen', 'Grand Central Terminal', '(Vorspiel)',
-  '0:00-0:04: main concourse of Grand Central Terminal, tall windows, shafts of light, round clock, crowd in winter coats. 0:04-0:09: he sits on a wooden bench, writes the last line of the letter with a fountain pen, looks at a small black-and-white photo of the two of them, then ties the red ribbon.'),
+  '0:00-0:04: main concourse of Grand Central Terminal, tall windows, shafts of light, round clock, crowd in winter coats. 0:04-0:09: he sits on a wooden bench, writes the last line of the letter with a fountain pen, looks at a small black-and-white photo of a smiling woman with dark hair, then ties the red ribbon.'),
  (16.97, 25.40, NOW, 'Der Bote', 'Fifth Avenue und Brownstone-Haus', 'Go seek her out, my rhyme, her of the cruel heart',
   '0:00-0:05: snowy Fifth Avenue with period cars, he hands the letter to a friendly adult bicycle messenger in a flat cap, who nods and rides off. 0:05-0:09: in a tall window of a snowy Brooklyn Heights brownstone she stands with crossed arms, frowning, sad and proud, looking into the snow.'),
  (25.40, 33.87, NOW, 'Der Brief reist', 'Washington Square Arch, Greenwich Village', 'And with your softest chime, and with your blandest art',
@@ -48,7 +58,8 @@ if __name__ == '__main__':
     out = []
     for n, (a, b, kleid, titel, ort, text, bild) in enumerate(S, 1):
         assert n == 1 or a == S[n-2][1]
-        out.append(dict(clip=n, titel=titel, ort=ort, lied_von=a, lied_bis=b, duration=math.ceil(b - a), zeile=text, prompt='\n'.join([LOOK, kleid, bild, END])))
+        wer = SOLO.get(n, 'beide'); kleid = KLEID.get(wer, kleid)
+        out.append(dict(clip=n, titel=titel, ort=ort, lied_von=a, lied_bis=b, duration=math.ceil(b - a), zeile=text, referenzen=REF[wer], prompt='\n'.join([LOOK.replace('{WER}', WER[wer]), kleid, bild, END])))
     h = pathlib.Path(__file__).parent
     (h/'prompts.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
     ges = sum(o['duration'] for o in out)
@@ -56,7 +67,7 @@ if __name__ == '__main__':
     rows = '\n'.join(f"| {o['clip']} | {mmss(o['lied_von'])}–{mmss(o['lied_bis'])} | {o['duration']} s | {o['titel']} | {o['ort']} | {o['zeile']} |" for o in out)
     (h/'drehbuch.md').write_text(f"""# „A Lover to His Rhyme“ – New York, Heiligabend 1962
 
-Stand 22. Dezember 2026. Das Lied ist fertig, vom Video ist noch nichts erzeugt. Es fehlt die Zusage zum Preis ({ges} Credits).
+Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat {ges} Credits für das Video zugesagt. Zuerst laufen die Clips 3, 5, 8 und 14 als Probe.
 
 - **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
   - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)

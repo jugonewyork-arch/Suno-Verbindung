@@ -1,6 +1,6 @@
 # „A Lover to His Rhyme“ – New York, Heiligabend 1962
 
-Stand 22. Dezember 2026. Das Lied ist fertig, vom Video ist noch nichts erzeugt. Es fehlt die Zusage zum Preis (175 Credits).
+Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat 175 Credits für das Video zugesagt. Zuerst laufen die Clips 3, 5, 8 und 14 als Probe.
 
 - **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
   - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)

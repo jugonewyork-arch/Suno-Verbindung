@@ -1,6 +1,10 @@
 # „A Lover to His Rhyme“ – New York, Heiligabend 1962
 
-Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat 175 Credits für das Video zugesagt. Alle 17 Clips sind gestartet, die Higgsfield-Kennungen stehen in `jobs.json`.
+Stand 22. Dezember 2026. Das Lied ist fertig, der Nutzer hat 175 Credits für das Video zugesagt. Alle 17 Clips sind erzeugt (Kennungen in `jobs.json`) und mit `schnitt.py` auf die Zeitmarken geschnitten: 168,79 s, 720x1280, 24 fps, noch ohne Ton. Die stumme Fassung hat der Nutzer bekommen.
+
+Im Schnitt behoben: Clip 5 ohne den Brief in der Rückblende, Clip 8 endet vor dem Blick in die Kamera, Clip 13 vor der Umarmung, Clip 9 anfangs ohne heutige Hochhäuser, Clip 2 ohne bunte Bildschirme. Clip 17 zeigte am Ende die heutige Skyline; dort steht jetzt der Anfang von Clip 1 mit einem Stern.
+
+Offen: Version A des Lieds unterlegen (ab 0:00, ohne Versatz), sobald Suno den Download wieder erlaubt oder der Nutzer die MP3 schickt.
 
 - **Lied:** Text von Clinton Scollard (1860–1932), Beschreibung in `liedbeschreibung.md`. Zwei Fassungen, beide privat:
   - A: b8a2b8e1-8666-44cc-9983-815c187ce1ca, 168,8 s, 111,5 Schläge pro Minute, E-Dur (Grundlage dieses Drehbuchs)

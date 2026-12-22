@@ -29,14 +29,24 @@ def lies(quelle, von, bis, n):
 def zoom(bild, x0, y0, b):
     return np.asarray(Image.fromarray(bild).resize((W, H), Image.LANCZOS, box=(x0*W, y0*H, (x0+b)*W, (y0+b)*H)))
 glatt = lambda t, a, b: (lambda u: u*u*(3-2*u))(min(1, max(0, (t-a)/(b-a))))
+def schwenk(a):
+    """Waagerechte Kamerabewegung je Bild in Pixeln (Phasenkorrelation im Band der Skyline)."""
+    g = a[:, int(.15*H):int(.42*H)].mean(3).astype(np.float32); g = np.diff(g, axis=2)*np.hanning(W-1)
+    f = np.fft.rfft(g, axis=2); x = [0.0]
+    for i in range(1, len(a)):
+        c = np.fft.irfft((f[i]*np.conj(f[i-1])).sum(0), n=W-1); c = np.roll(c, 20)[:41]
+        k = int(np.clip(c.argmax(), 1, 39)); l, m, r = c[k-1:k+2]
+        x.append(x[-1] + k - 20 + .5*(l-r)/(l-2*m+r))
+    return np.convolve(np.pad(x, 4, mode='edge'), np.ones(9)/9, 'valid')
 def stern(a):
-    y, x = np.mgrid[0:H, 0:W].astype(np.float32); dx, dy = x - .30*W, y - .115*H
-    r2 = dx*dx + dy*dy
-    g = 1.1*np.exp(-r2/40) + .35*np.exp(-r2/900) + .10*np.exp(-r2/9000) + .55*np.exp(-np.abs(dx)/26 - np.abs(dy)/1.6) + .8*np.exp(-np.abs(dy)/34 - np.abs(dx)/1.6)
-    g = g[..., None]*np.array([255, 250, 232], np.float32)
+    """Stern am Himmel zwischen Freiheitsstatue und Empire State Building; er wandert mit dem Schwenk."""
+    y, x = np.mgrid[0:H, 0:W].astype(np.float32); sx = schwenk(a); print('Schwenk', round(sx[-1]), 'px', flush=True)
     for i in range(len(a)):
-        k = glatt(i/FPS, .2, 1.4)*(1 + .08*np.sin(i*.9))
-        a[i] = np.clip(255 - (255 - a[i].astype(np.float32))*(1 - np.clip(g*k/255, 0, 1)), 0, 255)
+        dx, dy = x - (1.09*W + sx[i]), y - .10*H
+        r2 = dx*dx + dy*dy
+        g = 1.1*np.exp(-r2/40) + .35*np.exp(-r2/900) + .10*np.exp(-r2/9000) + .55*np.exp(-np.abs(dx)/26 - np.abs(dy)/1.6) + .8*np.exp(-np.abs(dy)/34 - np.abs(dx)/1.6)
+        g = g[..., None]*np.array([1, .98, .91], np.float32)*(1 + .08*np.sin(i*.9))
+        a[i] = 255 - (255 - a[i].astype(np.float32))*(1 - np.clip(g, 0, 1))
     return a
 def szene(n):
     a0, b0 = S[n-1][:2]; ziel = round(b0*FPS) - round(a0*FPS)

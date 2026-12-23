@@ -1,0 +1,276 @@
+[
+ {
+  "clip": 1,
+  "titel": "Tokio im Schnee",
+  "ort": "Tokyo Tower und Zojo-ji-Tempel",
+  "lied_von": 0,
+  "lied_bis": 8.477,
+  "duration": 9,
+  "zeile": "(Vorspiel)",
+  "referenzen": [],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve.\n0:00-0:09: blue winter dusk, majestic slow drone flight over the snowy curved roofs of Zojo-ji temple toward the glowing orange Tokyo Tower, thousands of city lights switching on behind it.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 2,
+  "titel": "Das Glöckchen",
+  "ort": "Bahnhof Tokio, Marunouchi",
+  "lied_von": 8.477,
+  "lied_bis": 16.532,
+  "duration": 8,
+  "zeile": "(Vorspiel)",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat. She wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: in front of the illuminated red-brick Tokyo Station building with its domes, she lovingly puts a tiny golden bell on a red ribbon into his hand. 0:04-0:08: he slips it absent-mindedly into his coat pocket, looks at his wristwatch and hurries away with his briefcase; she stays behind in the snow, disappointed.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 3,
+  "titel": "Winterglanz",
+  "ort": "Lichterallee Keyakizaka in Roppongi",
+  "lied_von": 16.532,
+  "lied_bis": 24.589,
+  "duration": 8,
+  "zeile": "The snow lies deep upon the ground, and winter’s brightness all around",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:08: she walks alone down the snowy Keyakizaka avenue in Roppongi, all trees covered in thousands of white and blue lights, Tokyo Tower glowing at the end of the street, she looks up in wonder.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 4,
+  "titel": "Der Winterwald",
+  "ort": "Meiji-Schrein",
+  "lied_von": 24.589,
+  "lied_bis": 32.648,
+  "duration": 8,
+  "zeile": "Decks bravely out the forest sere, with jewels of the brave old year",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: the giant wooden torii gate of Meiji Shrine in a silent snow-covered forest, she walks through it, small in the frame. 0:04-0:08: close-up, ice crystals sparkle like jewels on a branch, behind it she smiles wistfully.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 5,
+  "titel": "Die Menge",
+  "ort": "Shibuya-Kreuzung und Hachiko",
+  "lied_von": 32.648,
+  "lied_bis": 40.696,
+  "duration": 8,
+  "zeile": "The coasting crowd upon the hill with some new spirit seems to thrill",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: high view of Shibuya Crossing at night in the snow, hundreds of people with umbrellas streaming over the crosswalks, glowing colors all around. 0:04-0:08: beside the bronze Hachiko dog statue with snow on its head she waits, cheerful couples pass by, she looks around for someone.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 6,
+  "titel": "Die Tempelglocke",
+  "ort": "Zojo-ji-Tempel",
+  "lied_von": 40.696,
+  "lied_bis": 48.75,
+  "duration": 8,
+  "zeile": "And all the temple bells achime. Ring out the glee of Christmas time",
+  "referenzen": [],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve.\n0:00-0:04: a Buddhist monk in dark robes swings the wooden beam against the huge bronze temple bell of Zojo-ji, snow falls from the bell with the strike. 0:04-0:08: wide view, the bell pavilion in the snow, behind the temple roofs the glowing orange Tokyo Tower.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 7,
+  "titel": "Die Weihnachtstorte",
+  "ort": "Konditorei in Ginza",
+  "lied_von": 48.75,
+  "lied_bis": 56.799,
+  "duration": 8,
+  "zeile": "In happy homes the brown oak-bough vies with the red-gemmed holly now",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: a warm elegant pastry shop in Ginza decorated with oak branches and red holly berries, a round white Christmas cake with fresh strawberries is placed into a white box. 0:04-0:08: the smiling baker ties a red ribbon around the white cake box and hands it to her, she beams with joy.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 8,
+  "titel": "Perlenlicht",
+  "ort": "Ginza-Kreuzung mit Uhrturm",
+  "lied_von": 56.799,
+  "lied_bis": 64.853,
+  "duration": 8,
+  "zeile": "And here and there, like pearls, there show the berries of the mistletoe",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: the Ginza crossing at night in the snow with the famous curved stone corner building with the clock tower, she crosses the street carrying the white cake box with red ribbon. 0:04-0:08: she stops at a shop window with hanging mistletoe whose white berries shimmer like pearls, her face reflected in the glass.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 9,
+  "titel": "Der leere Stuhl",
+  "ort": "Restaurant mit Kronleuchter",
+  "lied_von": 64.853,
+  "lied_bis": 72.899,
+  "duration": 8,
+  "zeile": "A sprig upon the chandelier says to the maidens, “Come not here!”",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: elegant Tokyo restaurant with a large crystal chandelier decorated with a mistletoe sprig, tables with happy couples, tall windows with the night skyline. 0:04-0:08: she sits alone at a table for two, the white cake box in front of her, looks at the empty chair opposite, takes a deep breath and lowers her eyes.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 10,
+  "titel": "Ein Geschenk",
+  "ort": "Kaminarimon-Tor in Asakusa",
+  "lied_von": 72.899,
+  "lied_bis": 80.949,
+  "duration": 8,
+  "zeile": "Even the pauper of the earth some kindly gift has cheered to mirth",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: the Kaminarimon gate in Asakusa with its giant red paper lantern in the falling snow, an elderly man in a worn coat sits on a small stool playing a wooden flute. 0:04-0:08: she kneels down and gives him a steaming hot bun wrapped in paper, he smiles gratefully with shining eyes, she smiles back.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 11,
+  "titel": "Der höchste Turm",
+  "ort": "Senso-ji, Sumida-Fluss, Skytree",
+  "lied_von": 80.949,
+  "lied_bis": 88.998,
+  "duration": 8,
+  "zeile": "(Zwischenspiel)",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The woman is the person in the reference image; keep her face exactly.\nShe wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: the snowy five-storied red pagoda of Senso-ji temple at night, glowing warmly. 0:04-0:08: she stands on a bridge over the Sumida River with the white cake box, the tall slender Tokyo Skytree glows blue and white behind her, she gazes sadly across the water.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 12,
+  "titel": "Das eine Fenster",
+  "ort": "Rainbow Bridge, Büroturm",
+  "lied_von": 88.998,
+  "lied_bis": 99.059,
+  "duration": 10,
+  "zeile": "(Zwischenspiel)",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the reference image; keep his face exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat.\n0:00-0:05: aerial flight at night over Tokyo Bay past the glowing white Rainbow Bridge toward a dark glass office tower. 0:05-0:10: the camera glides up the dark facade to one single lit window high above the city, behind the glass he sits alone at his desk.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 13,
+  "titel": "Kalt und dunkel",
+  "ort": "Büro über der Stadt",
+  "lied_von": 99.059,
+  "lied_bis": 107.103,
+  "duration": 8,
+  "zeile": "Within his chamber, dim and cold, there sits a grasping miser old",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the reference image; keep his face exactly.\nHe wears a dark charcoal business suit, white shirt and burgundy tie.\n0:00-0:08: a large dark empty office at night in cold blue light, he sits alone at a big desk without his overcoat under a single lamp between tall stacks of paper, stern and tired; slow camera move toward his face.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 14,
+  "titel": "Nur Zahlen",
+  "ort": "Büro",
+  "lied_von": 107.103,
+  "lied_bis": 115.14,
+  "duration": 8,
+  "zeile": "He has no thought save one of gain, to grind and gather and grasp and drain",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the reference image; keep his face exactly.\nHe wears a dark charcoal business suit, white shirt and burgundy tie.\n0:00-0:04: close-ups in cold light, without his overcoat, his hands quickly turn pages, stack papers and press a red stamp again and again. 0:04-0:08: two cheerful colleagues with small gift bags wave to him from the door and leave, he does not look up, the light behind them goes out.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 15,
+  "titel": "Glockenklang",
+  "ort": "Bürofenster mit Blick auf den Tokyo Tower",
+  "lied_von": 115.14,
+  "lied_bis": 123.173,
+  "duration": 8,
+  "zeile": "A peal of bells, a merry shout assail his ear: he gazes out",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the reference image; keep his face exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat.\n0:00-0:04: his navy overcoat slides off the chair, a tiny golden bell on a red ribbon rolls out of the pocket over the dark floor and rings, he looks up startled. 0:04-0:08: in his suit he stands at the huge window with the tiny bell in his palm and gazes out at the snowy city and the glowing Tokyo Tower.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 16,
+  "titel": "Graue Welt",
+  "ort": "Bürofenster",
+  "lied_von": 123.173,
+  "lied_bis": 131.202,
+  "duration": 8,
+  "zeile": "Upon a world to him all gray, and snarls, “Why, this is Christmas Day!”",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the reference image; keep his face exactly.\nHe wears a dark charcoal business suit, white shirt and burgundy tie.\n0:00-0:04: his view from the window, the whole snowy city of Tokyo appears lifeless grey without any color. 0:04-0:08: close-up, in his suit he turns grumpily away from the window, frowning, then stops, looks at the tiny golden bell with the red ribbon in his hand, the only thing in color, and his face softens.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 17,
+  "titel": "Das Eis schmilzt",
+  "ort": "Erinnerung und Büroflur",
+  "lied_von": 131.202,
+  "lied_bis": 139.227,
+  "duration": 8,
+  "zeile": "No, man of ice, for shame, for shame! For “Christmas Day” is no mere name",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat. She wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: a warm golden memory, the couple laughs together under a cherry tree with a small temple behind them, she dangles a tiny golden bell on a red ribbon in front of him. 0:04-0:08: back in the dark office he grabs his navy overcoat and runs out alone, papers whirl through the air behind him.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 18,
+  "titel": "Er läuft",
+  "ort": "Shibuya-Kreuzung und Laternengasse",
+  "lied_von": 139.227,
+  "lied_bis": 147.25,
+  "duration": 8,
+  "zeile": "No, not for you this ringing cheer, this festal season of the year",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the reference image; keep his face exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat.\n0:00-0:04: he runs across Shibuya Crossing through the snow against the stream of the crowd, coat flying, glowing colors everywhere. 0:04-0:08: he runs through a narrow old alley full of glowing red paper lanterns and steam, laughing breathlessly.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 19,
+  "titel": "Am Tempeltor",
+  "ort": "Zojo-ji-Tempel",
+  "lied_von": 147.25,
+  "lied_bis": 155.28,
+  "duration": 8,
+  "zeile": "And not for you the chime of bells from holy temple rolls and swells",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat. She wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: in the snowy courtyard of Zojo-ji temple between rows of glowing paper lanterns she stands alone with the white cake box, turns and slowly walks away. 0:04-0:08: he runs through the great red temple gate behind her, holds up the tiny golden bell and rings it, she stops and turns around in surprise.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 20,
+  "titel": "Weihnachten im Herzen",
+  "ort": "Zojo-ji-Tempel vor dem Tokyo Tower",
+  "lied_von": 155.28,
+  "lied_bis": 163.304,
+  "duration": 8,
+  "zeile": "In day and deed he has no part, who holds not Christmas in his heart",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat. She wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:03: he stands before her out of breath and presses the tiny golden bell to his heart, she laughs with tears in her eyes. 0:03-0:08: they embrace tightly in the snow, camera circles them slowly, behind them the temple roof and the bright orange Tokyo Tower.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 21,
+  "titel": "Erdbeertorte",
+  "ort": "Tempeltreppe, Tokyo Tower",
+  "lied_von": 163.304,
+  "lied_bis": 171.32,
+  "duration": 8,
+  "zeile": "(Nachspiel)",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. Present-day Tokyo, snowy Christmas Eve. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe wears a dark charcoal business suit, white shirt, burgundy tie and a long navy wool overcoat. She wears a cream-white wool coat, a red knitted scarf and red gloves.\n0:00-0:04: the couple sits close together on the wooden temple steps under a warm lantern, the open white cake box between them, they share the white strawberry cake with small forks and laugh. 0:04-0:08: the camera rises slowly above them until the glowing Tokyo Tower and the endless lights of the snowy city fill the frame.\nLook: contemporary cinematic film, rich colors, neon and warm lights reflecting on wet snow, soft falling snow, shallow depth of field. Signs only show abstract unreadable shapes, no readable text, no brand logos, no phones. Cinematic 9:16 vertical, slow elegant camera, natural acting, photorealistic. Wide views show the landmark clearly. Nobody ever looks into the camera."
+ }
+]

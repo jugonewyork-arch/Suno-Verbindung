@@ -6,6 +6,12 @@ Stand 23. Dezember 2026. Der Nutzer hat das Lied und höchstens 180 Higgsfield-C
 
 **Geschichte (niemand singt):** Sie schenkt ihm ein goldenes Glöckchen, er steckt es achtlos ein und geht arbeiten. Sie wartet mit der Erdbeertorte, während er im dunklen Büro nur an Zahlen denkt. Das Glöckchen fällt aus dem Mantel, die Tempelglocken läuten, und er läuft durch die Stadt zu ihr.
 
+## Stand vom 23. Dezember 2026
+
+- Alle 21 Szenen sind fertig: 179 Higgsfield-Credits (171 und 8 für die nachgedrehte Laufszene 18), freigegeben waren 180.
+- Schnitt mit `schnitt.py`: 171,33 s, 720 × 1280, ohne Ton. Szene 1 beginnt mit dem Tokyo Tower. Szene 18 mischt beide Aufnahmen; der erste Versuch (`18_verworfen_gasse` in `jobs.json`) liegt dafür als `22.mp4` im Clip-Ordner.
+- Suno hat das hochgeladene Video abgelehnt (automatische Prüfung, Meldung „nudity_sexual“). In den geprüften Einzelbildern ist nichts zu sehen, was dazu passt. Es gibt daher noch keinen Hook in Suno; die Sperre wird nicht umgangen.
+
 | Clip | Lied | Länge | Szene | Ort | Text |
 |---|---|---|---|---|---|
 | 1 | 0:00.00–0:08.48 | 9 s | Tokio im Schnee | Tokyo Tower und Zojo-ji-Tempel | (Vorspiel) |

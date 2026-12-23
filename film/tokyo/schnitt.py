@@ -9,7 +9,10 @@ from prompts import S, ENDE
 W, H, FPS = 720, 1280, 24
 D, OUT = pathlib.Path(sys.argv[1]).resolve(), pathlib.Path(sys.argv[2]).resolve()
 # Stuecke je Clip: (Quelle, von, bis, Anteil an der Ziellaenge). Ohne Eintrag: ganzer Clip auf die Ziellaenge
-STUECKE = {}
+STUECKE = {
+ 1: [(1, 5.4, 9, .47), (1, 0.6, 4.6, .53)],    # beginnt mit dem Tokyo Tower: erstes Bild = Vorschaubild
+ 4: [(4, 0, 4, .55), (4, 4, 6.9, .45)],        # endet, bevor sie in die Kamera blickt
+}
 RAND = {}
 WEICH = set()   # Clips mit weicher Ueberblendung zwischen den Stuecken
 enc = ['-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv420p']

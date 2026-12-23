@@ -33,15 +33,17 @@ S = [
  (123.173, 8, 'e', 'Graue Welt', 'Bürofenster', 'Upon a world to him all gray, and snarls, “Why, this is Christmas Day!”', '0:00-0:04: his view from the window, the whole snowy city of Tokyo appears lifeless grey without any color. 0:04-0:08: close-up, in his suit he turns grumpily away from the window, frowning, then stops, looks at the tiny golden bell with the red ribbon in his hand, the only thing in color, and his face softens.'),
  (131.202, 8, 'b', 'Das Eis schmilzt', 'Erinnerung und Büroflur', 'No, man of ice, for shame, for shame! For “Christmas Day” is no mere name', f'0:00-0:04: a warm golden memory, the couple laughs together under a cherry tree with a small temple behind them, she dangles {G} in front of him. 0:04-0:08: back in the dark office he grabs his navy overcoat and runs out alone, papers whirl through the air behind him.'),
  (139.227, 8, 'e', 'Er läuft', 'Shibuya-Kreuzung und Laternengasse', 'No, not for you this ringing cheer, this festal season of the year', '0:00-0:04: he runs across Shibuya Crossing through the snow against the stream of the crowd, coat flying, glowing colors everywhere. 0:04-0:08: he runs through a narrow old alley full of glowing red paper lanterns and steam, laughing breathlessly.'),
- (147.250, 8, 'b', 'Am Tempeltor', 'Zojo-ji-Tempel', 'And not for you the chime of bells from holy temple rolls and swells', '0:00-0:04: in the snowy courtyard of Zojo-ji temple between rows of glowing paper lanterns she stands alone with the white cake box, turns and slowly walks away. 0:04-0:08: he runs through the great red temple gate behind her, holds up the tiny golden bell and rings it, she stops and turns around in surprise.'),
+ (147.250, 8, 'b', 'Am Tempeltor', 'Straße vor dem Tor des Zojo-ji-Tempels', 'And not for you the chime of bells from holy temple rolls and swells', '0:00-0:04: on a snowy lantern-lit city street in front of the great red temple gate of Zojo-ji she stands alone with the white cake box, turns and slowly walks away. 0:04-0:08: he comes running up the street behind her, holds up the tiny golden bell and rings it, she stops and turns around in surprise.'),
  (155.280, 8, 'b', 'Weihnachten im Herzen', 'Zojo-ji-Tempel vor dem Tokyo Tower', 'In day and deed he has no part, who holds not Christmas in his heart', '0:00-0:03: he stands before her out of breath and presses the tiny golden bell to his heart, she laughs with tears in her eyes. 0:03-0:08: they embrace tightly in the snow, camera circles them slowly, behind them the temple roof and the bright orange Tokyo Tower.'),
  (163.304, 8, 'b', 'Erdbeertorte', 'Tempeltreppe, Tokyo Tower', '(Nachspiel)', '0:00-0:04: the couple sits close together on the wooden temple steps under a warm lantern, the open white cake box between them, they share the white strawberry cake with small forks and laugh. 0:04-0:08: the camera rises slowly above them until the glowing Tokyo Tower and the endless lights of the snowy city fill the frame.'),
 ]
 ENDE = 171.32
 OHNE_MANTEL = {13, 14, 16}
+INNEN = {7, 9, 13, 14, 15, 16}  # sonst schneit es im Zimmer
+E_INNEN = E.replace('neon and warm lights reflecting on wet snow, soft falling snow', 'snow falls only outside the windows').replace(' Wide views show the landmark clearly.', '')
 def prompt(n, wer, bild):
     kleid = K[wer].replace(' and a long navy wool overcoat', '').replace(', white shirt, burgundy tie', ', white shirt and burgundy tie') if n in OHNE_MANTEL else K[wer]
-    return '\n'.join(x for x in [(L + W[wer]).strip(), kleid, bild, E] if x)
+    return '\n'.join(x for x in [(L + W[wer]).strip(), kleid, bild, E_INNEN if n in INNEN else E] if x)
 if __name__ == '__main__':
     h = pathlib.Path(__file__).parent
     out = [dict(clip=n, titel=t, ort=o, lied_von=a, lied_bis=(S[n][0] if n < len(S) else ENDE), duration=d, zeile=z, referenzen=R[w], prompt=prompt(n, w, b)) for n, (a, d, w, t, o, z, b) in enumerate(S, 1)]

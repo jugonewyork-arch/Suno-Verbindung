@@ -26,6 +26,6 @@ Stand 23. Dezember 2026. Der Nutzer hat das Lied und höchstens 180 Higgsfield-C
 | 16 | 2:03.17–2:11.20 | 8 s | Graue Welt | Bürofenster | Upon a world to him all gray, and snarls, “Why, this is Christmas Day!” |
 | 17 | 2:11.20–2:19.23 | 8 s | Das Eis schmilzt | Erinnerung und Büroflur | No, man of ice, for shame, for shame! For “Christmas Day” is no mere name |
 | 18 | 2:19.23–2:27.25 | 8 s | Er läuft | Shibuya-Kreuzung und Laternengasse | No, not for you this ringing cheer, this festal season of the year |
-| 19 | 2:27.25–2:35.28 | 8 s | Am Tempeltor | Zojo-ji-Tempel | And not for you the chime of bells from holy temple rolls and swells |
+| 19 | 2:27.25–2:35.28 | 8 s | Am Tempeltor | Straße vor dem Tor des Zojo-ji-Tempels | And not for you the chime of bells from holy temple rolls and swells |
 | 20 | 2:35.28–2:43.30 | 8 s | Weihnachten im Herzen | Zojo-ji-Tempel vor dem Tokyo Tower | In day and deed he has no part, who holds not Christmas in his heart |
 | 21 | 2:43.30–2:51.32 | 8 s | Erdbeertorte | Tempeltreppe, Tokyo Tower | (Nachspiel) |

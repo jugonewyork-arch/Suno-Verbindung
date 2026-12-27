@@ -138,4 +138,5 @@ A = {
 'Bret Harte': ('1836–1902', 0, 'Bret Harte machte mit Erzählungen aus den Goldgräberlagern Kaliforniens den Wilden Westen zur Literatur und lebte zuletzt in London.'),
 'Edwin Ford Piper': ('1871–1939', 0, 'Edwin Ford Piper wuchs auf einer Ranch in Nebraska auf, sammelte Volkslieder und lehrte mehr als dreißig Jahre an der Universität von Iowa.'),
 'Charles Erskine Scott Wood': ('1852–1944', 0, 'Charles Erskine Scott Wood kämpfte als Offizier gegen die Nez Percé, wurde ihr Fürsprecher und arbeitete später als Anwalt für Arme und Kriegsgegner.'),
+ 'Roger Pocock': ('1865–1941', 0, 'Roger Pocock wurde in Wales geboren, war Mounted Policeman in Kanada, Cowboy, Goldsucher und Reiseschriftsteller. Er gründete die Legion of Frontiersmen.'),
 }

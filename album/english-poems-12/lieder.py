@@ -2,7 +2,7 @@ import sys; sys.path.insert(0, '../english-poems'); from bau import run
 ALBUM = 'English Poems – Album 12: Dust and Diesel – Prairie Poems, Modern Sounds'
 TEXT = '''Fünfzehn Gedichte aus Prärie, Wüste und Viehland.
 
-Ein singender Revolverheld am Wassergraben, ein Kojote als Bettelmönch, Gewissensbisse im leeren Gebirge und ein Mond wie ein Wasserfass. Dazu Outlaw-Country, Southern Rock, Desert Blues, Americana, Stoner Rock und Spaghetti-Western.
+Eine Stampede in der Nacht, ein Kojote als Bettelmönch, Gewissensbisse im leeren Gebirge, ein Mond wie ein Wasserfass und zum Schluss ein Schlaflied für die Herde. Dazu Country-Rock, Southern Gothic, Desert Blues, Americana, Stoner Rock und Spaghetti-Western.
 
 Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
 
@@ -10,10 +10,10 @@ Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 6
 LX = '„Songs of the Cattle Trail and Cow Camp“, New York 1919'
 UN = '„Modern American Poetry“, New York 1921'
 L = [
-('Spanish Johnny', 'Willa Cather', '„April Twilights, and Other Poems“, New York 1923', '64318:1267', 24, 'm', 'Outlaw-Country',
- 'outlaw country, 94 BPM, dusty acoustic guitar, mandolin, walking bass, pedal steel, weathered deep male vocal, campfire storytelling, 1970s', 'EDM, rap, pop, metal',
- 'C1-4 V5-8 V9-12 V13-16 C1-4 I V17-20 B21-24 F1-4', 'Ein staubiger Outlaw-Country-Song auf einen Killer mit Mandoline.',
- 'Spanish Johnny flucht mit Männern und singt für Kinder. Er hat viele getötet und wird gehängt; in der Nacht davor singt er noch einmal zu seiner Mandoline.', 'Outlaw-Country mit Mandoline und Pedal-Steel.'),
+('The End of the Trail', 'Roger Pocock', LX, '21723:4572', 18, 'm', 'Cowboy-Lullaby',
+ 'cowboy lullaby, 66 BPM, soft fingerpicked guitar, upright bass, distant harmonica, gentle whistling, low tender male vocal, sleepy cattle, stars', 'EDM, metal, rap, brass',
+ 'V1-6 C7-13 I B14-18 F7-13', 'Ein sanftes Cowboy-Schlaflied auf eine Herde am Ende des Weges.',
+ 'Wasser ist da, Gras ist genug, die Sterne funkeln. Der Treiber singt das müde Vieh in den Schlaf und verschweigt nicht, dass es bald Rindfleisch ist.', 'Cowboy-Schlaflied mit Gitarre, Mundharmonika und Pfeifen.'),
 ('The Cattle Country', 'E. Pauline Johnson (Tekahionwake)', '„Flint and Feather“, Toronto 1917', '5625:3623', 24, 'f', 'Country-Rock',
  'driving country rock, 132 BPM, galloping drums, twin electric guitars, slide guitar, thunderous toms, strong soaring female vocal, wide open plains', 'EDM, rap, ambient, jazz',
  'V1-4 V5-8 C21-24 V9-12 V13-16 C21-24 I B17-20 F21-24', 'Ein galoppierender Country-Rock-Song auf eine Stampede in Alberta.',

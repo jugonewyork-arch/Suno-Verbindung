@@ -2,7 +2,7 @@
 
 Fünfzehn Gedichte aus Prärie, Wüste und Viehland.
 
-Ein singender Revolverheld am Wassergraben, ein Kojote als Bettelmönch, Gewissensbisse im leeren Gebirge und ein Mond wie ein Wasserfass. Dazu Outlaw-Country, Southern Rock, Desert Blues, Americana, Stoner Rock und Spaghetti-Western.
+Eine Stampede in der Nacht, ein Kojote als Bettelmönch, Gewissensbisse im leeren Gebirge, ein Mond wie ein Wasserfass und zum Schluss ein Schlaflied für die Herde. Dazu Country-Rock, Southern Gothic, Desert Blues, Americana, Stoner Rock und Spaghetti-Western.
 
 Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
 
@@ -10,78 +10,63 @@ Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 6
 
 ---
 
-## 1 · Spanish Johnny – Outlaw-Country
+## 1 · The End of the Trail – Cowboy-Lullaby
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „Spanish Johnny“ · Text: „Spanish Johnny“, Willa Cather (1873–1947), aus „April Twilights, and Other Poems“, New York 1923 (Projekt Gutenberg Nr. 64318, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1947), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „The End of the Trail“ · Text: „The End of the Trail“, Roger Pocock (1865–1941), aus „Songs of the Cattle Trail and Cow Camp“, New York 1919 (Projekt Gutenberg Nr. 21723, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1941), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein staubiger Outlaw-Country-Song auf einen Killer mit Mandoline.
+Ein sanftes Cowboy-Schlaflied auf eine Herde am Ende des Weges.
 
 **Ausführliche Beschreibung:**
 
-Lied: „Spanish Johnny“ · Text: „Spanish Johnny“, Willa Cather (1873–1947), aus „April Twilights, and Other Poems“, New York 1923 (Projekt Gutenberg Nr. 64318, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1947), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „The old West, the old time“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „The End of the Trail“ · Text: „The End of the Trail“, Roger Pocock (1865–1941), aus „Songs of the Cattle Trail and Cow Camp“, New York 1919 (Projekt Gutenberg Nr. 21723, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1941), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „The long trail ends today“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein staubiger Outlaw-Country-Song auf einen Killer mit Mandoline.
+Ein sanftes Cowboy-Schlaflied auf eine Herde am Ende des Weges.
 
-Die Dichterin: Willa Cather wuchs in Nebraska auf und wurde mit Prärieromanen wie „My Ántonia“ berühmt. Ihr erstes Buch war ein Gedichtband.
+Der Dichter: Roger Pocock wurde in Wales geboren, war Mounted Policeman in Kanada, Cowboy, Goldsucher und Reiseschriftsteller. Er gründete die Legion of Frontiersmen.
 
-Das Gedicht: Spanish Johnny flucht mit Männern und singt für Kinder. Er hat viele getötet und wird gehängt; in der Nacht davor singt er noch einmal zu seiner Mandoline.
+Das Gedicht: Wasser ist da, Gras ist genug, die Sterne funkeln. Der Treiber singt das müde Vieh in den Schlaf und verschweigt nicht, dass es bald Rindfleisch ist.
 
-Musikstil: Outlaw-Country mit Mandoline und Pedal-Steel.
+Musikstil: Cowboy-Schlaflied mit Gitarre, Mundharmonika und Pfeifen.
 
 <details><summary>Liedtext für Suno</summary>
 
 ```
-[Chorus]
-The old West, the old time,
-The old wind singing through
-The red, red grass a thousand miles,
-And, Spanish Johnny, you!
-
 [Verse 1]
-He’d sit beside the water-ditch
-When all his herd was in,
-And never mind a child, but sing
-To his mandolin.
-
-[Verse 2]
-The big stars, the blue night,
-The moon-enchanted plain:
-The olive man who never spoke,
-But sang the songs of Spain.
-
-[Verse 3]
-His speech with men was wicked talk—
-To hear it was a sin;
-But those were golden things he said
-To his mandolin.
+Soh, Bossie, soh!
+The water's handy heah,
+The grass is plenty neah,
+An' all the stars a-sparkle
+Bekaze we drive no mo'—
+We drive no mo'.
 
 [Chorus]
-The old West, the old time,
-The old wind singing through
-The red, red grass a thousand miles,
-And, Spanish Johnny, you!
+The long trail ends today,—
+The long trail ends today,
+The punchers go to play
+And all you weary cattle
+May sleep in peace for sure,—
+May sleep in peace for sure,—
+Sleep, sleep for sure.
 
 [Instrumental Break]
 
-[Verse 4]
-The gold songs, the gold stars,
-The world so golden then:
-And the hand so tender to a child
-Had killed so many men.
-
 [Bridge]
-He died a hard death long ago
-Before the Road came in;
-The night before he swung, he sang
-To his mandolin.
+The moon can't bite you heah,
+Nor punchers fright you heah.
+An' you-all will be beef befo'
+We need you any mo',—
+We need you any mo'!
 
 [Final Chorus]
-The old West, the old time,
-The old wind singing through
-The red, red grass a thousand miles,
-And, Spanish Johnny, you!
+The long trail ends today,—
+The long trail ends today,
+The punchers go to play
+And all you weary cattle
+May sleep in peace for sure,—
+May sleep in peace for sure,—
+Sleep, sleep for sure.
 
 [Instrumental Outro]
 
@@ -90,7 +75,7 @@ And, Spanish Johnny, you!
 [End]
 ```
 
-Stil: outlaw country, 94 BPM, dusty acoustic guitar, mandolin, walking bass, pedal steel, weathered deep male vocal, campfire storytelling, 1970s
+Stil: cowboy lullaby, 66 BPM, soft fingerpicked guitar, upright bass, distant harmonica, gentle whistling, low tender male vocal, sleepy cattle, stars
 
 </details>
 

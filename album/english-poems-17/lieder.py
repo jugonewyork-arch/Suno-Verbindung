@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 17: Absinthe Hours – Decadent Poems, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte von Trinkern, Tänzern, Dandys und traurigen Clowns, die meisten aus dem London der 1890er-Jahre.
+
+Ein Absinthtrinker schiebt die Welt sanft beiseite, Harlekin weint nur bei einer einzigen Frau, eine junge Frau sieht den anderen beim Tanzen zu, und zwei Tote träumen tief im lieben Staub. Dazu Nu-Jazz, Trip-Hop, Nu-Disco, Dream-Pop, Gypsy Swing und Industrial Rock.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+SIL = '„Silhouettes“, London 1896'; INN = '„The Inn of Dreams“, London 1911'; SPT = '„Silverpoints“, London 1893'; DOW = '„The Poems and Prose of Ernest Dowson“, New York 1919'
+L = [
+('In Bohemia', 'Arthur Symons', SIL, '29531:663', 16, 'm', 'Nu-Jazz',
+ 'nu jazz, 92 BPM, smoky rhodes, upright bass, brushed breakbeat, muted trumpet, weary sardonic male vocal, late night room', 'metal, country, EDM, punk',
+ 'V1-4 V5-8 C9-12 I B13-16 F9-12', 'Ein rauchiger Nu-Jazz-Song auf eine Nacht, in der alle nur so tun.',
+ 'Vorhänge zu, Gaslicht, Wein und Zigarren. Man raucht, um zu glauben, dass man träumt, und liebt nur zum Schein. Dann zieht jemand den Vorhang auf, und es ist Morgen.', 'Nu-Jazz mit Rhodes-Piano und gedämpfter Trompete.'),
+('The Absinthe Drinker', 'Arthur Symons', SIL, '29531:874', 14, 'm', 'Trip-Hop',
+ 'trip-hop, 74 BPM, slow dusty drums, woozy detuned synths, vinyl crackle, deep bass, floating drowsy male vocal, green haze', 'metal, punk, country, brass',
+ 'V1-5 P6-8 C9-14 I V1-5 P6-8 F9-14', 'Ein schwebender Trip-Hop-Song auf den sanften Rausch.',
+ 'Der Trinker winkt die sichtbare Welt weg. Seine eigene Stimme klingt fremd, die Leute auf der Straße sehen neu und schön aus, und die Zeit rieselt ihm unbeachtet durch die Finger.', 'Trip-Hop mit verstimmten Synthesizern.'),
+('Dance Song', 'Olive Custance', INN, '22736:986', 10, 'f', 'Nu-Disco',
+ 'nu-disco, 118 BPM, funky bass guitar, sparkling strings, disco drums, claps, glamorous silky female vocal, mirrorball', 'metal, folk, rap, doom',
+ 'V1-5 C6-10 I V1-5 F6-10', 'Ein funkelnder Nu-Disco-Song auf das Weinen nach Sonnenuntergang.',
+ 'Vor dem Mond soll man die Leidenschaft verstecken, vor der Sonne den Kummer. Solange es hell ist, wird gelacht, gesungen und geklatscht.', 'Nu-Disco mit Streichern und Funk-Bass.'),
+('The Tears of Harlequin', 'Theodosia Garrison', '„The Little Book of Modern Verse“, Boston 1913', '1165:2299', 24, 'f', 'Cabaret-Pop',
+ 'cabaret pop, 100 BPM, theatrical piano, tuba, accordion, dramatic strings, expressive intimate female vocal, circus after closing', 'EDM, metal, trap, reggae',
+ 'V1-4 C5-6 V7-10 C11-12 V13-16 C17-18 I V19-22 F23-24', 'Ein großer Cabaret-Pop-Song auf den Mann hinter der Maske.',
+ 'Das Publikum bekam sein Lachen, andere Frauen seine Küsse. Nur sie kannte die Tränen des Harlekins, und nur sie weint nicht, als er tot ist.', 'Cabaret-Pop mit Klavier, Tuba und Akkordeon.'),
+('Spleen', 'John Gray', SPT, '21211:667', 12, 'm', 'Dream-Pop',
+ 'dream pop, 86 BPM, shimmering guitars, soft drum machine, hazy synths, fragile androgynous male vocal, too bright garden', 'metal, rap, country, brass',
+ 'C1-4 V5-8 C I V9-12 F1-4', 'Ein flirrender Dream-Pop-Song auf den Überdruss an allem Schönen.',
+ 'Die Rosen sind zu rot, der Himmel zu blau, das Meer zu grün. Nach Paul Verlaine: Alles langweilt ihn, nur der geliebte Mensch nicht, und den fürchtet er zu verlieren.', 'Dream-Pop mit flirrenden Gitarren.'),
+('In the Gold Room', 'Oscar Wilde', '„Poems“, London 1881', '1057:2907', 18, 'm', 'Neo-Soul',
+ 'neo-soul, 78 BPM, velvet rhodes, warm bass, laid-back drums, harp glissandi, sensual smooth male vocal, golden light', 'metal, punk, EDM, country',
+ 'V1-6 V7-12 C13-18 I V7-12 F13-18', 'Ein samtiger Neo-Soul-Song auf eine Frau am Klavier.',
+ 'Elfenbeinhände auf Elfenbeintasten, goldenes Haar vor einer goldenen Wand, rote Lippen wie das Licht in einem Schrein. Wilde malt drei Bilder in drei Farben.', 'Neo-Soul mit Rhodes-Piano und Harfe.'),
+("Villanelle of the Poet's Road", 'Ernest Dowson', DOW, '8497:3060', 19, 'm', 'Gypsy Swing',
+ 'gypsy jazz swing, 190 BPM, acoustic rhythm guitars, hot violin, double bass, clarinet, tipsy charming male vocal, paris cellar bar', 'EDM, metal, trap, synth',
+ 'C1-3 V4-6 V7-9 C I V10-12 V13-15 F16-19', 'Ein beschwipster Gypsy-Swing-Song auf Wein, Weib und Gesang.',
+ 'Drei Dinge schmücken den Weg des Dichters, und trotzdem ist der Tag zu lang. Dowson, selbst ein schwerer Trinker, macht daraus eine Villanelle.', 'Gypsy Swing mit Geige und Klarinette.'),
+('Black Butterflies', 'Olive Custance', INN, '22736:643', 14, 'f', 'Art-Pop',
+ 'art pop, 104 BPM, pizzicato strings, glitchy percussion, breathy layered female vocal, dark fairytale, celesta', 'country, metal, reggae, brass',
+ 'C1-2 V3-5 V6-9 C I B10-13 F14,2', 'Ein geheimnisvoller Art-Pop-Song auf Wörter, die davonfliegen wollen.',
+ 'Die Wörter ihrer Lieder sitzen wie schwarze Schmetterlinge auf weißen Seiten und warten auf eine Stimme, die sie freilässt.', 'Art-Pop mit Pizzicato und Celesta.'),
+('A Wall Flower', 'Amy Levy', '„A London Plane-Tree, and Other Verse“, London 1889', '56974:1612', 14, 'f', 'Synthpop',
+ 'melancholic synthpop, 120 BPM, dancing arpeggios, gated drums, warm bass, longing female vocal, alone at the party', 'metal, country, folk, brass',
+ 'V1-2 V3-5 C12-14 V6-8 V9-11 C I V9-11 F12-14', 'Ein sehnsüchtiger Synthpop-Song auf die, die nicht zum Tanzen kommt.',
+ 'Sie lehnt in der Tür, während alle mit Jane tanzen. Ihr Geist hebt sich im Takt, aber in ihren Füßen sitzt ein bleierner Teufel; in einem anderen Leben haben die beiden schon getanzt.', 'Synthpop mit tanzenden Arpeggien.'),
+('Lethe', 'Eugene Lee-Hamilton', '„Apollo and Marsyas, and Other Poems“, London 1884', '67069:2929', 14, 'm', 'Dark Ambient',
+ 'dark ambient ballad, 58 BPM, low drones, bowed cymbals, distant piano, water echoes, solemn yearning male vocal', 'EDM, funk, punk, country',
+ 'V1-4 V5-8 C9-11 I B12-14 F9-11', 'Ein dunkler Ambient-Song auf das Wasser des Vergessens.',
+ 'Im Traum trinken die Menschen aus dem Fluss Lethe und kommen leicht am anderen Ufer an. Der gelähmte Dichter bittet um eine Handvoll davon.', 'Dark Ambient mit fernem Klavier.'),
+('The Destroyer of a Soul', 'Lionel Johnson', '„Poems“, London 1895', '66520:4179', 14, 'm', 'Industrial Rock',
+ 'industrial rock, 108 BPM, distorted bass synth, pounding machine drums, grinding guitars, cold furious male vocal', 'country, reggae, jazz, folk',
+ 'C1,1 V2-5 V6-8 C I V9-11 B12-14 F1,1', 'Ein eisiger Industrial-Rock-Song auf einen notwendigen Hass.',
+ 'Der Sprecher hasst den Mann, der seinen Freund verdorben hat. Gemeint war nach verbreiteter Deutung Oscar Wilde; der Freund, den Johnson ihm vorstellte, war Lord Alfred Douglas.', 'Industrial Rock mit Maschinenschlagzeug.'),
+('To a Lost Love', 'Ernest Dowson', DOW, '8497:3602', 15, 'f', 'Vocal Jazz',
+ 'modern vocal jazz ballad, 66 BPM, intimate piano trio, soft brushes, tenor saxophone, hushed resigned female vocal', 'EDM, metal, trap, punk',
+ 'V1-5 V6-10 C11-15 I V1-5 F11-15', 'Eine leise Jazz-Ballade auf eine Liebe, die nie nah genug war.',
+ 'Sie will den Abgrund zwischen den beiden Leben nicht mehr überbrücken. Das Ende kannte sie, bevor es kam; manche haben dieses Glück, diese beiden nicht.', 'Vocal Jazz mit Klaviertrio und Saxofon.'),
+('The Tavern', 'Willa Cather', '„April Twilights and Other Poems“, New York 1923', '64318:277', 24, 'f', 'Noir-Blues',
+ 'noir blues, 72 BPM, tremolo guitar, upright bass, slow shuffle, smoky deep female vocal, candlelit bar', 'EDM, trap, metal, pop punk',
+ 'C1-4 V5-8 V9-12 C V13-16 I B17-20 F21-24', 'Ein bitterer Noir-Blues auf ein Herz als Gasthaus.',
+ 'Viele saßen in ihrem Herzen, tranken, sangen und zogen weiter. Der nächste Gast soll keine Blumen dalassen, sondern den Wein über die Lampen gießen und die Tür verriegeln.', 'Noir-Blues mit Tremolo-Gitarre.'),
+('Did We Not, Darling', 'John Gray', SPT, '21211:426', 20, 'm', 'Gothic-Folk',
+ 'gothic folk, 70 BPM, nylon guitar, harmonium, bowed saw, soft choir, tender morbid male vocal, spring graveyard', 'EDM, rap, funk, brass',
+ 'V1-4 V5-8 V9-12 C13-16 I V17-18 B19-20 F13-16', 'Ein zärtlicher Gothic-Folk-Song auf zwei Tote unter Blumen.',
+ 'Man hat auf die beiden gespuckt, nun ruhen sie in der frischen Erde, und die Hummeln kennen sie. Nur nah genug liegen sie einander nicht. Vorangestellt sind Verse von Jules Laforgue.', 'Gothic-Folk mit Harmonium und singender Säge.'),
+('Poor Pierrot', 'Edgar Lee Masters', '„Toward the Gulf“, New York 1918', '7845:3544', 16, 'm', 'Downtempo',
+ 'downtempo electronica, 80 BPM, felt piano, soft granular pads, ocean waves, quiet beat, worn gentle male vocal', 'metal, punk, country, brass',
+ 'V1-4 P5-6 C7-8 V9-10 V11-12 C I B13-14 F15-16,7-8', 'Ein müder Downtempo-Song auf einen Clown, der nichts mehr will.',
+ 'Pierrot ist aus der Stadt geflohen und liegt in den Dünen. Streit, Hass, Ruhm und Liebe gehen ihn nichts mehr an; er möchte eins sein mit Sand und Meer.', 'Downtempo mit Filzklavier und Meeresrauschen.'),
+]
+run(17, ALBUM, TEXT, L, __file__)

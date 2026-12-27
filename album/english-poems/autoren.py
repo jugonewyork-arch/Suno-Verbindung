@@ -172,4 +172,8 @@ A = {
 'Ronald Campbell Macfie': ('1867–1931', 0, 'Ronald Campbell Macfie war ein schottischer Arzt, der neben Gedichten Bücher über Medizin und Naturwissenschaft schrieb.'),
 'Fiona Macleod': ('1855–1905', 0, 'Fiona Macleod war das Pseudonym des Schotten William Sharp. Erst nach seinem Tod erfuhr die Öffentlichkeit, dass es die geheimnisvolle Dichterin nie gegeben hatte.'),
 'David Rorie': ('1867–1946', 0, 'David Rorie war Landarzt in Fife und bei Aberdeen, sammelte Volksglauben und schrieb Mundartgedichte über Kranke, Doktoren und Dorfleute.'),
+'John Gray': ('1866–1934', 0, 'John Gray stammte aus einer Londoner Arbeiterfamilie und gehörte zum Kreis um Oscar Wilde. Später wurde er katholischer Priester und lebte in Edinburgh.'),
+'Olive Custance': ('1874–1944', 1, 'Olive Custance veröffentlichte schon mit Anfang zwanzig in der Zeitschrift „The Yellow Book“. Sie war mit Lord Alfred Douglas verheiratet.'),
+'Oscar Wilde': ('1854–1900', 0, 'Oscar Wilde aus Dublin wurde mit Komödien und „Das Bildnis des Dorian Gray“ berühmt. Nach zwei Jahren Zuchthaus wegen seiner Homosexualität starb er in Paris.'),
+'Eugene Lee-Hamilton': ('1845–1907', 0, 'Eugene Lee-Hamilton lag zwanzig Jahre lang gelähmt in Florenz und diktierte dort seine Gedichte. Mitte der 1890er-Jahre wurde er wieder gesund.'),
 }

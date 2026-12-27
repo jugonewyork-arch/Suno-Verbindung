@@ -1,8 +1,8 @@
-# English Poems – Plan für Album 2 bis 21 (Vorschlag vom 27. Dezember 2026)
+# English Poems – Plan für Album 2 bis 21 (Stand 27. Dezember 2026)
 
 Wunsch des Nutzers: 20 weitere Playlists mit je 15 Liedern, ohne „bluejokes“ im Titel. Unbekanntere gemeinfreie Gedichte, eine Stelle des Gedichts
 als Refrain, moderne Stile des 20. und 21. Jahrhunderts, Captions mit Rechte-Absatz. Quelle: Projekt Gutenberg.
-Preis mit v6.1 ohne Max Mode: etwa 150 Credits je Album, zusammen etwa 3.000. Noch nicht freigegeben, noch nichts erzeugt.
+Preis mit v6.1 ohne Max Mode: etwa 150 Credits je Album, zusammen etwa 3.000. Vom Nutzer am 27. Dezember 2026 freigegeben (alle 20 Alben, nacheinander, Link nach jedem Album).
 
 | Album | Arbeitstitel | Thema | Stilrichtung |
 |---|---|---|---|

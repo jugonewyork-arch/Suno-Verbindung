@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 18: Laughing Gas – Comic Poems, Modern Sounds'
+TEXT = '''Fünfzehn komische Gedichte aus England und Amerika, vom höflichen Umgang mit Heringen bis zum Handtuch, das von allein an der Wand steht.
+
+Ein Arzt überfährt seine Patienten selbst, Warum und Weshalb erleiden Schiffbruch, ein Bostoner Baby muss sein Kleinhirn ausruhen, und Adler und Henne heiraten. Dazu Ska, Pop-Punk, Emo, Electro-Swing, Balkan Brass, Rockabilly und Glam Rock.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+SAT = '„A Satire Anthology“, New York 1905'; NON = '„A Nonsense Anthology“, New York 1910'; BLT = '„A Line-o’-Verse or Two“, Chicago 1911'
+L = [
+('Kindness to Animals', 'J. Ashby-Sterry', NON, '9380:7119', 24, 'm', 'Ska',
+ 'upbeat 2 tone ska, 156 BPM, offbeat guitar, organ, punchy horns, walking bass, cheeky male vocal, gang chorus', 'metal, EDM, ballad, trap',
+ 'V1-6 C7-8 V9-14 C15-16 I V17-22 F23-24', 'Ein fröhlicher Ska-Song auf gutes Benehmen gegenüber Tieren.',
+ 'Mit dem Hering spricht man sanft, beim Hasen erwähnt man kein Johannisbeergelee und bei der Taube niemals das Wort Pastete. Lauter Tischmanieren, nur andersherum.', 'Ska mit Bläsern und Orgel.'),
+('Gentle Doctor Brown', 'Bert Leston Taylor', BLT, '30038:1928', 24, 'm', 'Pop-Punk',
+ 'pop punk, 172 BPM, palm-muted guitars, fast drums, car horn accents, bratty male vocal, shout-along chorus', 'jazz, country, ambient, reggae',
+ 'V1-4 V5-8 V9-10 C11-12 V13-16 C V17-20 I V21-24 F11-12', 'Ein rasender Pop-Punk-Song auf einen Arzt am Steuer.',
+ 'Doktor Brown fährt Fußgänger um und flickt sie danach kostenlos wieder zusammen. Er versteht die herzlosen Leute nicht, die einfach weiterfahren.', 'Pop-Punk mit Hupen-Akzenten.'),
+('A Great Lady', 'Carolyn Wells', '„The Jingle Book“, New York 1899', '24560:459', 18, 'f', 'Electro-Swing',
+ 'electro swing, 126 BPM, chopped 1920s brass, clarinet riffs, four on the floor beat, playful theatrical female vocal', 'metal, country, ballad, reggae',
+ 'V1-4 C5-6 V7-12 C I B13-16 F17-18,5-6', 'Ein überdrehter Electro-Swing-Song auf die Königin des Unsinnslandes.',
+ 'Sie trägt den Hut an der Hand, schläft auf den Türen, fischt nach Katzen und schreibt Briefe an einen Kürbiskuchen.', 'Electro-Swing mit zerhackten Bläsern.'),
+('The Pessimist', 'Harry Graham', '„Verse and Worse“, London 1905', '36702:2707', 25, 'm', 'Emo',
+ 'emo post-hardcore, 144 BPM, twinkly clean guitars, explosive distorted chorus, overdramatic crying male vocal', 'reggae, country, jazz, disco',
+ 'V1-5 C6-10 V11-15 V16-20 C I B21-25 F6-10,24-25', 'Ein herrlich übertriebener Emo-Song auf das eigene Elend.',
+ 'Das Bett des Lebens ist voller Krümel und Reis, und niemand reibt ihm den Kopf mit parfümiertem Eis ein. Eine Parodie auf den schwermütigen Maurice Maeterlinck.', 'Emo mit glitzernden Gitarren und lautem Refrain.'),
+('Metaphysics', 'Oliver Herford', NON, '9380:1825', 20, 'm', 'Math-Rock',
+ 'math rock, 138 BPM, tapping guitars, odd time signatures, nimble bass, witty dry male vocal, playful stops', 'country, EDM, reggae, orchestral',
+ 'V1-4 V5-8 C17-20 V9-12 V13-16 I F17-20', 'Ein verkopfter Math-Rock-Song auf zwei Fragewörter in Seenot.',
+ 'Warum und Weshalb wollen eine wilde Verneinung jagen. Im Meer der Spekulation zerbricht ihr Boot an einer Gleichung, und am Ende stehen sie wieder am Fragezeichen.', 'Math-Rock mit krummen Takten.'),
+('Wedded Bliss', 'Charlotte Perkins Gilman', SAT, '47528:10146', 27, 'f', 'Funk',
+ 'sassy funk, 104 BPM, slap bass, wah guitar, tight horns, clavinet, sarcastic powerful female vocal, backing singers', 'metal, folk, ambient, country',
+ 'V1-7 C8-9 V10-16 C17-18 I V19-25 F26-27', 'Ein bissiger Funk-Song auf drei ungleiche Ehen.',
+ 'Adler und Henne, Löwe und Schaf, Lachs und Muschel: Alle drei Paare heiraten aus Liebe, und jedes Mal sind danach beide allein.', 'Funk mit Slap-Bass und Bläsern.'),
+('A Boston Lullaby', 'James Jeffrey Roche', SAT, '47528:9307', 20, 'f', 'Lo-Fi-Pop',
+ 'lo-fi bedtime pop, 76 BPM, music box, dusty soft beat, warm rhodes, tender deadpan female vocal, sleepy humming', 'metal, punk, EDM, brass',
+ 'V1-4 V5-8 C17-20 V9-12 V13-16 I F17-20', 'Ein zartes Lo-Fi-Schlaflied auf ein viel zu gebildetes Baby.',
+ 'Das Bostoner Baby hat genug über Warum und Woher nachgedacht und zu schwere Lexikonseiten umgeblättert. Nun braucht sein Kleinhirn Ruhe, und die Schöpfung muss eine Nacht allein zurechtkommen.', 'Lo-Fi-Pop mit Spieluhr.'),
+('Hem and Haw', 'Bliss Carman', SAT, '47528:10283', 28, 'm', 'Rockabilly',
+ 'rockabilly, 176 BPM, slapback guitar, slapping upright bass, snare shuffle, swaggering male vocal with hiccups', 'EDM, ambient, trap, orchestral',
+ 'C1-4 V5-8 V9-12 C V13-16 V17-20 I B21-24 F25-28,1-4', 'Ein flotter Rockabilly-Song auf die ewigen Bedenkenträger.',
+ 'Hem und Haw, das englische Räuspern in Person, liegen herum, während Gott die Welt baut. Heute stehen ihre Nachkommen daneben, wenn andere arbeiten.', 'Rockabilly mit Slap-Bass.'),
+('The Mayor of Scuttleton', 'Mary Mapes Dodge', NON, '9380:6869', 16, 'f', 'Balkan-Brass',
+ 'balkan brass party, 168 BPM, tuba, trumpets, clarinet, darbuka and snare, rowdy storytelling female vocal, village shouts', 'synth, metal, ballad, trap',
+ 'V1-4 V5-8 C15-16 V9-12 I B13-14 F15-16', 'Ein wilder Balkan-Brass-Song auf einen völlig verrückten Bürgermeister.',
+ 'Er verbrennt sich die Nase beim Wärmen der Zehen, unterschreibt mit einem Eiszapfen und tanzt mit einem Käsetoast. Niemand weiß, was er als Nächstes tut.', 'Balkan-Brass mit Tuba und Klarinette.'),
+("Kitten's Night Thought", 'Oliver Herford', '„The Kitten’s Garden of Verses“, New York 1911', '23433:324', 16, 'f', 'Deep House',
+ 'playful deep house, 120 BPM, plucky bass, finger snaps, purring synths, playful crisp female vocal, cat on the rooftop', 'metal, country, folk, punk',
+ 'V1-4 C5-8 V9-12 C I B13-16 F5-8', 'Ein schnurrender Deep-House-Song auf das Nachtleben der Katzen.',
+ 'Die Menschen löschen das Licht, legen ihre Häute ab und gehen nach oben. Niemand zieht mehr am Schwanz, und die Katze hat die ganze Nacht für sich.', 'Deep House mit Fingerschnippen.'),
+('The Origin of Sin', 'Samuel Walter Foss', SAT, '47528:9868', 24, 'm', 'Gospel-Blues',
+ 'swampy gospel blues, 88 BPM, dirty slide guitar, stomps, handclaps, hammond organ, preaching gravelly male vocal, choir answers', 'EDM, trap, metal, synthpop',
+ 'V1-6 C7-8 V9-14 C15-16 I V17-22 F23-24', 'Ein stampfender Gospel-Blues auf einen Heuchler.',
+ 'Er redet, trauert und seufzt über den Ursprung der Sünde. Gegen die heutige tut er nichts, angeblich trägt er sogar etwas dazu bei.', 'Gospel-Blues mit Slide-Gitarre und Chor.'),
+('To the Terrestrial Globe', 'W. S. Gilbert', SAT, '47528:8465', 19, 'm', 'Glam Rock',
+ 'glam rock, 118 BPM, stomping drums, fat fuzz guitar, handclaps, saxophone, flamboyant male vocal, space sounds', 'country, trap, folk, ambient',
+ 'C1-3 V4-7 P8-9 C10-12 V13-16 P17-18 I V4-7 F1-3,10-12,19', 'Ein glitzernder Glam-Rock-Song auf eine Erde, die sich einfach weiterdreht.',
+ 'Zahnweh, Schulden, keine Hemden: Der Sprecher bittet die Erdkugel, sich davon bloß nicht stören zu lassen. Sie rollt weiter.', 'Glam Rock mit Stampf-Schlagzeug und Saxofon.'),
+('The Font in the Forest', 'Herman Knickerbocker Vielé', SAT, '47528:9840', 18, 'm', 'Surf-Pop',
+ 'psychedelic surf pop, 132 BPM, reverb-drenched guitars, bubbling organ, tambourine, dreamy male harmonies, underwater effects', 'metal, trap, country, brass',
+ 'V1-6 V7-12 C13-18 I V1-6 F13-18', 'Ein blubbernder Surf-Pop-Song auf den Teich des Ruhms.',
+ 'Wer aus dem Teich am Ende der Welt trinkt, wird zum Fisch mit riesigem Kopf und Glupschaugen. Beschweren will sich keiner, denn es ist der Brunnen des Ruhms.', 'Psychedelischer Surf-Pop mit viel Hall.'),
+('The Poet’s Hat', 'R. F. Murray', '„The Scarlet Gown“, London 1891', '16821:1146', 16, 'm', 'Skiffle-Punk',
+ 'skiffle punk, 184 BPM, washboard, acoustic guitar, tea chest bass, kazoo, breathless scottish male vocal, chase scene', 'EDM, trap, ambient, orchestral',
+ 'V1-4 C5-8 V9-12 C I B13-16 F5-8', 'Ein atemloser Skiffle-Punk-Song auf die Jagd nach einem Hut.',
+ 'Der Wind nimmt dem Dichter den Hut, die Straße schließt Wetten ab, und der Pfarrer lernt neue Wörter.', 'Skiffle-Punk mit Waschbrett und Kazoo.'),
+('The Old Roller Towel', 'Bert Leston Taylor', BLT, '30038:2855', 20, 'm', 'Country-Walzer',
+ 'tearjerker country waltz, 92 BPM, pedal steel, fiddle, brushed drums, sobbing sincere male vocal, barroom choir', 'EDM, metal, trap, synth',
+ 'V1-4 V5-8 C9-10 V11-14 V15-18 C19-20 I F9-10,19-20', 'Ein tränenreicher Country-Walzer auf ein schmutziges Handtuch.',
+ 'In der Setzerei hängt jetzt Papier statt des alten Rollhandtuchs, das vor Druckerschwärze stand und knarrte. Der Setzer weint ihm nach; Vorbild war das rührselige Lied „The Old Oaken Bucket“.', 'Country-Walzer mit Pedal Steel und Geige.'),
+]
+run(18, ALBUM, TEXT, L, __file__)

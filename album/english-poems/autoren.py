@@ -192,4 +192,7 @@ A = {
 'Stephen Crane': ('1871–1900', 0, 'Stephen Crane schrieb mit „The Red Badge of Courage“ den berühmtesten Roman über den Amerikanischen Bürgerkrieg. Er starb mit 28 Jahren an Tuberkulose; seine kurzen freien Verse nannte er selbst nur „lines“.'),
 'Adolf Wolff': ('1883–1944', 0, 'Adolf Wolff aus Brüssel lebte als Bildhauer und Anarchist in New York und lehrte an der Ferrer School. 1914 saß er wegen einer Demonstration im Gefängnis.'),
 'Frances E. W. Harper': ('1825–1911', 1, 'Frances Ellen Watkins Harper aus Baltimore wurde frei geboren, reiste als Rednerin gegen die Sklaverei durchs Land und kämpfte später für das Frauenwahlrecht.'),
+'James D. Corrothers': ('1869–1917', 0, 'James David Corrothers aus Michigan schrieb für Zeitungen in Chicago und wurde später Pfarrer. Seine Lebenserinnerungen heißen „In Spite of the Handicap“.'),
+'Edwin Arlington Robinson': ('1869–1935', 0, 'Edwin Arlington Robinson aus Maine lebte lange in Armut, bis Präsident Theodore Roosevelt ihm eine Stelle beim Zoll verschaffte. Später gewann er dreimal den Pulitzer-Preis.'),
+'James Elroy Flecker': ('1884–1915', 0, 'James Elroy Flecker aus London studierte orientalische Sprachen und arbeitete als Vizekonsul in Beirut. Er starb mit 30 Jahren an Tuberkulose.'),
 }

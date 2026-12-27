@@ -160,82 +160,65 @@ Stil: dark drum and bass, 174 BPM, rolling breakbeats, sirens, growling reese ba
 
 ---
 
-## 3 · Songs for the People – Roots Reggae
+## 3 · At the Closed Gate of Justice – Roots-Reggae
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „Songs for the People“ · Text: „Songs for the People“, Frances E. W. Harper (1825–1911), aus „Poems“, Philadelphia 1895 (Projekt Gutenberg Nr. 679, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1911), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „At the Closed Gate of Justice“ · Text: „At the Closed Gate of Justice“, James D. Corrothers (1869–1917), aus „The Book of American Negro Poetry“, New York 1922 (Projekt Gutenberg Nr. 11986, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1917), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein warmer Roots-Reggae-Song auf Musik, die alle brauchen.
+Ein würdevoller Roots-Reggae-Song auf ein Tor, das verschlossen bleibt.
 
 **Ausführliche Beschreibung:**
 
-Lied: „Songs for the People“ · Text: „Songs for the People“, Frances E. W. Harper (1825–1911), aus „Poems“, Philadelphia 1895 (Projekt Gutenberg Nr. 679, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1911), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Let me make the songs for the people“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „At the Closed Gate of Justice“ · Text: „At the Closed Gate of Justice“, James D. Corrothers (1869–1917), aus „The Book of American Negro Poetry“, New York 1922 (Projekt Gutenberg Nr. 11986, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1917), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „To be a Negro in a day like this“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein warmer Roots-Reggae-Song auf Musik, die alle brauchen.
+Ein würdevoller Roots-Reggae-Song auf ein Tor, das verschlossen bleibt.
 
-Die Dichterin: Frances Ellen Watkins Harper aus Baltimore wurde frei geboren, reiste als Rednerin gegen die Sklaverei durchs Land und kämpfte später für das Frauenwahlrecht.
+Der Dichter: James David Corrothers aus Michigan schrieb für Zeitungen in Chicago und wurde später Pfarrer. Seine Lebenserinnerungen heißen „In Spite of the Handicap“.
 
-Das Gedicht: Keine Lieder für Säbel und Gemetzel, sondern für die Müden, die Kinder, die Armen und Alten. Musik soll wirken, bis der Frieden die Welt umspannt.
+Das Gedicht: Geduld, Treue und Vergebung verlangt dieser Tag von einem Schwarzen in Amerika. Er klopft am eisernen Tor, doch niemand öffnet, und er fragt: Was haben wir denn getan?
 
-Musikstil: Roots Reggae mit Bläsern und Chor.
+Musikstil: Roots-Reggae mit Bläsern und Chor.
 
 <details><summary>Liedtext für Suno</summary>
 
 ```
-[Chorus]
-Let me make the songs for the people,
-Songs for the old and young;
-Songs to stir like a battle-cry
-Wherever they are sung.
-
 [Verse 1]
-Not for the clashing of sabres,
-For carnage nor for strife;
-But songs to thrill the hearts of men
-With more abundant life.
+To be a Negro in a day like this
+Demands forgiveness. Bruised with blow on blow,
+Betrayed, like him whose woe dimmed eyes gave bliss
+Still must one succor those who brought one low,
+To be a Negro in a day like this.
+
+[Chorus]
+To be a Negro in a day like this
+Demands rare patience—patience that can wait
+In utter darkness. 'Tis the path to miss,
+And knock, unheeded, at an iron gate,
+To be a Negro in a day like this.
 
 [Verse 2]
-Let me make the songs for the weary,
-Amid life's fever and fret,
-Till hearts shall relax their tension,
-And careworn brows forget.
-
-[Chorus]
-Let me make the songs for the people,
-Songs for the old and young;
-Songs to stir like a battle-cry
-Wherever they are sung.
-
-[Verse 3]
-Let me sing for little children,
-Before their footsteps stray,
-Sweet anthems of love and duty,
-To float o'er life's highway.
-
-[Verse 4]
-I would sing for the poor and aged,
-When shadows dim their sight;
-Of the bright and restful mansions,
-Where there shall be no night.
+To be a Negro in a day like this
+Demands strange loyalty. We serve a flag
+Which is to us white freedom's emphasis.
+Ah! one must love when Truth and Justice lag,
+To be a Negro in a day like this.
 
 [Instrumental Break]
 
 [Bridge]
-Our world, so worn and weary,
-Needs music, pure and strong,
-To hush the jangle and discords
-Of sorrow, pain, and wrong.
+To be a Negro in a day like this—
+Alas! Lord God, what evil have we done?
+Still shines the gate, all gold and amethyst,
+But I pass by, the glorious goal unwon,
+"Merely a Negro"—in a day like this!
 
 [Final Chorus]
-Music to soothe all its sorrow,
-Till war and crime shall cease;
-And the hearts of men grown tender
-Girdle the world with peace.
-Let me make the songs for the people,
-Songs for the old and young;
-Songs to stir like a battle-cry
-Wherever they are sung.
+To be a Negro in a day like this
+Demands rare patience—patience that can wait
+In utter darkness. 'Tis the path to miss,
+And knock, unheeded, at an iron gate,
+To be a Negro in a day like this.
 
 [Instrumental Outro]
 
@@ -244,7 +227,7 @@ Wherever they are sung.
 [End]
 ```
 
-Stil: roots reggae, 76 BPM, offbeat guitar, deep warm bass, nyabinghi drums, organ bubble, horns, uplifting soulful female vocal, harmony choir
+Stil: roots reggae, 74 BPM, minor key, offbeat guitar, deep warm bass, nyabinghi drums, organ bubble, mournful horns, dignified soulful male vocal, harmony choir
 
 </details>
 

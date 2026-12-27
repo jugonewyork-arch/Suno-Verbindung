@@ -157,4 +157,8 @@ A = {
 'Don Marquis': ('1878–1937', 0, 'Don Marquis war Zeitungskolumnist in New York und erfand Archy, die Kakerlake, die nachts auf der Schreibmaschine Gedichte tippt.'),
 'Walter Conrad Arensberg': ('1878–1954', 0, 'Walter Conrad Arensberg war Dichter, Kunstsammler und Freund von Marcel Duchamp. Seine New Yorker Wohnung war ein Treffpunkt der Dadaisten.'),
 'Winifred Welles': ('1893–1939', 1, 'Winifred Welles aus Connecticut schrieb knappe, bildstarke Gedichte. Ihr erster Band „The Hesitant Heart“ erschien 1919.'),
+'John B. Tabb': ('1845–1909', 0, 'John Banister Tabb aus Virginia war Blockadebrecher im Bürgerkrieg, dann katholischer Priester und Lehrer. Seine Gedichte sind winzig; am Ende seines Lebens war er blind.'),
+'Edgar Lee Masters': ('1868–1950', 0, 'Edgar Lee Masters war Anwalt in Chicago und wurde 1915 mit der „Spoon River Anthology“ berühmt, in der die Toten eines Dorfes sprechen. Sein übriges Werk ist fast vergessen.'),
+'Edward Thomas': ('1878–1917', 0, 'Edward Thomas schrieb jahrelang Bücher im Akkord und begann erst mit 36 zu dichten. Er fiel im April 1917 bei Arras, bevor sein erster Band erschien.'),
+'William Dean Howells': ('1837–1920', 0, 'William Dean Howells aus Ohio war Romanautor, Freund von Mark Twain und als Herausgeber des „Atlantic“ der einflussreichste Kritiker seiner Zeit.'),
 }

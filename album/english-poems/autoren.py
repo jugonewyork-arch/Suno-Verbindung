@@ -130,4 +130,12 @@ A = {
 'Dhan Gopal Mukerji': ('1890–1936', 0, 'Dhan Gopal Mukerji kam als Student aus Bengalen nach Kalifornien und war einer der ersten indischen Schriftsteller, die in Amerika Erfolg hatten.'),
 'Richard Hovey und Bliss Carman': ('1864–1900 und 1861–1929', 0, 'Richard Hovey und Bliss Carman feierten in ihren gemeinsamen „Vagabondia“-Bänden das freie Wanderleben und wurden damit zu Idolen der Studenten.'),
 'Amy Levy': ('1861–1889', 1, 'Amy Levy war eine der ersten jüdischen Studentinnen in Cambridge und liebte das Großstadtleben. Sie starb mit 27 Jahren, kurz bevor ihr Band „A London Plane-Tree“ erschien.'),
+'Margaret Ashmun': ('1875–1940', 1, 'Margaret Ashmun aus Wisconsin unterrichtete Englisch, auch in Montana, und schrieb vor allem Romane und Mädchenbücher; ihre Westernballade ist fast vergessen.'),
+'James Barton Adams': ('1843–1918', 0, 'James Barton Adams war Telegrafist, Rancharbeiter in New Mexico und Zeitungsmann in Denver. Er gehört zu den ersten Cowboydichtern, die gedruckt wurden.'),
+'Henry Herbert Knibbs': ('1874–1945', 0, 'Henry Herbert Knibbs, in Kanada geboren, wurde in Kalifornien mit Westernromanen und Reiterballaden bekannt.'),
+'Sharlot M. Hall': ('1870–1943', 1, 'Sharlot Hall kam als Kind zu Pferd nach Arizona, führte dort eine Ranch und wurde 1909 als Historikerin des Territoriums die erste Frau in einem öffentlichen Amt Arizonas.'),
+'Hamlin Garland': ('1860–1940', 0, 'Hamlin Garland wuchs auf Farmen im Mittleren Westen auf, zog mit den Goldsuchern nach Norden und erhielt 1922 den Pulitzerpreis.'),
+'Bret Harte': ('1836–1902', 0, 'Bret Harte machte mit Erzählungen aus den Goldgräberlagern Kaliforniens den Wilden Westen zur Literatur und lebte zuletzt in London.'),
+'Edwin Ford Piper': ('1871–1939', 0, 'Edwin Ford Piper wuchs auf einer Ranch in Nebraska auf, sammelte Volkslieder und lehrte mehr als dreißig Jahre an der Universität von Iowa.'),
+'Charles Erskine Scott Wood': ('1852–1944', 0, 'Charles Erskine Scott Wood kämpfte als Offizier gegen die Nez Percé, wurde ihr Fürsprecher und arbeitete später als Anwalt für Arme und Kriegsgegner.'),
 }

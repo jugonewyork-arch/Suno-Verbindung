@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 3: Harlem After Midnight – Forgotten Voices, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte schwarzer Dichterinnen und Dichter aus den Jahren vor und während der Harlem Renaissance. Es geht um Tanz und Nacht, um U-Bahn-Wind und Straßenmusik, um Glauben, Müdigkeit und Stolz.
+
+Manche dieser Stimmen verstummten früh: Mehrere wurden kaum dreißig Jahre alt und hinterließen nur eine Handvoll Gedichte. Hier bekommen sie die Musik, die nach ihnen kam: Soul, Funk, Disco, Gospel-House, Neo-Soul, R&B, Blues und Hip-Hop.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+CD = '„Caroling Dusk“, New York 1927'; BA = '„The Book of American Negro Poetry“, New York 1922'; KE = '„Negro Poets and Their Poems“, Washington 1923'
+L = [
+('She of the Dancing Feet Sings', 'Countee Cullen', '„Color“, New York 1925', '70543:1754', 16, 'f', 'Disco-Funk',
+ '1970s disco funk, 116 BPM, slap bass, wah guitar, four-on-the-floor drums, string stabs, horns, sassy powerful female soul vocal, glittering dance floor', 'metal, country, trap, ballad',
+ 'V1-4 V5-8 C9-12 I B13-16 C F13-16', 'Ein glitzernder Disco-Funk-Song auf eine Tänzerin, die im Himmel nichts verloren hat.',
+ 'Was soll sie mit ihren tanzenden Füßen im Himmel, wo Tanzen Sünde ist? Die Sprecherin rechnet sich lieber den gefallenen Engeln zu, die ihr Lied verstehen.', 'Disco-Funk der Siebziger mit Slap-Bass, Bläsern und kräftiger Soulstimme – das Gedicht spricht vom Tanzen, also muss getanzt werden.'),
+('Subway Wind', 'Claude McKay', '„Harlem Shadows“, New York 1922', '64989:1447', 16, 'm', 'Jazz-Rap',
+ '1990s jazz rap, 92 BPM, dusty boom bap drums, upright bass loop, muted trumpet, vinyl crackle, laid-back male rap verses, soulful sung hook, New York subway', 'EDM, metal, country, trap hi-hats',
+ 'V1-4 V5-8 C9-12 I V13-16 F9-12,15-16', 'Ein staubiger Jazz-Rap-Song auf den Wind in der New Yorker U-Bahn, der von der Karibik träumt.',
+ 'Im stickigen Bauch der Stadt drängen sich die Menschen, und der gefangene Fahrtwind stöhnt nach Feldern und Meer. Mitten im Lärm öffnet sich ein Bild der Tropen.', 'Jazz-Rap mit Kontrabass und gedämpfter Trompete: oben die Stadt, im Refrain das weite Meer.'),
+('The Temptress', 'James Weldon Johnson', '„Fifty Years & Other Poems“, Boston 1917', '17884:1419', 24, 'm', 'P-Funk',
+ '1970s P-funk, 104 BPM, rubbery synth bass, clavinet, tight drums, talkbox, party crowd, charismatic humorous male vocal with falsetto, group chants', 'ballad, metal, country, acoustic folk',
+ 'V1-4 C5-8 V9-12 V13-16 C B17-20 F21-24,23-24', 'Ein augenzwinkernder P-Funk-Song auf den Teufel, der nur in einer Gestalt gefährlich ist.',
+ 'Hörner und Schwanz schrecken den Sprecher nicht. Kommt der Teufel aber mit duftendem Haar und lächelnden Lippen, hat er gewonnen.', 'P-Funk mit Synthesizer-Bass und Talkbox – frech, lässig und mit teuflischem Groove.'),
+('Violets', 'Alice Dunbar-Nelson', KE, '60003:1935', 14, 'f', 'Neo-Soul',
+ '1990s neo-soul, 78 BPM, warm Rhodes, deep pocket drums, fretless bass, muted guitar, rich tender female alto vocal, wistful, layered harmonies', 'EDM, metal, punk, country',
+ 'V1-4 V5-8 C9-12 I B13-14 F9-14', 'Ein warmer Neo-Soul-Song auf den Duft wilder Veilchen mitten im Großstadtglanz.',
+ 'Zwischen Blumenläden, Kabaretts und Seidenkleidern hatte die Sprecherin die wilden Veilchen vergessen. Dann erinnert jemand sie an Felder, Bäche und die eigene Seele.', 'Neo-Soul mit Rhodes und weichem Groove – Großstadtabend mit Sehnsucht nach dem Land.'),
+('Zalka Peetruza', 'Ray G. Dandridge', BA, '11986:3896', 16, 'm', 'Noir-Electro-Swing',
+ 'dark electro swing noir, 110 BPM, tom-tom drums, swing clarinet samples, upright bass, smoky synths, brass stabs, half-whispered male vocal, cabaret after midnight', 'country, metal, happy pop, reggae',
+ 'V1-4 V5-8 C13-16 I B9-12 F13-16', 'Ein dunkler Electro-Swing-Song auf eine Nachtclub-Tänzerin, die alle ansehen und keiner sieht.',
+ 'Zu Trommeln tanzt eine Frau mit exotischem Künstlernamen, doch ihr Gesicht tanzt nicht mit. Das Publikum begreift: Wir sahen hin und sahen sie nicht.', 'Electro-Swing mit Tom-Toms und rauchiger Klarinette – Glanz an der Oberfläche, Leere darunter.'),
+('The Dawn’s Awake!', 'Otto Leland Bohanan', BA, '11986:5425', 17, 'm', 'Gospel-House',
+ '1990s gospel house, 122 BPM, piano house chords, organ, four-on-the-floor kick, claps, huge gospel choir, ecstatic male lead vocal, sunrise euphoria', 'metal, country, ballad, lo-fi',
+ 'V1-5 C6-10 I V11-14 F15-17,6-10', 'Ein euphorischer Gospel-House-Song auf einen Morgen, auf den Generationen gewartet haben.',
+ 'Der Sonnenaufgang wird zum Zeichen: Nach langer Nacht ist das ersehnte Licht gekommen, auch für die Väter, die es nicht mehr erlebten.', 'Gospel-House mit Klavierakkorden, Orgel und großem Chor – der Morgen auf der Tanzfläche.'),
+('I Played on David’s Harp', 'Lucian B. Watkins', KE, '60003:2210', 18, 'm', 'Gospel-Funk',
+ 'gospel funk, 108 BPM, Hammond organ, slapping bass, tambourine, handclaps, bright horns, call and response choir, joyful preaching male vocal, church on fire', 'metal, EDM, trap, sad',
+ 'V1-3 C4-6 V7-9 P10-12 C I B13-15 F16-18,4-6', 'Ein mitreißender Gospel-Funk-Song auf einen, der im Traum auf Davids Harfe spielt.',
+ 'Der Sprecher spielt die alten Lieder Israels, und die Engel hören zu, bis selbst Gabriel die Trompete wegwirft. Am Ende hofft er, das letzte Lied noch einmal so zu spielen.', 'Gospel-Funk mit Orgel und Chor im Wechselgesang – wie ein Gottesdienst, der ins Tanzen gerät.'),
+('Supplication', 'Joseph S. Cotter Jr.', BA, '11986:4794', 8, 'm', 'Lo-Fi-Soul',
+ 'lo-fi hip hop soul, 74 BPM, vinyl crackle, soft brushed breakbeat, warm jazz guitar chords, mellow bass, felt piano, tired breathy male soul vocal, 3 a.m., prayerful', 'metal, EDM, brass, aggressive',
+ 'V1-4 C5-8 I B1-4 F5-8,7-8', 'Ein müder Lo-Fi-Soul-Song als Bitte um Ruhe mitten in der Nacht.',
+ 'Ein junger Kranker ist erschöpft vom endlosen Kampf und bittet nur noch um Stille. Cotter schrieb es, als er selbst schon an Tuberkulose litt.', 'Lo-Fi-Soul mit Plattenknistern und leiser Jazzgitarre – ein Gebet um drei Uhr morgens.'),
+('The Mask', 'Clarissa Scott Delany', CD, '76889:5173', 16, 'f', 'R&B der 90er',
+ '1990s R&B slow jam, 72 BPM, silky synth pads, crisp drum machine, deep bass, nylon guitar licks, intimate female lead vocal, stacked harmonies, melancholic', 'metal, country, punk, happy',
+ 'V1-4 C5-8 V9-12 C I B13-14 F15-16,5-8', 'Ein kühler R&B-Song auf eine Frau, deren Maske nur für einen Moment verrutscht.',
+ 'Sie wirkt unberührbar und spöttisch. Dann geht eine Mutter mit Kind vorbei, ein Name fällt, und für einen Augenblick liegt der ganze Schmerz offen.', 'R&B der Neunziger: glatte Oberfläche, viel Hall, darunter Verletzung.'),
+('To Melody', 'George Leonard Allen', CD, '76889:7100', 14, 'm', 'Philly Soul',
+ '1970s Philly soul, 100 BPM, lush strings, vibraphone, warm horns, smooth rhythm guitar, tight drums, velvet male tenor with falsetto, uplifting', 'metal, rap, EDM, punk',
+ 'V1-4 V5-8 C9-12 I B13-14 F9-12,13-14', 'Ein samtiger Philly-Soul-Song als Liebeserklärung an die Melodie selbst.',
+ 'Nichts, was Menschen schufen, ist schöner als eine Melodie: Sie steigt wie eine Schwalbe und tröstet das verwundete Herz.', 'Philly Soul mit Streichern, Vibrafon und Falsett – die melodieseligste Musik für ein Loblied auf die Melodie.'),
+('Transformation', 'Lewis Alexander', CD, '76889:4540', 12, 'f', 'Alternative R&B',
+ 'alternative R&B, 68 BPM, sparse sub bass, reversed piano, airy pads, slow half-time beat, vulnerable layered female vocal, minimal, healing', 'metal, country, brass, fast',
+ 'V1-4 C5-8 I V9-12 C F9-12,7-8', 'Ein schwebender Alternative-R&B-Song auf Bitterkeit, die sich in Schönheit verwandelt.',
+ 'Wer Bitteres empfing, gibt es zurück, doch die Jahre und die Tränen haben es in etwas Liebliches verwandelt.', 'Alternative R&B, sehr sparsam: wenige Klänge, viel Raum, langsame Heilung.'),
+('South Street', 'Edward S. Silvera', CD, '76889:7431', 12, 'm', 'Boom-Bap',
+ '1990s east coast boom bap, 90 BPM, hard snare, soul sample chops, deep bass, scratching, confident male rap, gritty soulful sung chorus, street pride', 'EDM, country, metal, trap',
+ 'V1-4 C5-8 I V9-12 C B1-4 F5-8,7-8', 'Ein stolzer Boom-Bap-Track auf eine Straße in Philadelphia und die Hände, die Pyramiden bauten.',
+ 'South Street ist arm und nicht schön, doch in den Liedern der Menschen liegt die Inbrunst eines Gebets. Aus der Straße wird ein Bild für ganz Amerika.', 'Boom-Bap mit Soul-Samples – die Straße erzählt selbst.'),
+('The Valse', 'Paul Laurence Dunbar', '„The Complete Poems“, New York, Ausgabe 1922', '18338:9852', 24, 'm', 'Soul-Walzer',
+ '1960s soul waltz, 6/8, 92 BPM, sweeping strings, electric piano, gospel organ, brushed drums, romantic warm male soul vocal, last dance of the night', 'EDM, metal, rap, punk',
+ 'V1-4 C5-8 V9-12 P13-16 V17-20 F21-24,5-8', 'Ein schwelgerischer Soul-Walzer auf den letzten Tanz vor dem Abschied.',
+ 'Ein Paar dreht sich, während die Zeit verrinnt. Der Tänzer treibt sie an, noch einmal, noch eine Drehung, bis die Musik verstummt.', 'Soul im Dreiertakt mit Streichern und Orgel: der Walzer des Gedichts in der Sprache der Sechziger.'),
+('A Butterfly in Church', 'George Marion McClellan', BA, '11986:2563', 12, 'f', 'Gospel-Blues',
+ 'slow gospel blues, 6/8, 60 BPM, bare electric guitar with tremolo, church organ, soft choir hums, raw tender female vocal, candlelight, intimate', 'EDM, rap, metal, happy pop',
+ 'V1-4 V5-8 C9-12 I B1-4 F9-12', 'Ein stiller Gospel-Blues auf einen Schmetterling, der sich in eine Kirche verirrt hat.',
+ 'Was will das sündlose Wesen dort, wo die Menschen ihre Schuld abladen? Der Sprecher schickt es zurück in den offenen Himmel.', 'Gospel-Blues mit Tremolo-Gitarre und leiser Orgel – Andacht und Zweifel zugleich.'),
+('Hopelessness', 'Roscoe C. Jamison', KE, '60003:6060', 8, 'm', 'Soul-Ballade',
+ '1960s deep southern soul ballad, 6/8, 58 BPM, pleading raspy male vocal, organ, sparse guitar, slow horns, gospel backing voices, devastating', 'EDM, rap, happy, metal',
+ 'V1-4 C5-8 I B1-4 F5-8,7-8', 'Eine erschütternde Soul-Ballade auf die Ohnmacht am Sterbebett.',
+ 'Durch Feuer und Meer wäre der Sprecher gegangen. Nun kann er nur dasitzen und fragen, warum Sterbliche beten.', 'Deep Soul der Sechziger, langsam und flehend, mit Orgel und Bläsern.'),
+]
+run(3, ALBUM, TEXT, L, __file__)

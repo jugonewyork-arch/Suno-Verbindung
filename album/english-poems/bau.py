@@ -1,4 +1,5 @@
 """Gemeinsamer Bau der Alben English Poems 2-21. Aufruf je Album: python3 lieder.py <Ordner der Gutenberg-Dateien>
+duration ist immer 228 s: Kuerzere Vorgaben schneiden oft die letzte Zeile ab, ohne Vorgabe wird es laenger als 4 Minuten.
 Alles Gesungene stammt Zeile fuer Zeile aus der Quelle; jeder Vers des Gedichts muss vorkommen.
 Bauplan: V1-4 Verse, C5-8 Refrain, C = Refrain wiederholt, F = letzter Refrain (mit oder ohne eigene Zeilen), B Bridge, O Outro, I Instrumental."""
 import json, re, sys, pathlib
@@ -29,14 +30,13 @@ def run(nr, album, text, L, hier, minus=()):
             if a == 'V': vz += 1
             benutzt |= set(zz); teile.append(({'V': f'Verse {vz}', 'C': 'Chorus', 'F': 'Final Chorus', 'B': 'Bridge', 'O': 'Outro', 'P': 'Pre-Chorus'}[a], [v[q-1] for q in zz]))
         fehlt = set(range(1, len(v)+1))-benutzt; assert not fehlt, (titel, fehlt, v)
-        lyr = '\n\n'.join('\n'.join([f'[{a}]']+[sing(x) for x in zz]) for a, zz in teile)+'\n\n[Instrumental Outro]'; ges = sum(len(zz) for _, zz in teile)
+        lyr = '\n\n'.join('\n'.join([f'[{a}]']+[sing(x) for x in zz]) for a, zz in teile)+'\n\n[Instrumental Outro]'
         rolle = 'Autorin' if w else 'Autor'; r1 = sing(v[ref[0]-1]).rstrip(',;:—-. '); kopf = f'Lied: „{titel}“ · Text: „{titel}“, {autor} ({leben}), aus {werk} (Projekt Gutenberg Nr. {pg}, Public Domain). {rolle} seit über 70 Jahren verstorben (gest. {gest}), daher gemeinfrei (§ 64 UrhG'
         kurz = kopf+f'). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.\n\n{satz}'
         lang = kopf+f'; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „{r1}“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.\n\n{satz}\n\n{"Die Dichterin" if w else "Der Dichter"}: {vita}\n\nDas Gedicht: {ged}\n\nMusikstil: {mus}'
         if len(kurz) > 500: print('ZU LANG', titel, len(kurz))
-        dauer = int(min(220, max(170, 135+2.6*ges)))    # knapp bemessen schneidet v6.1 die letzte Zeile ab
-        js.append(dict(nr=i, title=f'{titel} – {autor}', stil=stil, style=style, negative_style=neg, vocal_gender={'m': 'male', 'f': 'female'}[g], duration=dauer, lyrics=lyr, caption=kurz, beschreibung=lang, gedicht=v))
+        js.append(dict(nr=i, title=f'{titel} – {autor}', stil=stil, style=style, negative_style=neg, vocal_gender={'m': 'male', 'f': 'female'}[g], duration=228, lyrics=lyr, caption=kurz, beschreibung=lang, gedicht=v))
         md += ['---', '', f'## {i} · {titel} – {stil}', '', '**Caption in Suno (höchstens 500 Zeichen):**', '', kurz, '', '**Ausführliche Beschreibung:**', '', lang, '', '<details><summary>Liedtext für Suno</summary>', '', '```', lyr, '```', '', f'Stil: {style}', '', '</details>', '']
     assert len(album) <= 100 and len(text) <= 2000
     (hier/'lieder.json').write_text(json.dumps(dict(album=album, albumtext=text, lieder=js), ensure_ascii=False, indent=1)+'\n'); (hier/'beschreibungen.md').write_text('\n'.join(md))
-    for s in js: print(f"### {s['nr']} {s['title']} | {s['vocal_gender']} {s['duration']}s | {len(s['caption'])} Z.\n{s['lyrics']}\n")
+    for s in js: print(f"### {s['nr']} {s['title']} | {s['vocal_gender']} | {len(s['caption'])} Z.\n{s['lyrics']}\n")

@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 4: Southern Cross Radio – Forgotten Australian Poems, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte aus Australien und Neuseeland, geschrieben zwischen Goldrausch und Erstem Weltkrieg. Es geht um weite Wege in den Westen, blühende Akazien, Busch, Meer und Heimweh.
+
+Viele dieser Dichterinnen und Dichter waren im Hauptberuf Lehrer, Farmer, Beamte oder Journalisten, und außerhalb ihrer Heimat kennt sie kaum jemand. Hier laufen sie wie in einem Radiosender unter dem Kreuz des Südens: Pub-Rock, Alt-Country, Psychedelic Pop, Surf, Yacht Rock und Folk.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+ST = '„An Anthology of Australian Verse“, Sydney 1907'
+L = [
+('Calling to Me', 'John O’Brien', '„Around the Boree Log“, Sydney 1921', '65204:288', 20, 'm', 'Alt-Country',
+ '2000s alt-country, 94 BPM, acoustic guitar, pedal steel, warm Hammond, brushed drums, weathered male vocal, close harmonies, homesick, golden light', 'EDM, metal, rap, trap',
+ 'V1-4 V5-8 C9-12 V13-16 F17-20,9-12', 'Ein heimwehkranker Alt-Country-Song auf die Stimme der eigenen Kindheit im Busch.',
+ 'Ein Mann hört im Traum einen Jungen singen, und es ist er selbst. Grüne Schluchten, Elstern und Licht im alten Haus rufen ihn heim, doch der Weg führt weiter.', 'Alt-Country mit Pedal Steel und Hammond – Musik für lange Straßen und Rückblicke.'),
+('Where the Pelican Builds', 'Mary Hannay Foott', ST, '1199:2790', 24, 'f', 'Epischer Folk-Rock',
+ 'epic folk rock, 100 BPM, galloping toms, twelve-string guitar, didgeridoo-like low drone, electric guitar swells, haunting strong female vocal, desert horizon', 'EDM, rap, happy pop, jazz',
+ 'V1-4 C5-8 V9-12 V13-16 B17-20 F21-24,7-8', 'Ein weiter Folk-Rock-Song auf Reiter, die nach Westen zogen und nie zurückkamen.',
+ 'Sie reiten los, dorthin, wo der Pelikan sein Nest baut – ein Bild für das unbekannte Landesinnere. Dreimal ist die Furt seither gestiegen, und niemand kam heim.', 'Folk-Rock mit galoppierenden Trommeln und tiefem Dröhnen: erst Aufbruch, dann Leere.'),
+('Wattle and Myrtle', 'James Lister Cuthbertson', ST, '1199:3498', 20, 'm', 'Sunshine Pop',
+ '1960s psychedelic sunshine pop, 112 BPM, jangly twelve-string guitars, mellotron flutes, harpsichord, tambourine, bright stacked male harmonies, blossoming', 'metal, rap, EDM drops, dark',
+ 'V1-4 C5-8 V9-12 V13-16 F17-20,5-8', 'Ein leuchtender Sunshine-Pop-Song auf die goldene Akazienblüte Australiens.',
+ 'Die Wattle, Australiens Nationalblume, leuchtet in Schluchten und am Meer. Der Dichter malt sich aus, die alten Götter Griechenlands wären unter ihr gewandelt.', 'Sunshine Pop der Sechziger mit Cembalo und Harmoniegesang – so gelb und duftend wie das Gedicht.'),
+('My Queen of Dreams', 'Philip Joseph Holdsworth', ST, '1199:2758', 20, 'm', 'Neo-Psychedelia',
+ 'neo-psychedelia, 98 BPM, phased guitars, fuzzy synth bass, swirling analog synths, tight dry drums, dreamy falsetto male vocal, cosmic, sunset colours', 'country, metal, rap, brass',
+ 'V1-5 C6-10 I V11-15 F16-20,8-10', 'Ein schwebender Psychedelic-Song auf einen Stern, der nach der Geliebten gefragt wird.',
+ 'Als die Sonne untergeht, erscheint ein Stern über den Kiefern. War er es, der leuchtete, als die beiden am duftenden Bach spazierten?', 'Neo-Psychedelia mit Phaser-Gitarren und Falsett, weil das Gedicht zwischen Traum und Weltall pendelt.'),
+('Australia', 'Francis Adams', '„Songs of the Army of the Night“, London, 2. Auflage', '32153:2721', 15, 'm', 'Pub-Rock',
+ '1980s Australian pub rock, 128 BPM, pounding drums, crunchy guitars, driving bass, shouted gang vocals, sweaty raw passionate male vocal, protest anthem', 'ballad, EDM, jazz, trap',
+ 'V1-5 V6-9 C10-13 I F14-15,10-13,14-15', 'Ein schweißtreibender Pub-Rock-Song auf ein Land zwischen Ausbeutung und Hoffnung.',
+ 'Dürre, Not, Spekulanten und käufliche Politiker: So sieht der Sprecher Australien. Doch er sieht auch die wenigen Mutigen, die sich sammeln, und eine starke Hoffnung.', 'Pub-Rock der Achtziger, laut und direkt – der passende Klang für eine Kampfansage.'),
+('The Song and the Sigh', 'Henry Lawson', '„In the Days When the World Was Wide“, Sydney 1896', '214:3774', 16, 'm', 'Indie-Folk',
+ 'indie folk, 88 BPM, fingerpicked acoustic guitar, banjo, upright bass, soft harmonica, hushed male vocal with high harmony, creek-side campfire, melancholic', 'EDM, metal, rap, brass',
+ 'V1-4 C5-8 V9-12 C I F13-16,5-8', 'Ein leiser Indie-Folk-Song auf einen Bach, der ein Lied und einen Seufzer mit sich trägt.',
+ 'Der Bach nimmt sein Lied und das Seufzen der Bäume mit bis zum Fluss, wo beide sterben. So trägt auch das Leben beides immerfort weiter.', 'Indie-Folk mit Banjo und Mundharmonika, kreisend wie der Wasserlauf.'),
+('What Look Hath She?', 'Mary Colborne-Veel', ST, '1199:4725', 12, 'f', 'Twee-Pop',
+ '1990s twee indie pop, 118 BPM, chiming guitars, glockenspiel, handclaps, soft trumpet, light drums, sweet unaffected female vocal, sunny, charming', 'metal, trap, EDM, dark',
+ 'V1-3 C4-6 I V7-9 B10-12 C F10-12,4-6', 'Ein charmanter Indie-Pop-Song auf die Frage, was an ihr so liebenswert ist.',
+ 'Welcher Blick, welche Hoheit macht sie so besonders? Keine Hoheit, nur Wahrheit und freundliche Gedanken – und das genügt für ein ganzes Leben.', 'Twee-Pop mit Glockenspiel und Händeklatschen: klein, hell und aufrichtig.'),
+('Deniehy’s Lament', 'Henry Kendall', '„The Poems of Henry Kendall“, Sydney 1920', '962:12195', 16, 'm', 'Gothic Blues',
+ 'gothic blues rock, 6/8, 66 BPM, tremolo baritone guitar, slow heavy drums, organ, distant choir, deep tormented male vocal, desert thunder, cinematic', 'happy pop, EDM, rap, disco',
+ 'V1-4 C5-8 V9-12 I B13-16 F5-8,1-2', 'Ein dunkler Gothic-Blues auf einen Mann, der seiner verlorenen Liebe hinterherirrt.',
+ 'Der Sprecher hat alles für die Schönheit verloren, die ihm immer weiter entgleitet. Bei jedem Vers ruft er sie: Herz meines Herzens.', 'Gothic Blues mit Bariton-Gitarre und Orgel, getragen von dem Ruf, der fast jede Zeile beschließt.'),
+('A Nocturne', 'George Essex Evans', ST, '1199:4587', 24, 'm', 'Downtempo',
+ 'downtempo electronica, 84 BPM, warm analog pads, slow broken beat, deep sub, electric piano, soft delayed guitar, tender breathy male vocal, night sea', 'metal, country, rap, brass',
+ 'V1-4 C5-8 V9-12 V13-16 B17-20 F21-24,5-8', 'Ein warmer Downtempo-Song auf eine lange Nacht ohne den geliebten Menschen.',
+ 'Die Stunden ziehen wie müde Seevögel vorbei. Jeder Vogel kennt sein Nest, nur der Liebende ist ohne sie heimatlos und wartet auf den Morgen.', 'Downtempo mit weichen Flächen und Delay-Gitarre – langsam wie die Flügelschläge im Gedicht.'),
+('The Lark’s Song', 'Anne Glenny Wilson', ST, '1199:3080', 24, 'f', 'Indie-Rock-Hymne',
+ '2000s anthemic indie rock, 132 BPM, soaring delay guitars, pounding floor toms, glockenspiel, bass drive, exultant female vocal, huge group chorus, sunrise', 'rap, trap, jazz, lo-fi',
+ 'V1-4 C5-8 V9-12 V13-16 B17-20 F21-24,7-8', 'Eine himmelstürmende Indie-Hymne auf eine Lerche, die an der Tür der Sterne singt.',
+ 'Unten kämpfen Schiffe, Menschen und Wind mit der Dämmerung. Die Lerche sieht alles von oben und singt trotzdem weiter.', 'Indie-Rock mit Echo-Gitarren und großem Chor, der wie der Vogel immer höher steigt.'),
+('A Song of Autumn', 'Adam Lindsay Gordon', '„Poems“, Ausgabe 1893', '258:6112', 16, 'm', 'Kammer-Folk',
+ 'chamber folk, 72 BPM, 3/4, nylon guitar, cello, oboe, soft piano, gentle warm male baritone, falling leaves, tender farewell', 'EDM, rap, metal, upbeat',
+ 'V1-4 C5-8 I B9-12 F13-16,7-8', 'Ein herbstlicher Kammer-Folk-Song auf ein Gespräch zwischen einem Kind und einem, der bald geht.',
+ 'Woher nehmen wir im Herbst die Kränze, fragt das Kind. Du wirst wieder welche pflücken, sagt der Ältere, ich aber gehe dorthin, wo die alten Blätter gehen.', 'Kammer-Folk im Dreiertakt mit Cello und Oboe – zart, weil der Abschied nur angedeutet wird.'),
+('Home', 'John Le Gay Brereton', ST, '1199:7857', 12, 'm', 'Surf-Pop',
+ 'laid-back surf pop, 104 BPM, reverb guitar, ukulele, shuffling drums, warm bass, whistling, easygoing sunny male vocal, beach bonfire', 'metal, trap, dark, orchestral',
+ 'V1-4 C5-8 I V9-12 C F1-4,11-12', 'Ein entspannter Surf-Pop-Song auf ein Zuhause, dessen Dach der Himmel ist.',
+ 'Wo sollen wir wohnen? Unter dem Himmel, antwortet der Wind. Ein schöneres Haus wird das frisch vermählte Paar nie finden.', 'Surf-Pop mit Ukulele und Hallgitarre: barfuß, leicht und unter freiem Himmel.'),
+('Absence', 'Thomas William Heney', ST, '1199:4185', 18, 'm', 'Yacht Rock',
+ '1970s yacht rock, 96 BPM, smooth electric piano, clean chorus guitar, silky saxophone, soft groove, polished male tenor, airy harmonies, bittersweet', 'metal, rap, punk, trap',
+ 'V1-6 V7-12 I C13-16 F17-18,13-18', 'Ein glatter Yacht-Rock-Song auf einen, der die Luft beneidet, die ihr Gesicht berührt.',
+ 'Wind, Licht und Blumen dürfen der Geliebten nahe sein, aber sie bemerkt sie kaum. Der Sprecher will lieber gar nicht geliebt als vergessen werden.', 'Yacht Rock der Siebziger mit E-Piano und Saxofon – elegante Oberfläche, verletzter Stolz.'),
+('The Sea-Maiden', 'Dowell O’Reilly', ST, '1199:6954', 22, 'm', 'Shoegaze',
+ '1990s shoegaze, 106 BPM, walls of shimmering tremolo guitars, dreamy buried male vocal, driving drums, ocean spray textures, blissful, oceanic', 'rap, country, brass, EDM drops',
+ 'V1-6 V7-10 C11-14 V15-18 F19-22,11-14', 'Ein rauschender Shoegaze-Song auf eine Frau, die aus Meer und Licht gemacht scheint.',
+ 'Haar wie Sommerwellen, Lachen wie Gischt, ein Herz wie der Sturm: Der Dichter sieht in der Geliebten das ganze Meer und wirft ihr sein Gedicht wie Tang zu Füßen.', 'Shoegaze mit Wänden aus Gitarren, in denen die Stimme fast untergeht wie in der Brandung.', {'ohne': r'[.\s]+'}),
+('Bread and Wine', 'Inez K. Hyland', ST, '1199:4445', 24, 'f', 'Psychedelic Folk',
+ '1970s psychedelic folk, 90 BPM, open-tuned acoustic guitar, flute, hand percussion, soft organ, clear luminous female vocal, layered voices, sunset toast', 'metal, rap, EDM, trap',
+ 'V1-4 V5-8 P9-12 C13-20 F21-24,13-20', 'Ein farbiger Psychedelic-Folk-Song auf einen Becher aus Opal, Meer und Abendlicht.',
+ 'Die Sprecherin mischt sich einen Kelch aus australischen Farben und füllt ihn mit Jugend, Musik und Zufriedenheit. Das Brot dazu ist eine reine Liebe.', 'Psychedelic Folk der Siebziger mit Flöte und offenen Stimmungen – ein Trinkspruch bei Sonnenuntergang.'),
+]
+run(4, ALBUM, TEXT, L, __file__)

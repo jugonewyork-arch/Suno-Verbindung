@@ -6,7 +6,7 @@ import json, re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from autoren import A
 def sing(v):
-    v = re.sub(r'\b([A-Z][A-Z]+)-([A-Z][A-Z]+)\b', lambda m: m[1].capitalize()+'-'+m[2].lower(), re.sub(r' {2,}(?=\S*[A-Za-z])', ' ', v.replace('_', '').replace('=', '').replace('~', ''))); v = re.sub(r'(\s?\.){3,}', '…', v.replace('--', '—')); v = re.sub(r'\s*\[\w{1,2}\]', '', v); v = re.sub(r'\s{2,}\d+$', '', v)
+    v = re.sub(r'\b([A-Z][A-Z]+)-([A-Z][A-Z]+)\b', lambda m: m[1].capitalize()+'-'+m[2].lower(), re.sub(r' {2,}(?=\S*[A-Za-z])', ' ', v.replace('_', '').replace('=', '').replace('~', ''))); v = re.sub(r'(\s?\.){3,}', '…', re.sub(r'-$', '—', re.sub(r'-{2,}', '—', v))); v = re.sub(r'\s*\[\w{1,2}\]', '', v); v = re.sub(r'\s{2,}\d+$', '', v)
     m = re.match(r'(["“‘\']?(?:[AIO] |[AIO]’)?)([A-Z’\']{2,})\b(?! ?[A-Z]{2})', v)
     return v[:m.start(2)]+(m[2].capitalize() if not m[1].strip('"“‘\'') else m[2].lower())+v[m.end(2):] if m else v
 def run(nr, album, text, L, hier, minus=()):

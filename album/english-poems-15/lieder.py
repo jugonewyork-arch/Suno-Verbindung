@@ -2,7 +2,7 @@ import sys; sys.path.insert(0, '../english-poems'); from bau import run
 ALBUM = 'English Poems – Album 15: Wild Gardens – Nature Poems, Modern Sounds'
 TEXT = '''Fünfzehn Gedichte aus Gärten, Wiesen und Sümpfen, einmal durch das Jahr.
 
-Ein Farn tanzt im Regen, ein Irrlicht lockt ins Moor, der August kommt als Schnitterin mit verschiedenfarbigen Augen, und vor dem ersten Frost darf man endlich alle Dahlien schneiden. Dazu Bossa Nova, Indie-Folk, Chillwave, Psychedelic Rock, Afro-Cuban und Ambient.
+Ein Farn tanzt im Regen, ein Irrlicht lockt ins Moor, die Binsen am Fluss nicken über Geheimnisse, die sie nicht verraten, und vor dem ersten Frost darf man endlich alle Dahlien schneiden. Dazu Bossa Nova, Indie-Folk, Chillwave, Psychedelic Rock, Afro-Cuban und Ambient.
 
 Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
 
@@ -40,10 +40,10 @@ L = [
  'afro cuban son, 108 BPM, tres guitar, bongos, claves, muted trumpet, sultry female vocal, call and response, hot noon garden', 'metal, EDM, country, rap',
  'V1-4 C5-8 I V1-4 F5-8,5-8', 'Ein heißer Son-Cubano-Song auf einen Kuss vor der Mittagsstunde.',
  'Hibiskus wie Feuerbecher, eine lauschende Eidechse, ein rotes Blatt im Wind. Küss mich hier im Schatten, denn oben kreist schon der große schwarze Geier.', 'Son Cubano mit Tres und gedämpfter Trompete.'),
-('August', 'Francis Ledwidge', '„Complete Poems“, London 1919', '53621:1212', 14, 'm', 'Irish-Folk-Rock',
- 'irish folk rock, 118 BPM, fiddle, bouzouki, driving acoustic guitar, drums, warm ardent male vocal, golden harvest dawn', 'EDM, metal, rap, synth',
- 'V1-7 C8-14 I V1-7 F8-14', 'Ein goldener Folk-Rock-Song auf den August als Schnitterin.',
- 'Sie kommt im ersten Morgendämmern, braun geküsst vom Mittag, ein Auge maiblau, eines novembergrau. Sie nimmt die rostige Sense, und er geht ihr nach.', 'Irischer Folk-Rock mit Fiddle und Bouzouki.'),
+('The Rushes', 'Francis Ledwidge', '„Complete Poems“, London 1919', '53621:3721', 16, 'm', 'Irish-Folk-Rock',
+ 'irish folk rock, 118 BPM, fiddle, bouzouki, driving acoustic guitar, drums, warm ardent male vocal, moonlit river dance', 'EDM, metal, rap, synth',
+ 'V1-4 V5-8 P9-12 C13-16 I V5-8 P9-12 F13-16', 'Ein tanzender Folk-Rock-Song auf die Binsen, die alles wissen.',
+ 'Die Binsen am Fluss nicken ernst jedem zu, der vorbeigeht. Wenn sie ihre Geheimnisse verrieten, ginge er zum alten Ringwall und tanzte mit einem Feenmädchen aus Leinster.', 'Irischer Folk-Rock mit Fiddle und Bouzouki.'),
 ('In August', 'William Dean Howells', '„The Golden Treasury of American Songs and Lyrics“, Boston 1899', '15553:5487', 20, 'f', 'Lo-Fi',
  'lo-fi dream folk, 72 BPM, tape hiss, sleepy guitar, brushed drums, crickets, drowsy soft female vocal, late summer afternoon', 'metal, EDM, punk, rap',
  'V1-5 V6-10 V11-15 I C16-20 V1-5 F16-20', 'Ein schläfriger Lo-Fi-Song auf einen Nachmittag, an dem der Sommer stirbt.',

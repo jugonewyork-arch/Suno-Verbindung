@@ -2,7 +2,7 @@
 
 Fünfzehn Gedichte aus Gärten, Wiesen und Sümpfen, einmal durch das Jahr.
 
-Ein Farn tanzt im Regen, ein Irrlicht lockt ins Moor, der August kommt als Schnitterin mit verschiedenfarbigen Augen, und vor dem ersten Frost darf man endlich alle Dahlien schneiden. Dazu Bossa Nova, Indie-Folk, Chillwave, Psychedelic Rock, Afro-Cuban und Ambient.
+Ein Farn tanzt im Regen, ein Irrlicht lockt ins Moor, die Binsen am Fluss nicken über Geheimnisse, die sie nicht verraten, und vor dem ersten Frost darf man endlich alle Dahlien schneiden. Dazu Bossa Nova, Indie-Folk, Chillwave, Psychedelic Rock, Afro-Cuban und Ambient.
 
 Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
 
@@ -597,23 +597,23 @@ Stil: afro cuban son, 108 BPM, tres guitar, bongos, claves, muted trumpet, sultr
 
 ---
 
-## 9 · August – Irish-Folk-Rock
+## 9 · The Rushes – Irish-Folk-Rock
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „August“ · Text: „August“, Francis Ledwidge (1887–1917), aus „Complete Poems“, London 1919 (Projekt Gutenberg Nr. 53621, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1917), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „The Rushes“ · Text: „The Rushes“, Francis Ledwidge (1887–1917), aus „Complete Poems“, London 1919 (Projekt Gutenberg Nr. 53621, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1917), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein goldener Folk-Rock-Song auf den August als Schnitterin.
+Ein tanzender Folk-Rock-Song auf die Binsen, die alles wissen.
 
 **Ausführliche Beschreibung:**
 
-Lied: „August“ · Text: „August“, Francis Ledwidge (1887–1917), aus „Complete Poems“, London 1919 (Projekt Gutenberg Nr. 53621, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1917), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „I'll know her in the windrows, tall“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „The Rushes“ · Text: „The Rushes“, Francis Ledwidge (1887–1917), aus „Complete Poems“, London 1919 (Projekt Gutenberg Nr. 53621, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1917), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „And a fairy-girl out of Leinster“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein goldener Folk-Rock-Song auf den August als Schnitterin.
+Ein tanzender Folk-Rock-Song auf die Binsen, die alles wissen.
 
 Der Dichter: Francis Ledwidge war Straßenarbeiter und Bergmann aus Slane im County Meath. Er fiel mit 29 Jahren bei Ypern in Flandern.
 
-Das Gedicht: Sie kommt im ersten Morgendämmern, braun geküsst vom Mittag, ein Auge maiblau, eines novembergrau. Sie nimmt die rostige Sense, und er geht ihr nach.
+Das Gedicht: Die Binsen am Fluss nicken ernst jedem zu, der vorbeigeht. Wenn sie ihre Geheimnisse verrieten, ginge er zum alten Ringwall und tanzte mit einem Feenmädchen aus Leinster.
 
 Musikstil: Irischer Folk-Rock mit Fiddle und Bouzouki.
 
@@ -621,42 +621,48 @@ Musikstil: Irischer Folk-Rock mit Fiddle und Bouzouki.
 
 ```
 [Verse 1]
-She'll come at dusky first of day,
-White over yellow harvest's song.
-Upon her dewy rainbow way
-She shall be beautiful and strong.
-The lidless eye of noon shall spray
-Tan on her ankles in the hay,
-Shall kiss her brown the whole day long.
+The rushes nod by the river
+As the winds on the loud waves go,
+And the things they nod of are many,
+For it's many the secret they know.
+
+[Verse 2]
+And I think they are wise as the fairies
+Who lived ere the hills were high,
+They nod so grave by the river
+To everyone passing by.
+
+[Pre-Chorus]
+If they would tell me their secrets
+I would go by a hidden way,
+To the rath when the moon retiring
+Dips dim horns into the gray.
 
 [Chorus]
-I'll know her in the windrows, tall
-Above the crickets of the hay.
-I'll know her when her odd eyes fall,
-One May-blue, one November-grey.
-I'll watch her from the red barn wall
-Take down her rusty scythe, and call,
-And I will follow her away.
+And a fairy-girl out of Leinster
+In a long dance I should meet,
+My heart to her heart beating,
+My feet in rhyme with her feet.
 
 [Instrumental Break]
 
-[Verse 2]
-She'll come at dusky first of day,
-White over yellow harvest's song.
-Upon her dewy rainbow way
-She shall be beautiful and strong.
-The lidless eye of noon shall spray
-Tan on her ankles in the hay,
-Shall kiss her brown the whole day long.
+[Verse 3]
+And I think they are wise as the fairies
+Who lived ere the hills were high,
+They nod so grave by the river
+To everyone passing by.
+
+[Pre-Chorus]
+If they would tell me their secrets
+I would go by a hidden way,
+To the rath when the moon retiring
+Dips dim horns into the gray.
 
 [Final Chorus]
-I'll know her in the windrows, tall
-Above the crickets of the hay.
-I'll know her when her odd eyes fall,
-One May-blue, one November-grey.
-I'll watch her from the red barn wall
-Take down her rusty scythe, and call,
-And I will follow her away.
+And a fairy-girl out of Leinster
+In a long dance I should meet,
+My heart to her heart beating,
+My feet in rhyme with her feet.
 
 [Instrumental Outro]
 
@@ -665,7 +671,7 @@ And I will follow her away.
 [End]
 ```
 
-Stil: irish folk rock, 118 BPM, fiddle, bouzouki, driving acoustic guitar, drums, warm ardent male vocal, golden harvest dawn
+Stil: irish folk rock, 118 BPM, fiddle, bouzouki, driving acoustic guitar, drums, warm ardent male vocal, moonlit river dance
 
 </details>
 

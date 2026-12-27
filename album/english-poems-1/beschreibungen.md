@@ -1,4 +1,4 @@
-# English Poems bluejokes – Album 1: Lost Neon – Forgotten Poems, Modern Sounds
+# English Poems – Album 1: Lost Neon – Forgotten Poems, Modern Sounds
 
 Fünfzehn wenig bekannte englischsprachige Gedichte des späten 19. und frühen 20. Jahrhunderts in modernen Stilen von den 1950ern bis heute: von Disco, Ska, Punk und Surf über Trip-Hop, Drum and Bass und Gothic Metal bis zu Afrobeats, Hyperpop und Lo-Fi. Die Stimmen kommen aus London, Dublin, New York, Louisville, Hyderabad, Jamaika und dem Land der Mohawk. Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
 

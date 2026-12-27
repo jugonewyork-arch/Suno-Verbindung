@@ -1,6 +1,8 @@
 # Fassungen auf Suno (v6.1, ohne Max Mode, erzeugt am 26. Dezember 2026)
 
-Playlist (privat): https://suno.com/playlist/b7cb91bd-447a-41cd-b677-af4afb06e001
+Playlist (privat): https://suno.com/playlist/1355f966-a4d6-4aa4-bd93-439cff0b437e
+Neu angelegt am 27. Dezember 2026 ohne „bluejokes“ im Titel (Wunsch des Nutzers, gilt für alle weiteren Alben dieser Reihe) und mit berichtigtem
+Albumtext. Die alte Playlist b7cb91bd-447a-41cd-b677-af4afb06e001 ist überholt; löschen kann sie nur der Nutzer in Suno.
 Fett = vorläufig in der Playlist (Auswahl nach Sunos Höranalyse; die endgültige Wahl trifft der Nutzer).
 
 | Nr | Lied | Fassung A | Fassung B |

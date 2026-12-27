@@ -1,10 +1,10 @@
-"""English Poems bluejokes - Album 1: baut Liedtexte aus den Gutenberg-Dateien und schreibt lieder.json und beschreibungen.md.
+"""English Poems - Album 1: baut Liedtexte aus den Gutenberg-Dateien und schreibt lieder.json und beschreibungen.md.
 Aufruf: python3 -I lieder.py <Ordner mit den Gutenberg-Textdateien NUMMER.txt>
 Aufbau (bau): Zahlen von-bis = Verse des Gedichts (ab 1), R = Refrain; alles Gesungene stammt aus dem Gedicht.
 """
 import json, re, sys, pathlib
 Q = pathlib.Path(sys.argv[1]); HIER = pathlib.Path(__file__).resolve().parent
-ALBUM = 'English Poems bluejokes – Album 1: Lost Neon – Forgotten Poems, Modern Sounds'
+ALBUM = 'English Poems – Album 1: Lost Neon – Forgotten Poems, Modern Sounds'
 ALBUMTEXT = ('Fünfzehn wenig bekannte englischsprachige Gedichte des späten 19. und frühen 20. Jahrhunderts in modernen Stilen von den 1950ern bis heute: '
  'von Disco, Ska, Punk und Surf über Trip-Hop, Drum and Bass und Gothic Metal bis zu Afrobeats, Hyperpop und Lo-Fi. '
  'Die Stimmen kommen aus London, Dublin, New York, Louisville, Hyderabad, Jamaika und dem Land der Mohawk. '

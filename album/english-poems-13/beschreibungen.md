@@ -164,13 +164,13 @@ Stil: 1980s japanese city pop, 108 BPM, slap bass, glossy electric piano, brass 
 
 Lied: „A Caravan from China Comes“ · Text: „A Caravan from China Comes“, Richard Le Gallienne (1866–1947), aus „The Little Book of Modern Verse“, Boston 1913 (Projekt Gutenberg Nr. 1165, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1947), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein hypnotischer House-Song auf eine Karawane, die nach Moschus duftet.
+Ein hypnotischer House-Song auf eine Karawane, die nach Rosenöl und Myrrhe duftet.
 
 **Ausführliche Beschreibung:**
 
 Lied: „A Caravan from China Comes“ · Text: „A Caravan from China Comes“, Richard Le Gallienne (1866–1947), aus „The Little Book of Modern Verse“, Boston 1913 (Projekt Gutenberg Nr. 1165, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1947), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „A caravan from China comes“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein hypnotischer House-Song auf eine Karawane, die nach Moschus duftet.
+Ein hypnotischer House-Song auf eine Karawane, die nach Rosenöl und Myrrhe duftet.
 
 Der Dichter: Richard Le Gallienne aus Liverpool gehörte zum Londoner Kreis um Oscar Wilde. Später lebte er in New York und Südfrankreich.
 
@@ -317,15 +317,15 @@ Stil: bhangra pop, 104 BPM, dhol drums, tumbi riff, punchy synth bass, hand clap
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „Drinking Alone in the Moonlight“ · Text: „Drinking Alone in the Moonlight“, Li T’ai-po (701–762), aus „Fir-Flower Tablets“, übersetzt von F. Ayscough und A. Lowell, Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „Drinking Alone in the Moonlight“ · Text: „Drinking Alone in the Moonlight“, Li T’ai-po (701–762), aus „Fir-Flower Tablets“ (übers. Ayscough/Lowell), Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein beschwipster Lo-Fi-Song auf einen Trinkabend zu dritt: Dichter, Mond und Schatten.
+Ein beschwipster Lo-Fi-Song auf Dichter, Mond und Schatten beim Wein.
 
 **Ausführliche Beschreibung:**
 
-Lied: „Drinking Alone in the Moonlight“ · Text: „Drinking Alone in the Moonlight“, Li T’ai-po (701–762), aus „Fir-Flower Tablets“, übersetzt von F. Ayscough und A. Lowell, Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Oh, be joyful! One must make the most of Spring“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „Drinking Alone in the Moonlight“ · Text: „Drinking Alone in the Moonlight“, Li T’ai-po (701–762), aus „Fir-Flower Tablets“ (übers. Ayscough/Lowell), Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Oh, be joyful! One must make the most of Spring“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein beschwipster Lo-Fi-Song auf einen Trinkabend zu dritt: Dichter, Mond und Schatten.
+Ein beschwipster Lo-Fi-Song auf Dichter, Mond und Schatten beim Wein.
 
 Der Dichter: Li T’ai-po (Li Bai) gilt als größter Dichter der Tang-Zeit, ein Wanderer und Trinker. Florence Ayscough (1878–1942) übersetzte ihn aus dem Chinesischen, Amy Lowell (1874–1925) formte daraus englische Verse.
 
@@ -677,13 +677,13 @@ Stil: balearic downtempo, 92 BPM, rolling soft beat, shimmering guitar, warm pad
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „A Song of Grief“ · Text: „A Song of Grief“, Pan Chieh-yü (um 48 – um 6 v. Chr.), aus „Fir-Flower Tablets“, übersetzt von F. Ayscough und A. Lowell, Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „A Song of Grief“ · Text: „A Song of Grief“, Pan Chieh-yü (um 48 – um 6 v. Chr.), aus „Fir-Flower Tablets“ (übers. Ayscough/Lowell), Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
 Ein zerbrechlicher Dream-Pop-Song auf einen Fächer, den keiner mehr braucht.
 
 **Ausführliche Beschreibung:**
 
-Lied: „A Song of Grief“ · Text: „A Song of Grief“, Pan Chieh-yü (um 48 – um 6 v. Chr.), aus „Fir-Flower Tablets“, übersetzt von F. Ayscough und A. Lowell, Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Discarded, passed by, laid in a box alone“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „A Song of Grief“ · Text: „A Song of Grief“, Pan Chieh-yü (um 48 – um 6 v. Chr.), aus „Fir-Flower Tablets“ (übers. Ayscough/Lowell), Boston 1921 (Projekt Gutenberg Nr. 48222, Public Domain). Übersetzerinnen seit über 70 Jahren verstorben (gest. 1925 und 1942), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Discarded, passed by, laid in a box alone“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
 Ein zerbrechlicher Dream-Pop-Song auf einen Fächer, den keiner mehr braucht.
 

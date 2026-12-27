@@ -117,4 +117,14 @@ A = {
 'Edith M. Thomas': ('1854–1925', 1, 'Edith Matilda Thomas aus Ohio war Lehrerin und arbeitete später in New York als Lektorin. Zu Lebzeiten galt sie als eine der besten Lyrikerinnen der USA.'),
 'Mathilde Blind': ('1841–1896', 1, 'Mathilde Blind wurde in Mannheim geboren, kam als Kind mit ihrer Familie ins Londoner Exil und schrieb dort Gedichte für Frauenrechte und über die Evolution.'),
 'A. Mary F. Robinson': ('1857–1944', 1, 'Agnes Mary Frances Robinson aus Leamington lebte später in Paris und schrieb auf Englisch und Französisch Lyrik und Biografien.'),
+'Lizette Woodworth Reese': ('1856–1935', 1, 'Lizette Woodworth Reese unterrichtete 45 Jahre lang an Schulen in Baltimore und schrieb daneben schlichte, klare Lyrik, die ihrer Zeit voraus war.'),
+# Album 10
+'Madison Cawein': ('1865–1914', 0, 'Madison Cawein aus Louisville schrieb rund 1500 Gedichte und hieß „der Keats von Kentucky“. Sein „Waste Land“ von 1913 gilt manchen als Anregung für T. S. Eliot.'),
+'Wallace Stevens': ('1879–1955', 0, 'Wallace Stevens war Direktor einer Versicherung in Hartford und dichtete auf dem Weg zur Arbeit. „Harmonium“ verkaufte sich kaum, heute gilt es als Klassiker der Moderne.'),
+'John Drinkwater': ('1882–1937', 0, 'John Drinkwater arbeitete als Versicherungsangestellter, bevor er Dichter, Schauspieler und Theaterleiter in Birmingham wurde. Sein Stück „Abraham Lincoln“ lief am Broadway.'),
+'John Gould Fletcher': ('1886–1950', 0, 'John Gould Fletcher aus Little Rock gehörte in London zu den Imagisten um Ezra Pound und Amy Lowell. 1939 erhielt er den Pulitzer-Preis.'),
+'Edward J. Wheeler': ('1859–1922', 0, 'Edward Jewitt Wheeler war Zeitschriftenredakteur in New York und Präsident der Poetry Society of America. Eigene Verse veröffentlichte er selten.'),
+'Lola Ridge': ('1873–1941', 1, 'Lola Ridge wurde in Dublin geboren, wuchs in Neuseeland auf und lebte arm in New York, wo sie über Arbeiter, Einwanderer und Unrecht schrieb.'),
+'Thomas Hardy': ('1840–1928', 0, 'Thomas Hardy aus Dorset wurde mit Romanen wie „Tess“ berühmt und schrieb danach fast nur noch Gedichte, etwa tausend, viele davon kaum bekannt.'),
+'Ernest Dowson': ('1867–1900', 0, 'Ernest Dowson, Dichter der Londoner Dekadenz, arbeitete im Dock seines Vaters und starb verarmt mit 32 Jahren.'),
 }

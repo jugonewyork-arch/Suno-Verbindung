@@ -462,23 +462,23 @@ Stil: dark electroclash, 124 BPM, buzzing analog synth bass, tight drum machine,
 
 ---
 
-## 7 · Elaine – Chamber Pop
+## 7 · That Day You Came – Chamber Pop
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „Elaine“ · Text: „Elaine“, Edna St. Vincent Millay (1892–1950), aus „Second April“, New York 1921 (Projekt Gutenberg Nr. 1247, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1950), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „That Day You Came“ · Text: „That Day You Came“, Lizette Woodworth Reese (1856–1935), aus „The Little Book of Modern Verse“, Boston 1913 (Projekt Gutenberg Nr. 1165, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1935), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein zarter Chamber-Pop-Song auf Elaine, die auf Lancelot wartet.
+Ein zarter Chamber-Pop-Song auf den Tag, an dem der Richtige kam.
 
 **Ausführliche Beschreibung:**
 
-Lied: „Elaine“ · Text: „Elaine“, Edna St. Vincent Millay (1892–1950), aus „Second April“, New York 1921 (Projekt Gutenberg Nr. 1247, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1950), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Oh, come again to Astolat!“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „That Day You Came“ · Text: „That Day You Came“, Lizette Woodworth Reese (1856–1935), aus „The Little Book of Modern Verse“, Boston 1913 (Projekt Gutenberg Nr. 1165, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1935), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Such special sweetness was about“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein zarter Chamber-Pop-Song auf Elaine, die auf Lancelot wartet.
+Ein zarter Chamber-Pop-Song auf den Tag, an dem der Richtige kam.
 
-Die Dichterin: Edna St. Vincent Millay aus Maine erhielt 1923 den Pulitzer-Preis für Lyrik und war die Stimme des jungen, freien Greenwich Village.
+Die Dichterin: Lizette Woodworth Reese unterrichtete 45 Jahre lang an Schulen in Baltimore und schrieb daneben schlichte, klare Lyrik, die ihrer Zeit voraus war.
 
-Das Gedicht: Komm wieder nach Astolat, ich verlange nichts, du wirst mich nicht einmal bemerken. Millay lässt die Lilienjungfrau der Artussage selbst sprechen.
+Das Gedicht: Der Lavendel blühte, die Schiffe fuhren wie immer hinaus, und am Abend wusste sie es. Seither steckt in jedem Wetter ein Stück Ende Juni.
 
 Musikstil: Chamber Pop mit Cello, Harfe und viel Stille.
 
@@ -486,48 +486,42 @@ Musikstil: Chamber Pop mit Cello, Harfe und viel Stille.
 
 ```
 [Chorus]
-Oh, come again to Astolat!
-I will not ask you to be kind.
-And you may go when you will go,
-And I will stay behind.
+Such special sweetness was about
+That day God sent you here,
+I knew the lavender was out,
+And it was mid of year.
 
 [Verse 1]
-I will not say how dear you are,
-Or ask you if you hold me dear,
-Or trouble you with things for you
-The way I did last year.
-
-[Verse 2]
-So still the orchard, Lancelot,
-So very still the lake shall be,
-You could not guess—though you should guess—
-What is become of me.
+Their common way the great winds blew,
+The ships sailed out to sea;
+Yet ere that day was spent I knew
+Mine own had come to me.
 
 [Chorus]
-Oh, come again to Astolat!
-I will not ask you to be kind.
-And you may go when you will go,
-And I will stay behind.
+Such special sweetness was about
+That day God sent you here,
+I knew the lavender was out,
+And it was mid of year.
 
 [Instrumental Break]
 
-[Verse 3]
-So wide shall be the garden-walk,
-The garden-seat so very wide,
-You needs must think—if you should think—
-The lily maid had died.
+[Verse 2]
+As after song some snatch of tune
+Lurks still in grass or bough,
+So, somewhat of the end o' June
+Lurks in each weather now.
 
-[Verse 4]
-Save that, a little way away,
-I'd watch you for a little while,
-To see you speak, the way you speak,
-And smile,—if you should smile.
+[Verse 3]
+The young year sets the buds astir,
+The old year strips the trees;
+But ever in my lavender
+I hear the brawling bees.
 
 [Final Chorus]
-Oh, come again to Astolat!
-I will not ask you to be kind.
-And you may go when you will go,
-And I will stay behind.
+Such special sweetness was about
+That day God sent you here,
+I knew the lavender was out,
+And it was mid of year.
 
 [Instrumental Outro]
 
@@ -536,7 +530,7 @@ And I will stay behind.
 [End]
 ```
 
-Stil: melancholic chamber pop, 88 BPM, cello, harp, soft piano, brushed drums, still lake reverb, gentle pleading female vocal, delicate
+Stil: tender chamber pop, 88 BPM, cello, harp, soft piano, brushed drums, lavender field at dusk, gentle glowing female vocal, delicate
 
 </details>
 

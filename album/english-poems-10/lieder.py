@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 10: Night Shift – Poems for the Small Hours, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte für alle, die nachts wach sind.
+
+Einer zählt die Stunden bis zum Morgen, zwei gehen schweigend unter den Bäumen, Obdachlose hören Mitternacht schlagen und in der Wall Street glänzen leere Fenster. Die Musik bleibt bei ihnen: Lo-Fi, Darkwave, Downtempo, Dub, Lo-Fi House und Post-Rock.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+LB = '„The Little Book of Modern Verse“, Boston 1913'
+L = [
+('Insomnia', 'Madison Cawein', '„The Garden of Dreams“, Louisville 1896', '31712:4351', 16, 'm', 'Lo-Fi-Hip-Hop',
+ 'lo-fi hip hop, 76 BPM, dusty drums, detuned piano loop, vinyl crackle, soft sub bass, tired intimate male vocal, 4 am bedroom, melancholic', 'metal, country, EDM, brass',
+ 'C1-4 V5-8 V9-12 C1-4 I V13-16 F1-4', 'Ein müder Lo-Fi-Hip-Hop-Song auf eine Nacht, die einfach nicht endet.',
+ 'Die Nacht wird zu einer alten Straße durch totes Land. Erinnerung und Kummer gehen dort Hand in Hand, und ganz hinten flackert ein Stern: der Schlaf.', 'Lo-Fi-Hip-Hop mit verstimmtem Klavier und Plattenknistern.'),
+('Two Figures in Dense Violet Night', 'Wallace Stevens', '„Harmonium“, New York 1923', '78743:3061', 18, 'f', 'Downtempo',
+ 'sultry downtempo lounge, 90 BPM, warm upright bass, vibraphone, brushed breakbeat, distant sea waves, violet synth pads, smoky ironic female vocal, humid Florida night', 'metal, country, punk, EDM drops',
+ 'V1-3 C4-6 V7-12 C4-6 I V13-15 B16-18 F4-6', 'Ein schwüler Downtempo-Song auf ein Rendezvous, bei dem die Worte fehlen.',
+ 'Deine feuchte Hand genügt mir nicht, sagt sie, sprich wie die Nacht in Florida. Dunkle Wörter soll er finden, Palmen und Mond inklusive.', 'Downtempo mit Vibrafon, Kontrabass und fernen Wellen.'),
+('Night Wanderers', 'W. H. Davies', '„Foliage“, London 1913', '9323:790', 14, 'm', 'Dark Boom Bap',
+ 'dark boom bap hip hop, 84 BPM, gritty drums, cold cello sample, church bell at midnight, low bass, grave storytelling male rap, sung haunting hook', 'happy, country, EDM, rock',
+ 'C1-2 V3-6 V7-10 C1-2 I V11-14 F1-2,5-6', 'Ein kalter Boom-Bap-Song auf Menschen, die draußen schlafen müssen.',
+ 'Sie liegen auf Stein und Eisen, meiden den Blick ins schwarze Wasser und husten wie Riesen. Davies wusste es: Er hatte selbst jahrelang so geschlafen.', 'Boom Bap mit Glockenschlag und kaltem Cello.'),
+('On Judges’ Walk', 'Arthur Symons', '„Silhouettes“, London 1896', '29531:1505', 16, 'm', 'Darkwave',
+ 'darkwave, 112 BPM, icy synth strings, pulsing analog bass, reverb drum machine, brooding baritone male vocal, windswept heath at night, 1980s', 'country, reggae, happy, acoustic',
+ 'V1-4 V5-8 C9-12 I V1-4 B13-16 F9-12', 'Ein düsterer Darkwave-Song auf das eine Wort, das keiner aussprach.',
+ 'Der Wind auf der Hampsteader Heide klingt wie ein Urteil. Zwei gehen unter den Bäumen, sagen nichts, und nun ist es zu spät bis zum Jüngsten Tag.', 'Darkwave mit eisigen Synthesizern und Bariton.'),
+('A Town Window', 'John Drinkwater', '„Georgian Poetry 1913–1915“, London 1915', '9506:2997', 12, 'm', 'Lo-Fi House',
+ 'lo-fi house, 118 BPM, dusty kick, muffled rhodes chords, tape hiss, distant tram bells, soft wistful male vocal, warm streetlight glow', 'metal, country, orchestral, screaming',
+ 'V1-4 V5-8 C9-12 I V1-4 F9-12', 'Ein warmer Lo-Fi-House-Song auf eine hässliche Straße, die nachts fliegen lernt.',
+ 'Vor dem Fenster liegt nur eine graue Stadtstraße. Doch dieselben Sterne scheinen, im Dreck blühen Krokusse, und die quietschende Tram klingt nach tausend Flügeln.', 'Lo-Fi House mit gedämpften Akkorden und Trambahnklingeln.'),
+('Night, Dim Night', 'Paul Laurence Dunbar', '„The Complete Poems“, New York 1913', '18338:12746', 10, 'm', 'Neo-Soul',
+ 'rainy neo-soul, 72 BPM, rhodes, rain and distant thunder, laid-back drums, warm bass, tender yearning male vocal, falsetto harmonies', 'metal, country, EDM, punk',
+ 'C1-2 V3-5 C1-2 I V6-10 F1-2', 'Ein verregneter Neo-Soul-Song auf die Frage, ob sie von ihm träumt.',
+ 'Regen an den Scheiben, Donner in der Ferne. Er liegt wach, seine Liebe strömt wie ein Fluss zu ihr, und er fragt sich, ob sie nur Schmerz zurückbringt.', 'Neo-Soul mit Rhodes-Piano, Regen und Kopfstimme.'),
+('The Night Wind', 'John Gould Fletcher', '„Irradiations; Sand and Spray“, Boston 1915', '38857:1225', 16, 'm', 'Ambient Techno',
+ 'melodic ambient techno, 116 BPM, airy pads, soft pulsing kick, wind textures, harp arpeggios, hypnotic whispering male vocal, vast night sky', 'country, metal, rap, brass',
+ 'V1-4 V5-8 C9-12 I B13-16 F9-12', 'Ein hypnotischer Ambient-Techno-Song auf den Wind, der nachts ums Haus geht.',
+ 'Er streicht durch die Allee, spielt mit dem gelben Vorhang, zupft am Herzen wie an einer Harfe. Dann schreit er plötzlich auf und verschwindet zum Meer.', 'Ambient Techno mit Harfe und Windgeräuschen.'),
+('Thief in the Night', 'D. H. Lawrence', '„New Poems“, London 1918', '22726:283', 8, 'm', 'Minimal Synth',
+ 'cold minimal synth, 108 BPM, single analog bassline, sparse drum machine, eerie high synth, paranoid deadpan male vocal, dark room, 1980s', 'country, happy, orchestral, jazz',
+ 'V1-4 C5-8 I V1-4 F5-8', 'Ein unheimlicher Minimal-Synth-Song auf einen Dieb, der nur den Frieden stahl.',
+ 'Jemand stand im Zimmer, schlug mit etwas Dunklem zu, und niemand hörte den Schrei. Am Morgen fehlt nichts, außer der inneren Ruhe.', 'Minimal Synth mit einer einzigen kalten Basslinie.'),
+('A Net to Snare the Moonlight', 'Vachel Lindsay', '„General William Booth Enters into Heaven“, New York 1913', '424:2408', 16, 'm', 'Dub Reggae',
+ 'warm dub reggae, 74 BPM, deep rolling bass, echoing guitar skank, melodica, spacious delay, gentle hopeful male vocal, moonlit field', 'metal, EDM, country, dark',
+ 'V1-4 V5-8 V9-12 C13-16 I V1-4 F13-16', 'Ein sanfter Dub-Song auf ein Stück Land für jeden Menschen.',
+ 'Regen, Tau und Mondlicht gehören allen. Darum soll auch jeder Arme eine Wiese haben, tagsüber zum Arbeiten und nachts zum Träumen.', 'Dub Reggae mit Melodica und viel Echo.'),
+('Night’s Mardi Gras', 'Edward J. Wheeler', LB, '1165:6597', 14, 'm', 'Nu-Disco',
+ 'nu-disco, 116 BPM, funky slap bass, shimmering strings, brass stabs, carnival whistles, glitter ball, playful theatrical male vocal, night parade', 'metal, country, acoustic ballad, sad',
+ 'V1-4 C5-8 V9-14 I V1-4 F5-8,13-14', 'Ein glitzernder Nu-Disco-Song auf die Nacht als größten Karneval der Welt.',
+ 'Der Tag zieht ab wie ein König, dann drängeln sich die Sterne auf dem Boulevard. Auch verdrängte Gedanken kommen aus den Ecken und tanzen maskiert mit.', 'Nu-Disco mit Slap-Bass und Karnevalspfeifen.'),
+('Wall Street at Night', 'Lola Ridge', '„Sun-Up and Other Poems“, New York 1920', '4331:1415', 8, 'f', 'Industrial Trip-Hop',
+ 'industrial trip-hop, 88 BPM, metallic percussion, distorted bass, cold drones, empty canyon reverb, detached spoken and sung female vocal, neon on glass', 'country, happy, acoustic, reggae',
+ 'V1-4 C5-8 I V1-4 F5-8', 'Ein metallischer Trip-Hop-Song auf die leere Wall Street.',
+ 'Lidlose Fenster, ein kleines Café, das wie ein Spatz piept, und tief unten in eisernen Eingeweiden das gestapelte Silber, bleich wie Tote.', 'Industrial Trip-Hop mit Metallschlägen und Hall.'),
+('One Night in the Northwest', 'Arthur Stringer', '„Open Water“, New York 1914', '37557:1602', 9, 'm', 'Post-Rock',
+ 'cinematic post-rock, 76 BPM, slow building tremolo guitars, glockenspiel, train brakes fading into crickets, huge emotional climax, awed male vocal', 'EDM, rap, reggae, country',
+ 'V1-3 V4-7 C8-9 I V4-7 F8-9,8-9', 'Ein weiter Post-Rock-Song auf einen Zughalt mitten in der Prärie.',
+ 'Eine Schiene ist gebrochen, der Zug steht. Ein Mann steigt aus dem Lärm in die samtene Nacht, sieht die Sterne und weiß, dass die Welt gut ist.', 'Post-Rock, der von Grillenzirpen zum großen Himmel wächst.'),
+('As ’Twere To-Night', 'Thomas Hardy', '„Late Lyrics and Earlier“, London 1922', '4758:1335', 18, 'm', 'Synth-Ballade',
+ 'slow nostalgic synth ballad, 80 BPM, soft analog pads, gated drums, chorus guitar, warm sincere male vocal, 1980s late night radio', 'metal, punk, country, rap',
+ 'V1-6 C7-12 I V13-18 F1-6', 'Eine nostalgische Synth-Ballade auf einen Abend, der ewig heute bleibt.',
+ 'Jahre ist es her, dass er sie sah, und doch war es heute Abend, morgen Mittag, Ende dieser Woche. Hardy lässt die Zeit für die Liebe rückwärts laufen.', 'Synth-Ballade wie aus dem Nachtradio der Achtziger.'),
+('Vesperal', 'Ernest Dowson', '„The Poems and Prose of Ernest Dowson“, New York 1919', '8497:1552', 16, 'm', 'Sadcore',
+ 'slow sadcore, 62 BPM, hushed electric guitar, organ drone, soft brushes, river mist, weary comforting male vocal, low choir on the refrain', 'EDM, happy, rap, brass',
+ 'V1-3 C4,4 V5-7 C8,8 I V9-11 C12,12 B13-15 F16,12,16', 'Ein tröstlicher Sadcore-Song auf den Abend, der alle Mühe zudeckt.',
+ 'Der Fluss wird grau, die Schatten kommen, und jede Strophe endet mit demselben Bibelwort: Jeder Tag hat genug an seiner eigenen Plage.', 'Sadcore mit Orgelton und leisem Chor.'),
+('A Summer Night', 'Elizabeth Stoddard', '„Poems“, Boston 1895', '12391:1043', 12, 'f', 'Deep House',
+ 'sensual deep house, 120 BPM, warm bass, night insects, soft congas, glowing pads, longing airy female vocal, summer garden after midnight', 'metal, country, punk, brass',
+ 'V1-4 V5-8 C9-12 I V1-4 F9-12', 'Ein duftender Deep-House-Song auf eine Sommernacht, der nur einer fehlt.',
+ 'Alles blüht, flattert und singt, die Motten kreisen um die Lampe. Nur sie ist allein und bittet die Nacht, ihr endlich den Wartenden zu zeigen.', 'Deep House mit Congas, Grillen und weichem Bass.'),
+]
+run(10, ALBUM, TEXT, L, __file__)

@@ -29,3 +29,6 @@ Kosten insgesamt: 150 Credits. Hörprüfung: 7 und 10 in beiden Fassungen in Ord
 
 Captions: am 27. Dezember 2026 direkt in Suno eingetragen (Werkzeug `audio-edit`, Feld `caption`, höchstens 500 Zeichen), bei beiden Fassungen
 aller 15 Lieder. Kurztexte in `beschreibungen.md`.
+
+Am 27. Dezember 2026 auf Wunsch des Nutzers öffentlich geschaltet: die 15 fett gesetzten Fassungen (Werkzeug `audio-settings`). Die Playlist ist
+weiter privat; das Album selbst kann nur der Nutzer auf suno.com aus der Playlist anlegen und veröffentlichen.

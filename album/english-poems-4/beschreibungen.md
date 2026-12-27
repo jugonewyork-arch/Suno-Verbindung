@@ -683,61 +683,67 @@ Stil: 2000s anthemic indie rock, 132 BPM, soaring delay guitars, pounding floor 
 
 ---
 
-## 11 · A Song of Autumn – Kammer-Folk
+## 11 · Remember – Kammer-Folk
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „A Song of Autumn“ · Text: „A Song of Autumn“, Adam Lindsay Gordon (1833–1870), aus „Poems“, Ausgabe 1893 (Projekt Gutenberg Nr. 258, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1870), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „Remember“ · Text: „Remember“, Emily Coungeau (1860–1936), aus „Stella Australis“, 1914 (Projekt Gutenberg Nr. 57356, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1936), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein herbstlicher Kammer-Folk-Song auf ein Gespräch zwischen einem Kind und einem, der bald geht.
+Ein zarter Kammer-Folk-Song auf die Bitte, eine alte Liebe nicht zu vergessen.
 
 **Ausführliche Beschreibung:**
 
-Lied: „A Song of Autumn“ · Text: „A Song of Autumn“, Adam Lindsay Gordon (1833–1870), aus „Poems“, Ausgabe 1893 (Projekt Gutenberg Nr. 258, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1870), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Where are the old ones that once we had“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „Remember“ · Text: „Remember“, Emily Coungeau (1860–1936), aus „Stella Australis“, 1914 (Projekt Gutenberg Nr. 57356, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1936), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Remember when the vows so fondly made“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein herbstlicher Kammer-Folk-Song auf ein Gespräch zwischen einem Kind und einem, der bald geht.
+Ein zarter Kammer-Folk-Song auf die Bitte, eine alte Liebe nicht zu vergessen.
 
-Der Dichter: Adam Lindsay Gordon war Berittener, Abgeordneter und berühmter Hindernisreiter. Als einziger australischer Dichter hat er eine Büste in der Dichterecke der Westminster Abbey.
+Die Dichterin: Emily Coungeau kam aus England nach Queensland und führte mit ihrem Mann ein Weinlokal in Brisbane. Später zog sie nach Bribie Island und veröffentlichte mehrere Gedichtbände.
 
-Das Gedicht: Woher nehmen wir im Herbst die Kränze, fragt das Kind. Du wirst wieder welche pflücken, sagt der Ältere, ich aber gehe dorthin, wo die alten Blätter gehen.
+Das Gedicht: Nachts, im Morgenrot, mitten im Straßenlärm: Immer wieder soll der andere sich an die Schwüre unter den Oleandern erinnern, auch wenn die Sprecherin längst unter der Zypresse ruht.
 
-Musikstil: Kammer-Folk im Dreiertakt mit Cello und Oboe – zart, weil der Abschied nur angedeutet wird.
+Musikstil: Kammer-Folk im Dreiertakt mit Cello und Oboe – leise und eindringlich wie das fünfmal wiederholte „Remember“.
 
 <details><summary>Liedtext für Suno</summary>
 
 ```
 [Verse 1]
-"Where shall we go for our garlands glad
-At the falling of the year,
-When the burnt-up banks are yellow and sad,
-When the boughs are yellow and sere?
+Remember when the velvet robe of night
+Falls softly, or when Luna’s mystic light
+Earth veils in dim, delusive beauty cold,
+And all her myriad secrets doth unfold.
+
+[Verse 2]
+Remember when in rosy dawn or dewy eve
+Some vagrant thought a tender trace may leave
+Upon thy chastened spirit of a golden hour
+Which cast its spell with all its magic power.
 
 [Chorus]
-Where are the old ones that once we had,
-And when are the new ones near?
-What shall we do for our garlands glad
-At the falling of the year?"
+Remember when the vows so fondly made
+’Neath oleanders in the web of sun and shade,
+That to our throbbing souls with love’s eyes clear
+It seemed that Paradise to us was near.
 
-[Instrumental Break]
-
-[Bridge]
-"Child! can I tell where the garlands go?
-Can I say where the lost leaves veer
-On the brown-burnt banks, when the wild winds blow,
-When they drift through the dead-wood drear?
+[Verse 3]
+Remember when in noontide’s languid heat,
+’Mid haunts of men, or mart, or busy street,
+Or in sweet sleep’s embrace when dreams are bright,
+My spirit watches in the solemn hush of night.
 
 [Final Chorus]
-Girl! when the garlands of next year glow,
-You may gather again, my dear—
-But I go where the last year's lost leaves go
-At the falling of the year."
-What shall we do for our garlands glad
-At the falling of the year?"
+Remember when ’neath cypress tree I rest
+With calmly folded hands across my breast,
+And nought but sacred dust at last remain,
+It may be that I had not lived in vain.
+Remember when the vows so fondly made
+’Neath oleanders in the web of sun and shade,
+That to our throbbing souls with love’s eyes clear
+It seemed that Paradise to us was near.
 
 [Instrumental Outro]
 ```
 
-Stil: chamber folk, 72 BPM, 3/4, nylon guitar, cello, oboe, soft piano, gentle warm male baritone, falling leaves, tender farewell
+Stil: chamber folk, 72 BPM, 3/4, nylon guitar, cello, oboe, soft piano, gentle warm female alto, velvet night, tender farewell
 
 </details>
 
@@ -929,15 +935,13 @@ This tangled weed of poesy,
 Torn from the heart of a stormy sea,
 I fling upon the love divine
 Of her, who fills this heart of mine.
-Her gentle bosom ebbs and swells
-With the tide of life that deeply wells
 From a throbbing heart that loves to break
 In the tempest of love for love's sweet sake.
 
 [Instrumental Outro]
 ```
 
-Stil: 1990s shoegaze, 106 BPM, walls of shimmering tremolo guitars, dreamy buried male vocal, driving drums, ocean spray textures, blissful, oceanic
+Stil: 1990s shoegaze, 118 BPM, walls of shimmering tremolo guitars, dreamy buried male vocal, driving drums, ocean spray textures, blissful, oceanic
 
 </details>
 

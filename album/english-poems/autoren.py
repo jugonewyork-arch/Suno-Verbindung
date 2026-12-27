@@ -186,4 +186,6 @@ A = {
 'James Jeffrey Roche': ('1847–1908', 0, 'James Jeffrey Roche, in Irland geboren, leitete in Boston die Zeitung „The Pilot“ und schrieb Balladen und Spottverse.'),
 'W. S. Gilbert': ('1836–1911', 0, 'W. S. Gilbert schrieb mit dem Komponisten Arthur Sullivan die komischen Opern „The Mikado“ und „The Pirates of Penzance“.'),
 'Herman Knickerbocker Vielé': ('1856–1908', 0, 'Herman Knickerbocker Vielé aus New York schrieb Romane und Verse. Am bekanntesten wurde „The Inn of the Silver Moon“.'),
+'James Whitcomb Riley': ('1849–1916', 0, 'James Whitcomb Riley zog als Schildermaler durch Indiana, bevor er mit Mundartgedichten zum beliebten „Hoosier Poet“ wurde. Er blieb unverheiratet und kinderlos.'),
+'George MacDonald': ('1824–1905', 0, 'George MacDonald aus Schottland war Prediger und einer der Begründer der modernen Fantasy. C. S. Lewis nannte ihn seinen Lehrmeister.'),
 }

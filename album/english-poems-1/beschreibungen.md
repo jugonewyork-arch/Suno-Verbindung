@@ -1,6 +1,6 @@
 # English Poems bluejokes – Album 1: Lost Neon – Forgotten Poems, Modern Sounds
 
-Fünfzehn wenig bekannte englischsprachige Gedichte von fünfzehn Dichterinnen und Dichtern des späten 19. und frühen 20. Jahrhunderts in modernen Stilen von den 1950ern bis heute: von Disco, Ska, Punk und Surf über Trip-Hop, Drum and Bass und Gothic Metal bis zu Afrobeats, Hyperpop und Lo-Fi. Die Stimmen kommen aus London, Dublin, New York, New Orleans, Louisville, Hyderabad, Jamaika und dem Land der Mohawk. Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+Fünfzehn wenig bekannte englischsprachige Gedichte des späten 19. und frühen 20. Jahrhunderts in modernen Stilen von den 1950ern bis heute: von Disco, Ska, Punk und Surf über Trip-Hop, Drum and Bass und Gothic Metal bis zu Afrobeats, Hyperpop und Lo-Fi. Die Stimmen kommen aus London, Dublin, New York, Louisville, Hyderabad, Jamaika und dem Land der Mohawk. Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
 
 Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut geprüft bei Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -363,62 +363,62 @@ Stil: afrobeats, 104 BPM, log drum, shakers, talking drum, congas, mellow electr
 
 ---
 
-## 7 · The Sea Gypsy – Surf-Rock (1960er)
+## 7 · A Rover's Song – Surf-Rock (1960er)
 
-Lied: „The Sea Gypsy“ · Text: „The Sea Gypsy“, Richard Hovey (1864–1900), aus „More Songs from Vagabondia“ (mit Bliss Carman), Boston, Copeland and Day 1896 (Projekt Gutenberg Nr. 18007, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1900), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1970; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die letzte Strophe „I must forth again to-morrow!“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
+Lied: „A Rover's Song“ · Text: „A Rover's Song“, Bliss Carman (1861–1929) und Richard Hovey (1864–1900), aus „Songs from Vagabondia“, Boston, Copeland and Day 1894 (Projekt Gutenberg Nr. 18238, Public Domain). Beide Autoren seit über 70 Jahren verstorben (gest. 1929 und 1900), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1999; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die zweite Strophe „Snowdrift of the mountains, / Spindrift of the sea … There be no such gypsies / Over earth as we“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
-Ein treibender Surf-Rock-Song auf das Fernweh, das beim Sonnenuntergang am Meer ausbricht.
+Ein treibender Surf-Rock-Song auf zwei Freunde, die zwischen Schnee und Gischt durch die Welt ziehen.
 
-Der Dichter: Richard Hovey (1864–1900), geboren in Normal, Illinois, schrieb das Dartmouth-Collegelied „Men of Dartmouth“. Mit seinem Wanderfreund Bliss Carman veröffentlichte er die „Vagabondia“-Bände, die das freie Leben auf der Straße feiern. Er starb mit 35 Jahren.
+Die Dichter: Der Kanadier Bliss Carman (1861–1929) aus Fredericton und der Amerikaner Richard Hovey (1864–1900) veröffentlichten gemeinsam die „Vagabondia“-Bände, die Freundschaft, Wandern und freies Leben feiern. Wer welches Gedicht schrieb, sagt das Buch nicht.
 
-Das Gedicht: Zwölf Verse Sehnsucht: Ein Schoner liegt draußen, die Segel glühen, das Herz ist schon an Bord Richtung „Islands of Desire“. Morgen muss der Dichter fort.
+Das Gedicht: Vier kurze Strophen, alle beginnen mit „Snowdrift of the mountains, / Spindrift of the sea“. Die Schätze der Welt werden geteilt; am Ende dürfen die anderen ihre Königreiche behalten, dem Sänger genügt Joscelyn.
 
-Musikstil: Hallende Gitarren und treibende Trommeln. Meer, Abendlicht und Aufbruch sind auch die Welt des Surf-Rock, und die kurzen Verse vertragen hohes Tempo.
+Musikstil: Hallende Gitarren und treibende Trommeln. Gischt, Freiheit und Aufbruch sind auch die Welt des Surf-Rock, und der Kehrvers steht schon im Gedicht.
 
 <details><summary>Liedtext für Suno</summary>
 
 ```
 [Verse 1]
-I am fevered with the sunset,
-I am fretful with the bay,
-For the wander-thirst is on me
-And my soul is in Cathay.
-
-[Verse 2]
-There's a schooner in the offing,
-With her topsails shot with fire,
-And my heart has gone aboard her
-For the Islands of Desire.
+Snowdrift of the mountains,
+Spindrift of the sea,
+We who down the border
+Rove from gloom to glee,—
 
 [Chorus]
-I must forth again to-morrow!
-With the sunset I must be
-Hull down on the trail of rapture
-In the wonder of the sea.
+Snowdrift of the mountains,
+Spindrift of the sea,
+There be no such gypsies
+Over earth as we.
+
+[Verse 2]
+Snowdrift of the mountains,
+Spindrift of the sea,
+Let us part the treasure
+Of the world in three.
+
+[Chorus]
+Snowdrift of the mountains,
+Spindrift of the sea,
+There be no such gypsies
+Over earth as we.
 
 [Guitar Solo]
 
-[Verse 1]
-I am fevered with the sunset,
-I am fretful with the bay,
-For the wander-thirst is on me
-And my soul is in Cathay.
-
-[Verse 2]
-There's a schooner in the offing,
-With her topsails shot with fire,
-And my heart has gone aboard her
-For the Islands of Desire.
+[Verse 3]
+Snowdrift of the mountains,
+Spindrift of the sea,
+You shall keep your kingdoms;
+Joscelyn for me!
 
 [Final Chorus]
-I must forth again to-morrow!
-With the sunset I must be
-Hull down on the trail of rapture
-In the wonder of the sea.
-I must forth again to-morrow!
-With the sunset I must be
-Hull down on the trail of rapture
-In the wonder of the sea.
+Snowdrift of the mountains,
+Spindrift of the sea,
+There be no such gypsies
+Over earth as we.
+Snowdrift of the mountains,
+Spindrift of the sea,
+There be no such gypsies
+Over earth as we.
 ```
 
 Stil: 1960s surf rock, 160 BPM, spring reverb twang guitar, tremolo picking, driving tom drums, combo organ, energetic male vocal, stacked beach harmonies, bright and restless
@@ -583,65 +583,61 @@ Stil: hyperpop, 150 BPM, glitchy bubblegum synths, distorted 808 bass, sparkling
 
 ---
 
-## 10 · I Sit and Sew – Trip-Hop (1990er)
+## 10 · Rapunzel – Trip-Hop (1990er)
 
-Lied: „I Sit and Sew“ · Text: „I Sit and Sew“, Alice Dunbar-Nelson (1875–1935), aus „A.M.E. Church Review“ 1918, hier nach „Negro Poets and Their Poems“, hrsg. von Robert T. Kerlin, Washington 1923 (Projekt Gutenberg Nr. 60003, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1935), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2005; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „But—I must sit and sew“ zusammen mit den ersten beiden Versen; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
+Lied: „Rapunzel“ · Text: „Rapunzel“, Adelaide Crapsey (1878–1914), aus „Verse“, Rochester 1915, hier nach der Ausgabe New York, Alfred A. Knopf 1926 (Projekt Gutenberg Nr. 63010, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1914), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1984; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „All day I wait and wait. … / Ah, who is there?“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
-Ein dunkler Trip-Hop-Song auf eine Frau, die im Ersten Weltkrieg helfen will und nur nähen darf.
+Ein dunkler Trip-Hop-Song auf Rapunzel, die in ihrem Turm wartet und nicht weiß, wer heraufkommt.
 
-Die Dichterin: Alice Dunbar-Nelson (1875–1935) aus New Orleans war Lehrerin, Journalistin und Kämpferin für das Frauenwahlrecht und gegen Lynchmorde. Ihr erster Mann war der Dichter Paul Laurence Dunbar.
+Die Dichterin: Adelaide Crapsey (1878–1914), geboren in Brooklyn, wuchs in Rochester auf und lehrte am College. Sie erfand das amerikanische Cinquain, eine Strophe aus fünf Versen. Ihr Band „Verse“ erschien erst nach ihrem frühen Tod.
 
-Das Gedicht: Drei Strophen zu sieben Versen, jede endet beim Nähen: erst als Pflicht, dann als Qual, zuletzt als Schrei „God, must I sit and sew?“. Dazwischen drängen die Bilder der Front in die stille Stube.
+Das Gedicht: Zwölf Verse aus Rapunzels Mund: Sie bürstet, wartet, hört Rufe und lässt das Haar hinab. Jede Strophe endet mit derselben bangen Frage „Ah, who is there?“; zuletzt fürchtet sie die Hexe.
 
-Musikstil: Ein schleppender Beat, gebaut wie das Rattern einer Nähmaschine. Die Gleichförmigkeit des Trip-Hop trägt die Monotonie der Arbeit, darüber staut sich die Verzweiflung.
+Musikstil: Ein schleppender Beat, der an Bürstenstriche erinnert, dazu tiefer Bass und unruhige Streicher. Die kreisende Musik passt zum Warten im Turm, die Spannung bleibt ungelöst wie im Gedicht.
 
 <details><summary>Liedtext für Suno</summary>
 
 ```
 [Verse 1]
-I sit and sew—a useless task it seems,
-My hands grown tired, my head weighed down with dreams—
-The panoply of war, the martial tread of men,
-Grim-faced, stern-eyed, gazing beyond the ken
-Of lesser souls, whose eyes have not seen Death,
-Nor learned to hold their lives but as a breath—
-
-[Chorus]
-But—I must sit and sew.
-I sit and sew—a useless task it seems,
-My hands grown tired, my head weighed down with dreams—
-But—I must sit and sew.
+All day, all day I brush
+My golden strands of hair;
+All day I wait and wait…
+Ah, who is there?
 
 [Verse 2]
-I sit and sew—my heart aches with desire—
-That pageant terrible, that fiercely pouring fire
-On wasted fields, and writhing grotesque things
-Once men. My soul in pity flings
-Appealing cries, yearning only to go
-There in that holocaust of hell, those fields of woe—
+Who calls?  Who calls?  The gold
+Ladder of my long hair
+I loose and wait… and wait…
+Ah, who is there?
 
 [Chorus]
-But—I must sit and sew.
-I sit and sew—a useless task it seems,
-My hands grown tired, my head weighed down with dreams—
-But—I must sit and sew.
+All day I wait and wait…
+Ah, who is there?
+All day I wait and wait…
+Ah, who is there?
 
-[Bridge]
-The little useless seam, the idle patch;
-Why dream I here beneath my homely thatch,
-When there they lie in sodden mud and rain,
-Pitifully calling me, the quick ones and the slain?
-You need me, Christ! It is no roseate dream
-That beckons me—this pretty futile seam,
+[Instrumental Break]
+
+[Verse 1]
+All day, all day I brush
+My golden strands of hair;
+All day I wait and wait…
+Ah, who is there?
+
+[Verse 3]
+She left at dawn… I am blind
+In the tangle of my long hair…
+Is it she? the witch? the witch?
+Ah, who is there?
 
 [Final Chorus]
-It stifles me—God, must I sit and sew?
-I sit and sew—a useless task it seems,
-My hands grown tired, my head weighed down with dreams—
-It stifles me—God, must I sit and sew?
+All day I wait and wait…
+Ah, who is there?
+Is it she? the witch? the witch?
+Ah, who is there?
 ```
 
-Stil: 1990s trip-hop, 82 BPM, rhythmic sewing machine percussion loop, dusty breakbeat, deep upright bass, tremolo guitar, melancholic strings, smoky restrained female vocal growing desperate, cinematic, dark
+Stil: 1990s trip-hop, 80 BPM, slow brushing rhythm loop, dusty breakbeat, deep upright bass, tremolo guitar, eerie strings, smoky restrained female vocal, uneasy, cinematic, dark fairytale
 
 </details>
 
@@ -838,61 +834,63 @@ Stil: modern americana country ballad, 76 BPM, fingerpicked acoustic guitar, ped
 
 ---
 
-## 14 · À Quoi Bon Dire – Lo-Fi / Bedroom-Pop (2010er)
+## 14 · Submerged – Lo-Fi / Bedroom-Pop (2010er)
 
-Lied: „À Quoi Bon Dire“ · Text: „À Quoi Bon Dire“, Charlotte Mew (1869–1928), aus „The Farmer’s Bride“, London, The Poetry Bookshop 1916, erweiterte Ausgabe 1921 (Projekt Gutenberg Nr. 71305, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1998; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die dritte Strophe „And one fine morning in a sunny lane“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
+Lied: „Submerged“ · Text: „Submerged“, Lola Ridge (1873–1941), aus „The Ghetto and Other Poems“, New York, B. W. Huebsch 1918 (Projekt Gutenberg Nr. 4332, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1941), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2011; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „Oh, could I now dive / Into the unexplored deeps of me“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
-Ein leiser Lo-Fi-Song auf eine Liebe, für die der Tod nur wie ein „Good-bye“ klang.
+Ein leiser Lo-Fi-Song auf den Wunsch, endlich in die eigene Tiefe zu tauchen.
 
-Die Dichterin: Charlotte Mew (1869–1928) aus London veröffentlichte wenig, wurde aber von Thomas Hardy und Virginia Woolf bewundert. Ihr Leben war von Armut und Krankheit in der Familie geprägt.
+Die Dichterin: Lola Ridge (1873–1941), geboren in Dublin, wuchs in Neuseeland und Australien auf und ging 1907 in die USA. In New York schrieb sie über Einwanderer und Arbeiter und gab die Zeitschriften „Others“ und „Broom“ mit heraus.
 
-Das Gedicht: Dreizehn Verse. Siebzehn Jahre nach dem Abschied glauben alle, er sei tot, nur sie nicht; alle sehen, dass sie alt ist, nur er nicht. Der französische Titel heißt „Wozu es sagen“.
+Das Gedicht: Dreizehn freie Verse: Das Ich kennt nur seine seichten, sicheren Stellen und fürchtet Stille und Abgrund. Dann kippt das Gedicht in den Wunsch, hinabzutauchen und das Beste ans Licht zu holen.
 
-Musikstil: Bandrauschen, E-Piano und eine fast geflüsterte Stimme. Das Gedicht spricht im Vertrauen zu einem Einzelnen, so nah und unfertig wie eine Aufnahme aus dem Schlafzimmer.
+Musikstil: Bandrauschen, E-Piano und eine fast geflüsterte Stimme wie unter Wasser. Das Gedicht ist ein Selbstgespräch, so nah und unfertig wie eine Aufnahme aus dem Schlafzimmer.
 
 <details><summary>Liedtext für Suno</summary>
 
 ```
 [Verse 1]
-Seventeen years ago you said
-Something that sounded like Good-bye;
-And everybody thinks that you are dead,
-But I.
-
-[Verse 2]
-So I, as I grow stiff and cold
-To this and that say Good-bye too;
-And everybody sees that I am old
-But you.
+I have known only my own shallows—
+Safe, plumbed places,
+Where I was wont to preen myself.
+But for the abyss
+I wanted a plank beneath
+And horizons…
 
 [Chorus]
-And one fine morning in a sunny lane
-Some boy and girl will meet and kiss and swear
-That nobody can love their way again
-While over there
-You will have smiled, I shall have tossed your hair.
-
-[Verse 1]
-Seventeen years ago you said
-Something that sounded like Good-bye;
-And everybody thinks that you are dead,
-But I.
+Oh, could I now dive
+Into the unexplored deeps of me—
+Oh, could I now dive
+Into the unexplored deeps of me—
 
 [Verse 2]
-So I, as I grow stiff and cold
-To this and that say Good-bye too;
-And everybody sees that I am old
-But you.
+I was afraid of the silence
+And the slipping toe-hold…
+
+[Chorus]
+Oh, could I now dive
+Into the unexplored deeps of me—
+Delve and bring up and give
+All that is submerged, encased, unfolded,
+That is yet the best.
+
+[Verse 1]
+I have known only my own shallows—
+Safe, plumbed places,
+Where I was wont to preen myself.
+But for the abyss
+I wanted a plank beneath
+And horizons…
 
 [Final Chorus]
-And one fine morning in a sunny lane
-Some boy and girl will meet and kiss and swear
-That nobody can love their way again
-While over there
-You will have smiled, I shall have tossed your hair.
+Oh, could I now dive
+Into the unexplored deeps of me—
+Delve and bring up and give
+All that is submerged, encased, unfolded,
+That is yet the best.
 ```
 
-Stil: lo-fi bedroom pop, 78 BPM, warm tape hiss, soft electric piano, muted nylon guitar, dusty mellow drum loop, intimate whispered female vocal, double-tracked harmonies, bittersweet, close and quiet
+Stil: lo-fi bedroom pop, 78 BPM, warm tape hiss, soft electric piano, muted nylon guitar, dusty mellow drum loop, underwater reverb, intimate whispered female vocal, double-tracked harmonies, bittersweet, close and quiet
 
 </details>
 

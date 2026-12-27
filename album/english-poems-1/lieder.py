@@ -5,9 +5,9 @@ Aufbau (bau): Zahlen von-bis = Verse des Gedichts (ab 1), R = Refrain; alles Ges
 import json, re, sys, pathlib
 Q = pathlib.Path(sys.argv[1]); HIER = pathlib.Path(__file__).resolve().parent
 ALBUM = 'English Poems bluejokes – Album 1: Lost Neon – Forgotten Poems, Modern Sounds'
-ALBUMTEXT = ('Fünfzehn wenig bekannte englischsprachige Gedichte von fünfzehn Dichterinnen und Dichtern des späten 19. und frühen 20. Jahrhunderts in modernen Stilen von den 1950ern bis heute: '
+ALBUMTEXT = ('Fünfzehn wenig bekannte englischsprachige Gedichte des späten 19. und frühen 20. Jahrhunderts in modernen Stilen von den 1950ern bis heute: '
  'von Disco, Ska, Punk und Surf über Trip-Hop, Drum and Bass und Gothic Metal bis zu Afrobeats, Hyperpop und Lo-Fi. '
- 'Die Stimmen kommen aus London, Dublin, New York, New Orleans, Louisville, Hyderabad, Jamaika und dem Land der Mohawk. '
+ 'Die Stimmen kommen aus London, Dublin, New York, Louisville, Hyderabad, Jamaika und dem Land der Mohawk. '
  'Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.\n\n'
  'Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). '
  'Wortlaut geprüft bei Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.')
@@ -62,14 +62,15 @@ lied(titel='Rain Music', autor='Joseph Seamon Cotter Jr.', geb=1895, gest=1919, 
  vita='Joseph Seamon Cotter Jr. (1895–1919) aus Louisville, Kentucky, war Sohn eines Dichters und arbeitete als Journalist. Seinen Band „The Band of Gideon“ (1918) schrieb er großenteils auf dem Krankenbett. Er starb mit 23 Jahren.',
  ged='Vier kurze Strophen: Die Erde ist eine alte Trommel, die Tropfen sind Trommelstöcke, und Gott ist der große Musiker, der neues Leben hervorruft.',
  mus='Trommeln, Shaker und warme Gitarren. Das ganze Gedicht handelt vom Trommeln, deshalb trägt hier die Perkussion das Lied.')
-lied(titel='The Sea Gypsy', autor='Richard Hovey', geb=1864, gest=1900, werk='„More Songs from Vagabondia“ (mit Bliss Carman), Boston, Copeland and Day 1896', pg=18007, start='I am fevered with the sunset,', n=12,
+lied(titel="A Rover's Song", autor='Bliss Carman und Richard Hovey', geb=1861, gest=1929, werk='„Songs from Vagabondia“, Boston, Copeland and Day 1894', pg=18238, start='Snowdrift of the mountains,', nach="A ROVER'S SONG.", n=16,
+ daten='Bliss Carman (1861–1929) und Richard Hovey (1864–1900)', rechte='Beide Autoren seit über 70 Jahren verstorben (gest. 1929 und 1900)', kopf='Die Dichter',
  g='male', stil='Surf-Rock (1960er)', style='1960s surf rock, 160 BPM, spring reverb twang guitar, tremolo picking, driving tom drums, combo organ, energetic male vocal, stacked beach harmonies, bright and restless',
- neg='rap, trap, synth pads, metal, slow ballad', bau=[('Verse 1','1-4'),('Verse 2','5-8'),('Chorus','9-12'),('Guitar Solo',''),('Verse 1','1-4'),('Verse 2','5-8'),('Final Chorus','9-12 9-12')],
- ref='die letzte Strophe „I must forth again to-morrow!“',
- satz='Ein treibender Surf-Rock-Song auf das Fernweh, das beim Sonnenuntergang am Meer ausbricht.',
- vita='Richard Hovey (1864–1900), geboren in Normal, Illinois, schrieb das Dartmouth-Collegelied „Men of Dartmouth“. Mit seinem Wanderfreund Bliss Carman veröffentlichte er die „Vagabondia“-Bände, die das freie Leben auf der Straße feiern. Er starb mit 35 Jahren.',
- ged='Zwölf Verse Sehnsucht: Ein Schoner liegt draußen, die Segel glühen, das Herz ist schon an Bord Richtung „Islands of Desire“. Morgen muss der Dichter fort.',
- mus='Hallende Gitarren und treibende Trommeln. Meer, Abendlicht und Aufbruch sind auch die Welt des Surf-Rock, und die kurzen Verse vertragen hohes Tempo.')
+ neg='rap, trap, synth pads, metal, slow ballad', bau=[('Verse 1','1-4'),('Chorus','5-8'),('Verse 2','9-12'),('Chorus','5-8'),('Guitar Solo',''),('Verse 3','13-16'),('Final Chorus','5-8 5-8')],
+ ref='die zweite Strophe „Snowdrift of the mountains, / Spindrift of the sea … There be no such gypsies / Over earth as we“',
+ satz='Ein treibender Surf-Rock-Song auf zwei Freunde, die zwischen Schnee und Gischt durch die Welt ziehen.',
+ vita='Der Kanadier Bliss Carman (1861–1929) aus Fredericton und der Amerikaner Richard Hovey (1864–1900) veröffentlichten gemeinsam die „Vagabondia“-Bände, die Freundschaft, Wandern und freies Leben feiern. Wer welches Gedicht schrieb, sagt das Buch nicht.',
+ ged='Vier kurze Strophen, alle beginnen mit „Snowdrift of the mountains, / Spindrift of the sea“. Die Schätze der Welt werden geteilt; am Ende dürfen die anderen ihre Königreiche behalten, dem Sänger genügt Joscelyn.',
+ mus='Hallende Gitarren und treibende Trommeln. Gischt, Freiheit und Aufbruch sind auch die Welt des Surf-Rock, und der Kehrvers steht schon im Gedicht.')
 lied(titel='The Eagle and the Mole', autor='Elinor Wylie', geb=1885, gest=1928, werk='„Nets to Catch the Wind“, New York, Harcourt, Brace and Company 1921', pg=6682, start='Avoid the reeking herd,', n=24, w=1,
  g='female', stil='Punkrock (Ende der 1970er)', style='late 1970s punk rock, 172 BPM, buzzsaw power chords, fast eighth-note bass, raw drums, snarling defiant female vocal, shouted gang chorus, garage production, short and furious',
  neg='synth pads, ballad, jazz, autotune, strings', bau=[('Verse 1','5-8'),('Chorus','1-4'),('Verse 2','9-12'),('Verse 3','13-16'),('Chorus','1-4'),('Bridge','17-20'),('Verse 4','21-24'),('Final Chorus','1-4 1-4')],
@@ -86,14 +87,14 @@ lied(titel='Overheard on a Saltmarsh', autor='Harold Monro', geb=1879, gest=1932
  vita='Harold Monro (1879–1932), in Brüssel als Sohn schottischer Eltern geboren, gründete 1913 in London den „Poetry Bookshop“. Er verlegte und förderte viele Dichter seiner Zeit, sein eigenes Werk geriet darüber in den Hintergrund.',
  ged='Ein belauschtes Gespräch im Salzsumpf, fast ohne Erzähler: Der Kobold bettelt, droht mit Geheul und schwärmt; die Nymphe hat die Perlen selbst vom Mond gestohlen und gibt sie nicht her.',
  mus='Glitzernde Synthies, übersteuerter Bass und zwei Stimmen. Das Künstliche und Überdrehte des Hyperpop passt zu grünem Glas, Mondlicht und Koboldgier; das knappe „No“ wird zum Hook.')
-lied(titel='I Sit and Sew', autor='Alice Dunbar-Nelson', geb=1875, gest=1935, werk='„A.M.E. Church Review“ 1918, hier nach „Negro Poets and Their Poems“, hrsg. von Robert T. Kerlin, Washington 1923', pg=60003, start='I sit and sew--a useless task it seems,', n=21, w=1,
- g='female', stil='Trip-Hop (1990er)', style='1990s trip-hop, 82 BPM, rhythmic sewing machine percussion loop, dusty breakbeat, deep upright bass, tremolo guitar, melancholic strings, smoky restrained female vocal growing desperate, cinematic, dark',
- neg='happy, EDM, country, metal, bright pop', bau=[('Verse 1','1-6'),('Chorus','7 1-2 7'),('Verse 2','8-13'),('Chorus','14 1-2 14'),('Bridge','15-20'),('Final Chorus','21 1-2 21')],
- ref='„But—I must sit and sew“ zusammen mit den ersten beiden Versen',
- satz='Ein dunkler Trip-Hop-Song auf eine Frau, die im Ersten Weltkrieg helfen will und nur nähen darf.',
- vita='Alice Dunbar-Nelson (1875–1935) aus New Orleans war Lehrerin, Journalistin und Kämpferin für das Frauenwahlrecht und gegen Lynchmorde. Ihr erster Mann war der Dichter Paul Laurence Dunbar.',
- ged='Drei Strophen zu sieben Versen, jede endet beim Nähen: erst als Pflicht, dann als Qual, zuletzt als Schrei „God, must I sit and sew?“. Dazwischen drängen die Bilder der Front in die stille Stube.',
- mus='Ein schleppender Beat, gebaut wie das Rattern einer Nähmaschine. Die Gleichförmigkeit des Trip-Hop trägt die Monotonie der Arbeit, darüber staut sich die Verzweiflung.')
+lied(titel='Rapunzel', autor='Adelaide Crapsey', geb=1878, gest=1914, werk='„Verse“, Rochester 1915, hier nach der Ausgabe New York, Alfred A. Knopf 1926', pg=63010, start='All day, all day I brush', n=12, w=1,
+ g='female', stil='Trip-Hop (1990er)', style='1990s trip-hop, 80 BPM, slow brushing rhythm loop, dusty breakbeat, deep upright bass, tremolo guitar, eerie strings, smoky restrained female vocal, uneasy, cinematic, dark fairytale',
+ neg='happy, EDM, country, metal, bright pop', bau=[('Verse 1','1-4'),('Verse 2','5-8'),('Chorus','3-4 3-4'),('Instrumental Break',''),('Verse 1','1-4'),('Verse 3','9-12'),('Final Chorus','3-4 11-12')],
+ ref='„All day I wait and wait. … / Ah, who is there?“',
+ satz='Ein dunkler Trip-Hop-Song auf Rapunzel, die in ihrem Turm wartet und nicht weiß, wer heraufkommt.',
+ vita='Adelaide Crapsey (1878–1914), geboren in Brooklyn, wuchs in Rochester auf und lehrte am College. Sie erfand das amerikanische Cinquain, eine Strophe aus fünf Versen. Ihr Band „Verse“ erschien erst nach ihrem frühen Tod.',
+ ged='Zwölf Verse aus Rapunzels Mund: Sie bürstet, wartet, hört Rufe und lässt das Haar hinab. Jede Strophe endet mit derselben bangen Frage „Ah, who is there?“; zuletzt fürchtet sie die Hexe.',
+ mus='Ein schleppender Beat, der an Bürstenstriche erinnert, dazu tiefer Bass und unruhige Streicher. Die kreisende Musik passt zum Warten im Turm, die Spannung bleibt ungelöst wie im Gedicht.')
 lied(titel='Haunted', autor='Don Marquis', geb=1878, gest=1937, werk='„Dreams and Dust“, New York, Harper & Brothers 1915', pg=458, start="A GHOST is the freak of a sick man's brain\\?", n=32,
  g='male', stil='Gothic Metal (1990er/2000er)', style='gothic metal, 140 BPM, heavy down-tuned riffs, double bass drums, pipe organ, haunting choir, deep theatrical male vocal, ghostly female backing vocal, horror atmosphere, big melodic chorus',
  neg='reggae, disco, happy, rap, acoustic folk', bau='HAUNTED',
@@ -118,14 +119,14 @@ lied(titel='You Will Not Come Again', autor='Dora Sigerson Shorter', geb=1866, g
  vita='Dora Sigerson Shorter (1866–1918) aus Dublin war Dichterin und Bildhauerin und gehörte zur irischen Literaturbewegung um Katharine Tynan. Nach ihrer Heirat mit dem Journalisten Clement Shorter lebte sie in England; in ihren Balladen blieb Irland ihr Thema.',
  ged='Drei Strophen mit Kehrvers: Grün, Blüten, Vögel und Lämmer kehren wieder. „In the cycle of change I alone am lone“ – nur das Ich bleibt zurück.',
  mus='Akustikgitarre, Pedal Steel und eine müde Stimme. Balladenton, Naturbilder und Kehrvers verbinden irisches Volkslied und Country seit jeher.')
-lied(titel='À Quoi Bon Dire', autor='Charlotte Mew', geb=1869, gest=1928, werk='„The Farmer’s Bride“, London, The Poetry Bookshop 1916, erweiterte Ausgabe 1921', pg=71305, start='Seventeen years ago you said', n=13, w=1,
- g='female', stil='Lo-Fi / Bedroom-Pop (2010er)', style='lo-fi bedroom pop, 78 BPM, warm tape hiss, soft electric piano, muted nylon guitar, dusty mellow drum loop, intimate whispered female vocal, double-tracked harmonies, bittersweet, close and quiet',
- neg='metal, EDM, big drums, brass, belting', bau=[('Verse 1','1-4'),('Verse 2','5-8'),('Chorus','9-13'),('Verse 1','1-4'),('Verse 2','5-8'),('Final Chorus','9-13')],
- ref='die dritte Strophe „And one fine morning in a sunny lane“',
- satz='Ein leiser Lo-Fi-Song auf eine Liebe, für die der Tod nur wie ein „Good-bye“ klang.',
- vita='Charlotte Mew (1869–1928) aus London veröffentlichte wenig, wurde aber von Thomas Hardy und Virginia Woolf bewundert. Ihr Leben war von Armut und Krankheit in der Familie geprägt.',
- ged='Dreizehn Verse. Siebzehn Jahre nach dem Abschied glauben alle, er sei tot, nur sie nicht; alle sehen, dass sie alt ist, nur er nicht. Der französische Titel heißt „Wozu es sagen“.',
- mus='Bandrauschen, E-Piano und eine fast geflüsterte Stimme. Das Gedicht spricht im Vertrauen zu einem Einzelnen, so nah und unfertig wie eine Aufnahme aus dem Schlafzimmer.')
+lied(titel='Submerged', autor='Lola Ridge', geb=1873, gest=1941, werk='„The Ghetto and Other Poems“, New York, B. W. Huebsch 1918', pg=4332, start='I have known only my own shallows', n=13, w=1,
+ g='female', stil='Lo-Fi / Bedroom-Pop (2010er)', style='lo-fi bedroom pop, 78 BPM, warm tape hiss, soft electric piano, muted nylon guitar, dusty mellow drum loop, underwater reverb, intimate whispered female vocal, double-tracked harmonies, bittersweet, close and quiet',
+ neg='metal, EDM, big drums, brass, belting', bau=[('Verse 1','1-6'),('Chorus','9-10 9-10'),('Verse 2','7-8'),('Chorus','9-13'),('Verse 1','1-6'),('Final Chorus','9-13')],
+ ref='„Oh, could I now dive / Into the unexplored deeps of me“',
+ satz='Ein leiser Lo-Fi-Song auf den Wunsch, endlich in die eigene Tiefe zu tauchen.',
+ vita='Lola Ridge (1873–1941), geboren in Dublin, wuchs in Neuseeland und Australien auf und ging 1907 in die USA. In New York schrieb sie über Einwanderer und Arbeiter und gab die Zeitschriften „Others“ und „Broom“ mit heraus.',
+ ged='Dreizehn freie Verse: Das Ich kennt nur seine seichten, sicheren Stellen und fürchtet Stille und Abgrund. Dann kippt das Gedicht in den Wunsch, hinabzutauchen und das Beste ans Licht zu holen.',
+ mus='Bandrauschen, E-Piano und eine fast geflüsterte Stimme wie unter Wasser. Das Gedicht ist ein Selbstgespräch, so nah und unfertig wie eine Aufnahme aus dem Schlafzimmer.')
 lied(titel='Dregs', autor='Ernest Dowson', geb=1867, gest=1900, werk='„Decorations“, London, Leonard Smithers 1899, hier nach „The Poems and Prose of Ernest Dowson“', pg=8497, start='The fire is out, and spent the warmth thereof', n=11,
  g='male', stil='Jazz-Ballade (1950er)', style='1950s smoky jazz ballad, 66 BPM, brushed drums, upright bass, muted trumpet, late-night piano, weary baritone crooner, closing-time bar atmosphere, slow fade, intimate',
  neg='EDM, metal, trap, choir, uptempo', bau=[('Verse 1','1-6'),('Chorus','2 11'),('Muted Trumpet Solo',''),('Verse 2','7-10'),('Final Chorus','11 2 11')],
@@ -137,7 +138,9 @@ lied(titel='Dregs', autor='Ernest Dowson', geb=1867, gest=1900, werk='„Decorat
 
 def quelle(l):
     t = (Q/f"{l['pg']}.txt").read_text(encoding='utf-8-sig').replace('\r', '')
-    z = t.split('\n'); i = next(i for i, x in reversed(list(enumerate(z))) if re.match(r'\s*'+l['start'], x))
+    z = t.split('\n'); treffer = [i for i, x in enumerate(z) if re.match(r'\s*'+l['start'], x)]
+    ab = max((i for i, x in enumerate(z) if x.strip() == l['nach']), default=0) if l.get('nach') else None
+    i = treffer[-1] if ab is None else next(i for i in treffer if i > ab)
     if l['titel'] == 'Overheard on a Saltmarsh':
         v = [x.strip() for x in z[i:i+45]]; v = v[:next(k for k, x in enumerate(v) if x == 'HAROLD MONRO')]
         return [x for x in v if x and not x.startswith('[')]
@@ -145,7 +148,7 @@ def quelle(l):
     if 'hate!' in v: k = v.index('hate!'); v[k-1:k+1] = [v[k-1]+' hate!']    # im Druck umbrochener Vers
     return v[:l['n']]
 def sing(v):   # nur Satzzeichen und Versalien des Erstdrucks fuer Suno, kein Wort geaendert
-    v = v.replace('--', '—'); m = re.match(r'(A )?([A-Z]{2,})\b', v)
+    v = re.sub(r'(\s?\.){3,}', '…', v.replace('--', '—')); m = re.match(r'(A )?([A-Z]{2,})\b', v)
     return v.replace(m[2], m[2].capitalize() if not m[1] else m[2].lower(), 1) if m else v
 def baue(l, v):
     if l['bau'] == 'SALTMARSH':
@@ -176,10 +179,10 @@ if __name__ == '__main__':
         assert not fehlt, (l['titel'], fehlt)
         text = '\n\n'.join('\n'.join([f'[{n}]']+[sing(x) for x in z]) for n, z in teile)
         wer = 'Autorin' if l.get('w') else 'Autor'
-        cap = (f"Lied: „{l['titel']}“ · Text: „{l['titel']}“, {l['autor']} ({l['geb']}–{l['gest']}), aus {l['werk']} (Projekt Gutenberg Nr. {l['pg']}, Public Domain). "
-          f"{wer} seit über 70 Jahren verstorben (gest. {l['gest']}), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf {l['gest']+70}; auch in den USA frei, da vor 1931 veröffentlicht). "
+        cap = (f"Lied: „{l['titel']}“ · Text: „{l['titel']}“, {l.get('daten') or l['autor']+' ('+str(l['geb'])+'–'+str(l['gest'])+')'}, aus {l['werk']} (Projekt Gutenberg Nr. {l['pg']}, Public Domain). "
+          f"{l.get('rechte') or wer+' seit über 70 Jahren verstorben (gest. '+str(l['gest'])+')'}, daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf {l['gest']+70}; auch in den USA frei, da vor 1931 veröffentlicht). "
           f"Wortlaut unverändert; als Refrain wiederholt: {l['ref']}; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.\n\n"
-          f"{l['satz']}\n\n{'Die Dichterin' if l.get('w') else 'Der Dichter'}: {l['vita']}\n\nDas Gedicht: {l['ged']}\n\nMusikstil: {l['mus']}")
+          f"{l['satz']}\n\n{l.get('kopf') or ('Die Dichterin' if l.get('w') else 'Der Dichter')}: {l['vita']}\n\nDas Gedicht: {l['ged']}\n\nMusikstil: {l['mus']}")
         js.append(dict(nr=nr, title=f"{l['titel']} – {l['autor']}", stil=l['stil'], style=l['style'], negative_style=l['neg'], vocal_gender=l['g'], lyrics=text, beschreibung=cap, gedicht=v))
         md += ['---', '', f"## {nr} · {l['titel']} – {l['stil']}", '', cap, '', '<details><summary>Liedtext für Suno</summary>', '', '```', text, '```', '', f"Stil: {l['style']}", '', '</details>', '']
         print(f"{nr:2} {l['titel']:32} {len(v):2} Verse, gesungen {sum(len(z) for _, z in teile):2}, {len(re.sub(r'\[.*?\]', '', text).split()):3} Wörter, Beschreibung {len(cap)} Zeichen | {l['stil']}")

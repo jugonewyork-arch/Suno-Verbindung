@@ -67,6 +67,8 @@ Out to the open sea!
 O there's not in the world a way
 To feel so wildly free!
 The sea alone is home!
+
+[Instrumental Outro]
 ```
 
 Stil: 2000s indie rock, 138 BPM, jangly driving guitars, pumping bass, big open drums, soaring male vocal, gang shouts, wind in the sails, euphoric
@@ -132,6 +134,8 @@ A grey sea lashed with foam—
 But, Oh, to take the drift of it,
 To know the surge and lift of it,
 And 'tis I am longing for it as the homeless long for home.
+
+[Instrumental Outro]
 ```
 
 Stil: 1990s celtic pop rock, 96 BPM, 6/8 lilt, acoustic guitar, electric guitar swells, tin whistle, warm bass, rolling drums, yearning clear female vocal, lush harmonies
@@ -196,6 +200,8 @@ And in my heart the kiss
 That longing dreams upon.
 And in my heart the face
 That I shall see no more.
+
+[Instrumental Outro]
 ```
 
 Stil: 1980s cold wave post-punk, 112 BPM, chorus-drenched bass lead, icy synth, sparse drum machine, distant reverb guitar, low melancholic male baritone, bleak coastline
@@ -256,6 +262,8 @@ Flag of my birth, my liberty, my hope,
 I see thee at the masthead, joyous one!
 Flag of my birth, my liberty, my hope,
 I see thee at the masthead, joyous one!
+
+[Instrumental Outro]
 ```
 
 Stil: 1990s dub, 88 BPM, heavy sub bass, echoing snare, dockside clanks, melodica, tape delay, half-sung smoky female vocal, foggy harbour, hypnotic
@@ -328,6 +336,8 @@ To lie where the slow tide creeps hither and fro
 And the shifting sand laps me around, for I know
 That my gallant old crew are in Port long ago —
 For ever at peace with the sea!
+
+[Instrumental Outro]
 ```
 
 Stil: folk metal sea shanty, 150 BPM, galloping distorted guitars, accordion, fiddle, pounding drums, rough male lead vocal, roaring call and response crew choir, defiant
@@ -396,6 +406,8 @@ Who give to it meaning and colour and passion and life!
 For what is the Sea without ships?
 And what is the flesh without soul?
 And what is a world without love?
+
+[Instrumental Outro]
 ```
 
 Stil: 1980s heartland rock, 122 BPM, ringing electric guitars, organ, steady drums, saxophone lift, raspy passionate male vocal, wide open, building
@@ -466,6 +478,8 @@ All my heart is in its verges,
 And the sea wind is my home.
 All my heart is in its verges,
 And the sea wind is my home.
+
+[Instrumental Outro]
 ```
 
 Stil: synthwave, 104 BPM, pulsing analog bass, gated reverb drums, wide neon pads, arpeggiator like waves, smooth dreamy male vocal, nostalgic night drive along the coast
@@ -540,6 +554,8 @@ But now I fear and pray all things for you,
 How many dangers be!
 I set my wheel aside, what can I do
 When you are on the sea?
+
+[Instrumental Outro]
 ```
 
 Stil: dark folktronica, 82 BPM, fingerpicked guitar, spinning-wheel like ticking percussion, low drones, glitchy beats, cello, fragile intimate female vocal, growing dread
@@ -609,6 +625,8 @@ On shore are longing eyes,
 And the far horizon's haunting dream
 Of ships that sail the skies.
 Sea-mist and dreams alone.
+
+[Instrumental Outro]
 ```
 
 Stil: 1990s dream pop, 90 BPM, shimmering tremolo guitars, soft drum loop, deep round bass, glockenspiel, airy female vocal with whispered male echo, moonlit, floating
@@ -681,6 +699,8 @@ Let me be, let me be,
 For my lot is cast:
 Land or sea all's one to me,
 And sail it slow or fast.
+
+[Instrumental Outro]
 ```
 
 Stil: 1990s trip-hop, 76 BPM, dusty slow breakbeat, vinyl crackle, minor-key strings, deep bass, lonely Rhodes, resigned smoky female vocal, noir
@@ -749,6 +769,8 @@ On the horizon’s nearing line,
 Where the sky rests, a visible wall.
 Grey in the offing, I divine
 The sails that fly before the squall.
+
+[Instrumental Outro]
 ```
 
 Stil: atmospheric drum and bass, 172 BPM, rushing breakbeats, rumbling sub bass, stormy synth swells, distant thunder, ethereal soaring female vocal, tension before the storm
@@ -813,6 +835,8 @@ As thou sinkest, and sinkest for aye,
 Deeper down in the bottomless sea.
 Sink, sink, oh corpse, still sink,
 Far down in the bottomless sea,
+
+[Instrumental Outro]
 ```
 
 Stil: epic doom metal, 60 BPM, crushing slow downtuned riffs, tolling bell, deep mournful clean male vocal, low monk-like choir, funeral at sea, vast
@@ -879,6 +903,8 @@ Fearful lest some barque be borne
 In wake of the wraith (ah, hearts that mourn!)
 Through the power of its fatal spell
 Into the yawn of the gulfs of Hell.
+
+[Instrumental Outro]
 ```
 
 Stil: 1980s gothic rock, 126 BPM, flanged guitars, driving bass, drum machine with huge reverb, organ, deep dramatic male baritone, ghostly female choir, foggy and ominous
@@ -943,6 +969,8 @@ Leaving a strange grey silence when they go,—
 The silence of the sands when tides are low.
 And, yellowing along the harbour's breast,
 The light is leaping shoreward from the west.
+
+[Instrumental Outro]
 ```
 
 Stil: chillwave, 84 BPM, hazy warm synths, lo-fi drum loop, soft tape wobble, mellow electric guitar, distant children and gulls, relaxed tender female vocal, late summer glow
@@ -1001,6 +1029,8 @@ An’ him no more to me nor me to him
 Than the wind goin’ over my hand.
 An’ him no more to me nor me to him
 Than the wind goin’ over my hand.
+
+[Instrumental Outro]
 ```
 
 Stil: minimal piano pop, 70 BPM, sparse felt piano, soft sub bass, faint waves, close-miked bare female vocal with gentle English country accent, heartbreaking restraint, long silences

@@ -127,4 +127,7 @@ A = {
 'Lola Ridge': ('1873–1941', 1, 'Lola Ridge wurde in Dublin geboren, wuchs in Neuseeland auf und lebte arm in New York, wo sie über Arbeiter, Einwanderer und Unrecht schrieb.'),
 'Thomas Hardy': ('1840–1928', 0, 'Thomas Hardy aus Dorset wurde mit Romanen wie „Tess“ berühmt und schrieb danach fast nur noch Gedichte, etwa tausend, viele davon kaum bekannt.'),
 'Ernest Dowson': ('1867–1900', 0, 'Ernest Dowson, Dichter der Londoner Dekadenz, arbeitete im Dock seines Vaters und starb verarmt mit 32 Jahren.'),
+'Dhan Gopal Mukerji': ('1890–1936', 0, 'Dhan Gopal Mukerji kam als Student aus Bengalen nach Kalifornien und war einer der ersten indischen Schriftsteller, die in Amerika Erfolg hatten.'),
+'Richard Hovey und Bliss Carman': ('1864–1900 und 1861–1929', 0, 'Richard Hovey und Bliss Carman feierten in ihren gemeinsamen „Vagabondia“-Bänden das freie Wanderleben und wurden damit zu Idolen der Studenten.'),
+'Amy Levy': ('1861–1889', 1, 'Amy Levy war eine der ersten jüdischen Studentinnen in Cambridge und liebte das Großstadtleben. Sie starb mit 27 Jahren, kurz bevor ihr Band „A London Plane-Tree“ erschien.'),
 }

@@ -632,7 +632,7 @@ Of dreams when toil is done.
 [End]
 ```
 
-Stil: warm dub reggae, 74 BPM, deep rolling bass, echoing guitar skank, melodica, spacious delay, gentle hopeful male vocal, moonlit field
+Stil: warm dub reggae, 74 BPM, deep rolling bass, echoing offbeat guitar, melodica, spacious delay, gentle hopeful male vocal, moonlit field
 
 </details>
 

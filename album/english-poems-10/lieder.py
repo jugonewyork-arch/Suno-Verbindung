@@ -42,7 +42,7 @@ L = [
  'V1-4 C5-8 I V1-4 F5-8', 'Ein unheimlicher Minimal-Synth-Song auf einen Dieb, der nur den Frieden stahl.',
  'Jemand stand im Zimmer, schlug mit etwas Dunklem zu, und niemand hörte den Schrei. Am Morgen fehlt nichts, außer der inneren Ruhe.', 'Minimal Synth mit einer einzigen kalten Basslinie.'),
 ('A Net to Snare the Moonlight', 'Vachel Lindsay', '„General William Booth Enters into Heaven“, New York 1913', '424:2408', 16, 'm', 'Dub Reggae',
- 'warm dub reggae, 74 BPM, deep rolling bass, echoing guitar skank, melodica, spacious delay, gentle hopeful male vocal, moonlit field', 'metal, EDM, country, dark',
+ 'warm dub reggae, 74 BPM, deep rolling bass, echoing offbeat guitar, melodica, spacious delay, gentle hopeful male vocal, moonlit field', 'metal, EDM, country, dark',
  'V1-4 V5-8 V9-12 C13-16 I V1-4 F13-16', 'Ein sanfter Dub-Song auf ein Stück Land für jeden Menschen.',
  'Regen, Tau und Mondlicht gehören allen. Darum soll auch jeder Arme eine Wiese haben, tagsüber zum Arbeiten und nachts zum Träumen.', 'Dub Reggae mit Melodica und viel Echo.'),
 ('Night’s Mardi Gras', 'Edward J. Wheeler', LB, '1165:6597', 14, 'm', 'Nu-Disco',

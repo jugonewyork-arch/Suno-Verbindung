@@ -7,7 +7,7 @@ Modell v6.1 ohne Max Mode, 10 Credits je Lied (zwei Fassungen). Fett = vorläufi
 |---|---|---|---|
 | 1 | No Master – William Morris | **719ad73d-24b6-46b4-8cda-6eec202e8c05** | 346c2b7c-5158-482b-abbd-b190b2cdf87a |
 | 2 | There Was Crimson Clash of War – Stephen Crane | **694e797d-4923-4e18-8054-520162e4cc73** | 80a5b09b-38f5-4462-8119-90fdbd4e1fb8 |
-| 3 | Songs for the People – Frances E. W. Harper | **2ad65b25-9d52-4a0d-a088-ba5dcdbc1675** | 642c49d0-36d3-4709-af25-c589001a6c9f |
+| 3 | At the Closed Gate of Justice – James D. Corrothers | **d4d2bee8-202c-4139-8173-b154b1c04176** | c25f5862-136f-4f99-99de-557db639e441 |
 | 4 | Excuse Me, Muse – Adolf Wolff | **387782c1-aa29-4318-86a6-fa0e164bda2a** | 28d22edd-0c49-4017-82b8-b2235049f548 |
 | 5 | Fuel – Lola Ridge | **332118fe-de2b-405e-b3b7-02f083739e47** | 76c3e928-f008-43f3-9ac5-37578f4a2ccf |
 | 6 | In the Pit – Francis Adams | **fa896308-cedc-4ee7-832e-c41c9b6984e8** | 7fbbcbc8-13cb-43c9-af5b-bbd7c143a14b |

@@ -23,3 +23,6 @@ Fett = vorläufig in der Playlist (Auswahl nach Sunos Höranalyse; die endgülti
 
 Von Sunos Filter abgelehnt („copyrighted material“, nicht berechnet) und ersetzt: The Sea Gypsy (Hovey) → A Rover's Song,
 I Sit and Sew (Dunbar-Nelson) → Rapunzel, À Quoi Bon Dire (Mew) → Submerged. Kosten bisher: 120 Credits.
+
+Captions: am 27. Dezember 2026 direkt in Suno eingetragen (Werkzeug `audio-edit`, Feld `caption`, höchstens 500 Zeichen), bei beiden Fassungen
+der 12 erzeugten Lieder. Kurztexte in `beschreibungen.md`. Für 7, 10 und 14 nach der Erzeugung nachtragen.

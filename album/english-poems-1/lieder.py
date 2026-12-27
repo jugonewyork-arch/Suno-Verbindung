@@ -136,6 +136,12 @@ lied(titel='Dregs', autor='Ernest Dowson', geb=1867, gest=1900, werk='„Decorat
  ged='Das Feuer ist aus, der Wein getrunken, der Rest bitter. Geister gehen mit, eine Geliebte, vielleicht ein Freund. Man wartet, dass der Vorhang fällt. Darum steht das Lied am Schluss des Albums.',
  mus='Besen, Kontrabass und gedämpfte Trompete. Letzte Runde, leere Bar: Dafür hat das 20. Jahrhundert die Jazz-Ballade erfunden.')
 
+KURZ = {    # Erscheinungsort und -jahr ohne Verlag, nur fuer die Suno-Caption
+ 'On Broadway': '„Harlem Shadows“, New York 1922', "Madam Life's a Piece in Bloom": '„Poems“, London, Ausgabe 1907', 'Ballade of an Omnibus': '„A London Plane-Tree“, London 1889',
+ 'The Absinthe Drinker': '„Silhouettes“, London 1896', 'Palanquin Bearers': '„The Golden Threshold“, London 1905', 'Rain Music': '„The Book of American Negro Poetry“, New York 1922',
+ "A Rover's Song": '„Songs from Vagabondia“, Boston 1894', 'The Eagle and the Mole': '„Nets to Catch the Wind“, New York 1921', 'Overheard on a Saltmarsh': '„The Year’s at the Spring“, London 1920',
+ 'Rapunzel': '„Verse“, Ausgabe New York 1926', 'Haunted': '„Dreams and Dust“, New York 1915', 'The Train Dogs': '„Flint and Feather“, Toronto, Ausgabe 1917',
+ 'You Will Not Come Again': '„The Fairy Changeling“, London 1898', 'Submerged': '„The Ghetto and Other Poems“, New York 1918', 'Dregs': '„Decorations“, London 1899'}
 def quelle(l):
     t = (Q/f"{l['pg']}.txt").read_text(encoding='utf-8-sig').replace('\r', '')
     z = t.split('\n'); treffer = [i for i, x in enumerate(z) if re.match(r'\s*'+l['start'], x)]
@@ -183,8 +189,11 @@ if __name__ == '__main__':
           f"{l.get('rechte') or wer+' seit über 70 Jahren verstorben (gest. '+str(l['gest'])+')'}, daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf {l['gest']+70}; auch in den USA frei, da vor 1931 veröffentlicht). "
           f"Wortlaut unverändert; als Refrain wiederholt: {l['ref']}; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.\n\n"
           f"{l['satz']}\n\n{l.get('kopf') or ('Die Dichterin' if l.get('w') else 'Der Dichter')}: {l['vita']}\n\nDas Gedicht: {l['ged']}\n\nMusikstil: {l['mus']}")
-        js.append(dict(nr=nr, title=f"{l['titel']} – {l['autor']}", stil=l['stil'], style=l['style'], negative_style=l['neg'], vocal_gender=l['g'], lyrics=text, beschreibung=cap, gedicht=v))
-        md += ['---', '', f"## {nr} · {l['titel']} – {l['stil']}", '', cap, '', '<details><summary>Liedtext für Suno</summary>', '', '```', text, '```', '', f"Stil: {l['style']}", '', '</details>', '']
+        kurz = (f"Lied: „{l['titel']}“ · Text: „{l['titel']}“, {l.get('daten') or l['autor']+' ('+str(l['geb'])+'–'+str(l['gest'])+')'}, aus {KURZ.get(l['titel'], l['werk'])} (Projekt Gutenberg Nr. {l['pg']}, Public Domain). "
+          f"{l.get('rechte') or wer+' seit über 70 Jahren verstorben (gest. '+str(l['gest'])+')'}, daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.\n\n{l['satz']}")
+        assert len(kurz) <= 500, (l['titel'], len(kurz))    # Grenze der Suno-Caption
+        js.append(dict(caption=kurz, nr=nr, title=f"{l['titel']} – {l['autor']}", stil=l['stil'], style=l['style'], negative_style=l['neg'], vocal_gender=l['g'], lyrics=text, beschreibung=cap, gedicht=v))
+        md += ['---', '', f"## {nr} · {l['titel']} – {l['stil']}", '', '**Caption in Suno (höchstens 500 Zeichen):**', '', kurz, '', '**Ausführliche Beschreibung:**', '', cap, '', '<details><summary>Liedtext für Suno</summary>', '', '```', text, '```', '', f"Stil: {l['style']}", '', '</details>', '']
         print(f"{nr:2} {l['titel']:32} {len(v):2} Verse, gesungen {sum(len(z) for _, z in teile):2}, {len(re.sub(r'\[.*?\]', '', text).split()):3} Wörter, Beschreibung {len(cap)} Zeichen | {l['stil']}")
     print('Playlisttext', len(ALBUMTEXT), 'Titel', len(ALBUM))
     (HIER/'lieder.json').write_text(json.dumps(dict(album=ALBUM, albumtext=ALBUMTEXT, lieder=js), ensure_ascii=False, indent=1)+'\n'); (HIER/'beschreibungen.md').write_text('\n'.join(md))

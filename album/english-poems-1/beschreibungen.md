@@ -8,6 +8,14 @@ Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 6
 
 ## 1 · On Broadway – Disco (1970er)
 
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „On Broadway“ · Text: „On Broadway“, Claude McKay (1890–1948), aus „Harlem Shadows“, New York 1922 (Projekt Gutenberg Nr. 64989, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1948), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein glitzernder Disco-Song auf die Einsamkeit mitten im Lichtermeer des Broadway.
+
+**Ausführliche Beschreibung:**
+
 Lied: „On Broadway“ · Text: „On Broadway“, Claude McKay (1890–1948), aus „Harlem Shadows“, New York, Harcourt, Brace and Company 1922 (Projekt Gutenberg Nr. 64989, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1948), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2018; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die Schlusszeilen „Oh wonderful is Broadway—only / My heart, my heart is lonely“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
 Ein glitzernder Disco-Song auf die Einsamkeit mitten im Lichtermeer des Broadway.
@@ -63,6 +71,14 @@ Stil: 1970s disco, 118 BPM, four-on-the-floor drums, octave bass line, lush stri
 ---
 
 ## 2 · Madam Life's a Piece in Bloom – Electro-Swing (2000er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Madam Life's a Piece in Bloom“ · Text: „Madam Life's a Piece in Bloom“, William Ernest Henley (1849–1903), aus „Poems“, London, Ausgabe 1907 (Projekt Gutenberg Nr. 1568, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1903), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein frecher Electro-Swing auf das Leben als verführerische Dame und den Tod als Schläger im Treppenhaus.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Madam Life's a Piece in Bloom“ · Text: „Madam Life's a Piece in Bloom“, William Ernest Henley (1849–1903), aus „Poems“ (Abteilung „Echoes“), London, David Nutt, Ausgabe 1907 (Projekt Gutenberg Nr. 1568, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1903), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1973; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die erste Strophe; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -123,6 +139,14 @@ Stil: electro swing, 124 BPM, vintage big band brass samples, clarinet, upright 
 ---
 
 ## 3 · Ballade of an Omnibus – Ska / Two-Tone (um 1980)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Ballade of an Omnibus“ · Text: „Ballade of an Omnibus“, Amy Levy (1861–1889), aus „A London Plane-Tree“, London 1889 (Projekt Gutenberg Nr. 56974, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1889), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein gut gelaunter Ska auf das Glück, oben auf dem Londoner Pferdebus zu sitzen statt in der Kutsche der Reichen.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Ballade of an Omnibus“ · Text: „Ballade of an Omnibus“, Amy Levy (1861–1889), aus „A London Plane-Tree, and Other Verse“, London, T. Fisher Unwin 1889 (Projekt Gutenberg Nr. 56974, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1889), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1959; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „I envy not the rich and great … An omnibus suffices me“ aus der ersten Strophe; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -191,6 +215,14 @@ Stil: two-tone ska revival, 150 BPM, offbeat guitar upstrokes, walking bass, org
 
 ## 4 · The Absinthe Drinker – Dream-Pop / Shoegaze (um 1990)
 
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „The Absinthe Drinker“ · Text: „The Absinthe Drinker“, Arthur Symons (1865–1945), aus „Silhouettes“, London 1896 (Projekt Gutenberg Nr. 29531, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1945), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein schwebender Dream-Pop-Song auf den Rausch, in dem die Welt fern und unwirklich wird.
+
+**Ausführliche Beschreibung:**
+
 Lied: „The Absinthe Drinker“ · Text: „The Absinthe Drinker“, Arthur Symons (1865–1945), aus „Silhouettes“, 2. Auflage, London, Leonard Smithers 1896 (Projekt Gutenberg Nr. 29531, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1945), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2015; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „The world is very fair. The hours are all / Linked in a dance of mere forgetfulness“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
 Ein schwebender Dream-Pop-Song auf den Rausch, in dem die Welt fern und unwirklich wird.
@@ -242,6 +274,14 @@ Stil: dream pop, shoegaze, 84 BPM, washed-out reverb guitars, slow hazy drums, d
 ---
 
 ## 5 · Palanquin Bearers – Indische Folktronica (2000er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Palanquin Bearers“ · Text: „Palanquin Bearers“, Sarojini Naidu (1879–1949), aus „The Golden Threshold“, London 1905 (Projekt Gutenberg Nr. 680, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1949), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein wiegender Folktronica-Song auf eine Braut, die in einer Sänfte wie eine Perle an der Schnur getragen wird.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Palanquin Bearers“ · Text: „Palanquin Bearers“, Sarojini Naidu (1879–1949), aus „The Golden Threshold“, London, William Heinemann 1905 (Projekt Gutenberg Nr. 680, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1949), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2019; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „Gaily, O gaily we glide and we sing, / We bear her along like a pearl on a string“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -298,6 +338,14 @@ Stil: Indian folktronica, 100 BPM, 6/8 swaying groove, tabla, bansuri flute, sit
 ---
 
 ## 6 · Rain Music – Afrobeats (2010er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Rain Music“ · Text: „Rain Music“, Joseph Seamon Cotter Jr. (1895–1919), aus „The Book of American Negro Poetry“, New York 1922 (Projekt Gutenberg Nr. 11986, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1919), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein federnder Afrobeats-Song auf den Regen, der mit silbernen Stöcken die Erde trommelt.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Rain Music“ · Text: „Rain Music“, Joseph Seamon Cotter Jr. (1895–1919), aus „The Book of American Negro Poetry“, hrsg. von James Weldon Johnson, New York, Harcourt, Brace and Company 1922 (Projekt Gutenberg Nr. 11986, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1919), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1989; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die zweite Strophe „Slender, silvery drumsticks“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -365,6 +413,14 @@ Stil: afrobeats, 104 BPM, log drum, shakers, talking drum, congas, mellow electr
 
 ## 7 · A Rover's Song – Surf-Rock (1960er)
 
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „A Rover's Song“ · Text: „A Rover's Song“, Bliss Carman (1861–1929) und Richard Hovey (1864–1900), aus „Songs from Vagabondia“, Boston 1894 (Projekt Gutenberg Nr. 18238, Public Domain). Beide Autoren seit über 70 Jahren verstorben (gest. 1929 und 1900), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein treibender Surf-Rock-Song auf zwei Freunde, die zwischen Schnee und Gischt durch die Welt ziehen.
+
+**Ausführliche Beschreibung:**
+
 Lied: „A Rover's Song“ · Text: „A Rover's Song“, Bliss Carman (1861–1929) und Richard Hovey (1864–1900), aus „Songs from Vagabondia“, Boston, Copeland and Day 1894 (Projekt Gutenberg Nr. 18238, Public Domain). Beide Autoren seit über 70 Jahren verstorben (gest. 1929 und 1900), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1999; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die zweite Strophe „Snowdrift of the mountains, / Spindrift of the sea … There be no such gypsies / Over earth as we“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
 Ein treibender Surf-Rock-Song auf zwei Freunde, die zwischen Schnee und Gischt durch die Welt ziehen.
@@ -428,6 +484,14 @@ Stil: 1960s surf rock, 160 BPM, spring reverb twang guitar, tremolo picking, dri
 ---
 
 ## 8 · The Eagle and the Mole – Punkrock (Ende der 1970er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „The Eagle and the Mole“ · Text: „The Eagle and the Mole“, Elinor Wylie (1885–1928), aus „Nets to Catch the Wind“, New York 1921 (Projekt Gutenberg Nr. 6682, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein wütender Punksong auf die Kunst, der Herde aus dem Weg zu gehen: oben wie der Adler oder tief unten wie der Maulwurf.
+
+**Ausführliche Beschreibung:**
 
 Lied: „The Eagle and the Mole“ · Text: „The Eagle and the Mole“, Elinor Wylie (1885–1928), aus „Nets to Catch the Wind“, New York, Harcourt, Brace and Company 1921 (Projekt Gutenberg Nr. 6682, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1998; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die erste Strophe „Avoid the reeking herd“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -502,6 +566,14 @@ Stil: late 1970s punk rock, 172 BPM, buzzsaw power chords, fast eighth-note bass
 ---
 
 ## 9 · Overheard on a Saltmarsh – Hyperpop-Duett (2020er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Overheard on a Saltmarsh“ · Text: „Overheard on a Saltmarsh“, Harold Monro (1879–1932), aus „The Year’s at the Spring“, London 1920 (Projekt Gutenberg Nr. 51488, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1932), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein verspieltes Hyperpop-Duett auf einen Kobold, der die grünen Glasperlen einer Nymphe haben will und immer nur „No“ hört.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Overheard on a Saltmarsh“ · Text: „Overheard on a Saltmarsh“, Harold Monro (1879–1932), aus Anthologie „The Year’s at the Spring“, London 1920 (Projekt Gutenberg Nr. 51488, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1932), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2002; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „They are better than stars or water …“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -585,6 +657,14 @@ Stil: hyperpop, 150 BPM, glitchy bubblegum synths, distorted 808 bass, sparkling
 
 ## 10 · Rapunzel – Trip-Hop (1990er)
 
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Rapunzel“ · Text: „Rapunzel“, Adelaide Crapsey (1878–1914), aus „Verse“, Ausgabe New York 1926 (Projekt Gutenberg Nr. 63010, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1914), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein dunkler Trip-Hop-Song auf Rapunzel, die in ihrem Turm wartet und nicht weiß, wer heraufkommt.
+
+**Ausführliche Beschreibung:**
+
 Lied: „Rapunzel“ · Text: „Rapunzel“, Adelaide Crapsey (1878–1914), aus „Verse“, Rochester 1915, hier nach der Ausgabe New York, Alfred A. Knopf 1926 (Projekt Gutenberg Nr. 63010, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1914), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1984; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „All day I wait and wait. … / Ah, who is there?“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
 Ein dunkler Trip-Hop-Song auf Rapunzel, die in ihrem Turm wartet und nicht weiß, wer heraufkommt.
@@ -644,6 +724,14 @@ Stil: 1990s trip-hop, 80 BPM, slow brushing rhythm loop, dusty breakbeat, deep u
 ---
 
 ## 11 · Haunted – Gothic Metal (1990er/2000er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Haunted“ · Text: „Haunted“, Don Marquis (1878–1937), aus „Dreams and Dust“, New York 1915 (Projekt Gutenberg Nr. 458, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1937), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein düsterer Gothic-Metal-Song auf das Gespenst eines Ermordeten, das auf seinen Mörder wartet.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Haunted“ · Text: „Haunted“, Don Marquis (1878–1937), aus „Dreams and Dust“, New York, Harper & Brothers 1915 (Projekt Gutenberg Nr. 458, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1937), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2007; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „And here in the shadows I wait, I wait!“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -719,6 +807,14 @@ Stil: gothic metal, 140 BPM, heavy down-tuned riffs, double bass drums, pipe org
 
 ## 12 · The Train Dogs – Drum and Bass (1990er bis heute)
 
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „The Train Dogs“ · Text: „The Train Dogs“, E. Pauline Johnson (Tekahionwake) (1861–1913), aus „Flint and Feather“, Toronto, Ausgabe 1917 (Projekt Gutenberg Nr. 5625, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1913), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein rasender Drum-and-Bass-Song auf die Schlittenhunde, die Pelze aus der Arktis nach Süden ziehen.
+
+**Ausführliche Beschreibung:**
+
 Lied: „The Train Dogs“ · Text: „The Train Dogs“, E. Pauline Johnson (Tekahionwake) (1861–1913), aus „Flint and Feather“, Toronto, Ausgabe 1917 (Projekt Gutenberg Nr. 5625, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1913), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1983; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: die dritte Strophe „Out of the night and the north, / Sinewy, fearless and fleet“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
 Ein rasender Drum-and-Bass-Song auf die Schlittenhunde, die Pelze aus der Arktis nach Süden ziehen.
@@ -784,6 +880,14 @@ Stil: atmospheric drum and bass, 174 BPM, fast rolling breakbeats, deep reese ba
 
 ## 13 · You Will Not Come Again – Americana / Country-Ballade (2000er)
 
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „You Will Not Come Again“ · Text: „You Will Not Come Again“, Dora Sigerson Shorter (1866–1918), aus „The Fairy Changeling“, London 1898 (Projekt Gutenberg Nr. 30184, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1918), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Eine schlichte Country-Ballade auf den Frühling, der alles zurückbringt, nur nicht den geliebten Menschen.
+
+**Ausführliche Beschreibung:**
+
 Lied: „You Will Not Come Again“ · Text: „You Will Not Come Again“, Dora Sigerson Shorter (1866–1918), aus „The Fairy Changeling and Other Poems“, London, John Lane 1898 (Projekt Gutenberg Nr. 30184, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1918), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1988; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: der Kehrvers „You will not come again“, erweitert um „Love will come for the weak lambs’ cry; / Alas for my heart’s dull pain!“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
 Eine schlichte Country-Ballade auf den Frühling, der alles zurückbringt, nur nicht den geliebten Menschen.
@@ -835,6 +939,14 @@ Stil: modern americana country ballad, 76 BPM, fingerpicked acoustic guitar, ped
 ---
 
 ## 14 · Submerged – Lo-Fi / Bedroom-Pop (2010er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Submerged“ · Text: „Submerged“, Lola Ridge (1873–1941), aus „The Ghetto and Other Poems“, New York 1918 (Projekt Gutenberg Nr. 4332, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1941), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Ein leiser Lo-Fi-Song auf den Wunsch, endlich in die eigene Tiefe zu tauchen.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Submerged“ · Text: „Submerged“, Lola Ridge (1873–1941), aus „The Ghetto and Other Poems“, New York, B. W. Huebsch 1918 (Projekt Gutenberg Nr. 4332, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1941), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 2011; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „Oh, could I now dive / Into the unexplored deeps of me“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 
@@ -897,6 +1009,14 @@ Stil: lo-fi bedroom pop, 78 BPM, warm tape hiss, soft electric piano, muted nylo
 ---
 
 ## 15 · Dregs – Jazz-Ballade (1950er)
+
+**Caption in Suno (höchstens 500 Zeichen):**
+
+Lied: „Dregs“ · Text: „Dregs“, Ernest Dowson (1867–1900), aus „Decorations“, London 1899 (Projekt Gutenberg Nr. 8497, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1900), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+
+Eine späte Jazz-Ballade auf den Bodensatz im Glas: das Ende von Liebe, Hoffnung und allen Liedern.
+
+**Ausführliche Beschreibung:**
 
 Lied: „Dregs“ · Text: „Dregs“, Ernest Dowson (1867–1900), aus „Decorations“, London, Leonard Smithers 1899, hier nach „The Poems and Prose of Ernest Dowson“ (Projekt Gutenberg Nr. 8497, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1900), daher gemeinfrei (§ 64 UrhG; Schutz erloschen mit Ablauf 1970; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; als Refrain wiederholt: „(This is the end of every song man sings!)“ und seine Abwandlung im Schlussvers; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.
 

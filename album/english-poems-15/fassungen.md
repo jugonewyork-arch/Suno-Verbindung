@@ -1,6 +1,6 @@
 # English Poems – Album 15: Wild Gardens – Nature Poems, Modern Sounds
 
-Playlist (privat): https://suno.com/playlist/490b18b1-c394-4823-a6f6-4c9a1d3e2fbf
+Playlist (privat): https://suno.com/playlist/6f53be66-36e5-4e54-a612-8edd8a1a0d9f
 Modell v6.1 ohne Max Mode, 10 Credits je Lied (zwei Fassungen). Fett = vorläufig in der Playlist; die endgültige Wahl trifft der Nutzer.
 
 | Nr | Lied | Fassung A | Fassung B |
@@ -13,7 +13,7 @@ Modell v6.1 ohne Max Mode, 10 Credits je Lied (zwei Fassungen). Fett = vorläufi
 | 6 | Wild Strawberries – Jean Blewett | **7e7cd1fa-ecf3-445a-963a-262cdf82ea9f** | 03b7c42b-490a-477f-a05e-41f9706fa148 |
 | 7 | Noons of Poppy – Bliss Carman | **8370fc45-67b0-4a00-8f99-6af0d9638784** | c5ffbd23-a8ca-4e8d-8218-e222653e9115 |
 | 8 | In a Cuban Garden – Sara Teasdale | **bf080454-4c99-4275-9342-733f1e444692** | df6dffa5-3797-453d-b119-6cb0918fd1bd |
-| 9 | August – Francis Ledwidge | **9e8b5a39-0c02-474c-8cc4-76a1ee87cfb3** | 991ca23c-1b99-48a9-bfc5-3f86efbbd4e0 |
+| 9 | The Rushes – Francis Ledwidge | **49a97353-6c3f-420b-9b27-b9f502069a47** | a5be8386-917b-4d47-9a30-0ced5aef837e |
 | 10 | In August – William Dean Howells | **1b572d60-e36f-4145-92a5-f79134cad25a** | c35af1e2-89cf-42bf-9818-1b56386a6999 |
 | 11 | The Hollow Wood – Edward Thomas | **a74724f7-0a50-487e-a31f-2b333728b54f** | 11c37c7c-678d-4e1a-b717-e39e24b506f4 |
 | 12 | Dahlias – Edgar Lee Masters | **5412eb77-1568-45ac-8058-7ebd2333b0b0** | 004e42b2-1ef1-4c74-99ae-a7a4f714f3b8 |
@@ -21,4 +21,5 @@ Modell v6.1 ohne Max Mode, 10 Credits je Lied (zwei Fassungen). Fett = vorläufi
 | 14 | Frost To-Night – Edith M. Thomas | **330b0e39-38fb-408e-892d-59742172566f** | d4261200-b02b-482a-ac95-1245ed65a3d4 |
 | 15 | My Garden – Sharlot M. Hall | **164c481a-a729-43cb-9ae8-ea6212d0abcd** | 7d7595ee-c587-44a6-a692-e941590a4cce |
 
+Lied 9: „August“ (Ledwidge) lehnte Sunos Filter ab, ersetzt durch „The Rushes“. Die erste Playlist 490b18b1-c394-4823-a6f6-4c9a1d3e2fbf ist leer und hinfällig (Beschreibung nannte das abgelehnte Lied); löschen kann sie nur der Nutzer.
 Die Schlüsse sind noch nicht angehört.

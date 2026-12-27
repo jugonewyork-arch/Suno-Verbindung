@@ -150,4 +150,11 @@ A = {
 'Yone Noguchi': ('1875–1947', 0, 'Yone Noguchi kam mit achtzehn aus Japan nach Kalifornien und schrieb als einer der ersten Japaner Gedichte auf Englisch. Der Bildhauer Isamu Noguchi war sein Sohn.'),
 'Manmohan Ghose': ('1869–1924', 0, 'Manmohan Ghose aus Bengalen ging in England zur Schule, veröffentlichte als Student in Oxford seine ersten Gedichte und lehrte später in Kalkutta Englisch.'),
 'Edwin Arnold': ('1832–1904', 0, 'Edwin Arnold leitete ein College in Pune und später den Daily Telegraph. Sein Versepos über das Leben Buddhas wurde ein Welterfolg.'),
+'Ella Wheeler Wilcox': ('1850–1919', 1, 'Ella Wheeler Wilcox aus Wisconsin war eine der meistgelesenen Dichterinnen Amerikas. Ihre „Poems of Passion“ lehnte ein Verlag 1883 als unmoralisch ab, danach verkauften sie sich glänzend.'),
+'James Oppenheim': ('1882–1932', 0, 'James Oppenheim aus Minnesota schrieb freie Verse im Gefolge Whitmans und gab die Zeitschrift „The Seven Arts“ heraus. Von ihm stammt auch „Bread and Roses“.'),
+'Radclyffe Hall': ('1880–1943', 1, 'Radclyffe Hall begann mit Gedichten aus den Malvern Hills. Berühmt wurde sie 1928 mit „The Well of Loneliness“, dem ersten großen lesbischen Roman Englands, der sofort verboten wurde.'),
+'Florence Earle Coates': ('1850–1927', 1, 'Florence Earle Coates aus Philadelphia veröffentlichte Hunderte Gedichte in den großen Magazinen und wurde 1915 zur Dichterin Pennsylvanias ernannt.'),
+'Don Marquis': ('1878–1937', 0, 'Don Marquis war Zeitungskolumnist in New York und erfand Archy, die Kakerlake, die nachts auf der Schreibmaschine Gedichte tippt.'),
+'Walter Conrad Arensberg': ('1878–1954', 0, 'Walter Conrad Arensberg war Dichter, Kunstsammler und Freund von Marcel Duchamp. Seine New Yorker Wohnung war ein Treffpunkt der Dadaisten.'),
+'Winifred Welles': ('1893–1939', 1, 'Winifred Welles aus Connecticut schrieb knappe, bildstarke Gedichte. Ihr erster Band „The Hesitant Heart“ erschien 1919.'),
 }

@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 14: Broken Valentines – Break-Up Poems, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte über das Ende der Liebe, von zornig bis zärtlich.
+
+Ein Foto im Regal, das einen immer noch liebt, eine Liebe, die man verhungern lassen muss, ein Abschied ohne Kuss und eine Frau, die frei lacht, seit ihr Herz gebrochen ist. Dazu Synthpop, Soul, Pop-Punk, Post-Punk, Power-Ballade, Slowcore und Swing-Rock.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+SB = '„The Second Book of Modern Verse“, Boston 1919'
+L = [
+('What Shall We Do?', 'Ella Wheeler Wilcox', '„Poems of Passion“, Chicago 1883', '16776:723', 20, 'f', 'Synthpop',
+ 'dark synthpop, 116 BPM, pulsing arpeggios, gated drums, icy pads, dramatic aching female vocal, big melodic chorus, neon heartbreak', 'country, metal, jazz, acoustic folk',
+ 'C1-4 V5-8 V9-12 C1-4 I V13-16 B17-20 F1-4', 'Ein kühler Synthpop-Song auf eine Liebe, die sich nicht entsorgen lässt.',
+ 'Zwei müssen sich trennen, doch wohin mit der Liebe? Verstecken, ertränken, verbrennen: alles zwecklos. Man muss sie aushungern, ohne Blick, Wort und Erinnerung.', 'Dunkler Synthpop mit Arpeggios.'),
+('A Parting', 'E. Nesbit', '„Many Voices“, London 1922', '1924:490', 16, 'f', 'Pop-Punk',
+ 'pop punk, 168 BPM, palm muted guitars, fast drums, gang vocals, bratty defiant female vocal, tears under the shouting, huge chorus', 'jazz, ambient, country, orchestral',
+ 'V1-4 V5-8 V9-12 C13-16 I V1-4 F13-16', 'Ein trotziger Pop-Punk-Song auf ein Ende ohne Tränen.',
+ 'So, mach’s gut, hier hören wir auf, du und ich. Ich war dein, du warst mein, für eine Menschenstunde Zauber. Jetzt ist alles vorbei.', 'Pop-Punk mit Gang-Vocals.'),
+('A Valediction', 'Ernest Dowson', '„The Poems and Prose of Ernest Dowson“, New York 1919', '8497:1740', 14, 'm', 'Soul-Ballade',
+ 'classic soul ballad, 64 BPM, hammond organ, tremolo guitar, warm horns, gospel backing vocals, raw tender male vocal, late 1960s', 'EDM, metal, rap, synth',
+ 'V1-7 C8-14 I V1-7 F8-14', 'Eine warme Soul-Ballade auf den Abschied mit einem Händedruck.',
+ 'Wenn wir uns trennen müssen, dann ohne den nutzlosen Schmerz eines Kusses. Worte sind schwach, das Leben ist kurz, die Liebe lang.', 'Soul-Ballade der Sechziger mit Orgel und Bläsern.'),
+('To a Portrait', 'Arthur Symons', '„Silhouettes“, London 1896', '29531:1213', 16, 'm', 'Post-Punk',
+ 'melancholic post punk, 124 BPM, chorus bass line, drum machine, cold shimmering guitar, deep brooding male vocal, empty room at night', 'country, happy pop, rap, brass',
+ 'V1-4 V5-8 C9-12 I B13-16 F9-12', 'Ein kalter Post-Punk-Song auf ein Foto im Regal.',
+ 'Die Augen auf dem Bild warten und lieben noch immer. Er bittet das Gespenst zurück und weiß: Zwei Geister hatten ihre Chance und haben sie vertan.', 'Post-Punk mit Chorus-Bass und Drumcomputer.'),
+('Where Love Once Was', 'James Oppenheim', SB, '1166:7275', 15, 'm', 'Folk-Gospel',
+ 'folk gospel, 76 BPM, piano, acoustic guitar, swelling choir, brushed drums, gentle generous male vocal, forgiving and wide', 'EDM, metal, rap, dark',
+ 'C1-4 V5-8 C1-4 I V9-11 F12-15', 'Ein versöhnlicher Folk-Gospel-Song auf eine Trennung ohne Hass.',
+ 'Wo einmal Liebe war, soll kein Hass sein. Die gemeinsame Ernte reicht für die Einsamkeit, und jeder geht mit einem Segen seinen eigenen Acker bestellen.', 'Folk-Gospel mit Klavier und Chor.'),
+('Jilted', 'Radclyffe Hall', '„Songs of Three Counties“, London 1913', '50591:686', 12, 'f', 'Jangle-Pop',
+ 'jangle pop, 136 BPM, bright ringing guitars, bouncy bass, tambourine, sunny melody with bitter lyrics, plain young female vocal, english countryside spring', 'metal, rap, EDM, orchestral',
+ 'V1-4 C5-6,5-6 V7-12 C5-6,5-6 I V1-4 F5-6,5-6', 'Ein sonniger Jangle-Pop-Song auf den falschen Tag zum Verlassenwerden.',
+ 'Der Ginster ist golden, die Lerche singt, die Wolken stehen hoch. Nur die Liebste ist untreu, und die Erde wirkt wie das freundlichere Bett.', 'Jangle-Pop mit klingelnden Gitarren.'),
+('Good-Bye, Pierrette', 'Theodosia Garrison', '„The Dreamers and Other Poems“, New York 1917', '20373:1443', 15, 'm', 'Sophisti-Pop',
+ 'sophisti pop, 96 BPM, fretless bass, soft saxophone, bossa tinged drums, lush keys, suave wistful male vocal, moonlit garden, 1980s', 'metal, punk, rap, country',
+ 'V1-5 V6-9 C10-15 I V1-5 F10-15', 'Ein eleganter Sophisti-Pop-Song auf Pierrots letzten Abend im Garten.',
+ 'Der junge Mond wartet am Tor, die Rosen sehen zu, wie zwei sich zum letzten Mal an der Hand halten. Kein traurigerer Scherz des Schicksals.', 'Sophisti-Pop mit Fretless-Bass und Saxofon.'),
+('Without Ceremony', 'Thomas Hardy', '„Satires of Circumstance“, London 1914', '2863:2326', 15, 'm', 'Slowcore',
+ 'slowcore, 62 BPM, sparse clean guitar, whispering brushes, long silences, muted trumpet, tired intimate male vocal, empty house', 'EDM, rap, metal, happy',
+ 'V1-5 V6-10 C11-15 I V1-5 F11-15', 'Ein karger Slowcore-Song auf eine Frau, die sich nie verabschiedete.',
+ 'Sie ging immer ohne ein Wort, aus dem Zimmer, in die Stadt. Nun ist sie für immer fort, ebenso plötzlich, und meint wohl wieder: Ein Lebewohl lohnt nicht.', 'Slowcore mit viel Stille.'),
+('À Quoi Bon Dire', 'Charlotte Mew', '„The Farmer’s Bride“, London 1921', '71305:830', 13, 'f', 'Trip-Hop',
+ 'noir trip hop, 74 BPM, crackling vinyl, slow breakbeat, upright bass, rhodes, ghostly strings, hushed smoky female vocal', 'metal, country, punk, EDM',
+ 'V1-4 V5-8 C9-13 I V1-4 F9-13', 'Ein rauchiger Trip-Hop-Song auf ein Lebewohl, das siebzehn Jahre nachklingt.',
+ 'Alle halten ihn für tot, nur sie nicht. Alle halten sie für alt, nur er nicht. Und irgendwo küssen sich zwei und glauben, sie hätten die Liebe erfunden.', 'Trip-Hop mit Kontrabass und Rhodes.'),
+('Heart’s Tide', 'Florence Earle Coates', '„Anthology of Magazine Verse for 1913“, Boston 1913', '63265:1210', 12, 'f', 'Power-Ballade',
+ '1980s power ballad, 72 BPM, big reverb drums, electric piano, soaring guitar solo, powerful emotional female vocal, slow build to huge final chorus', 'rap, jazz, folk, lo-fi',
+ 'V1-4 V5-8 C9-12 I V1-4 F9-12', 'Eine große Power-Ballade auf eine Erinnerung, die wie die Flut zurückkommt.',
+ 'Sie glaubte, ihn vergessen zu haben. Doch so vergisst nur die Erde den Samen und der Priel die Flut: Sein Andenken strömt herein, und sie weint.', 'Power-Ballade der Achtziger mit Gitarrensolo.'),
+('The Parting', 'Don Marquis', '„Dreams and Dust“, New York 1915', '458:3249', 24, 'm', 'Swing-Rock',
+ 'swing rock, 144 BPM, walking bass, rowdy horn section, honky tonk piano, shuffle drums, charming hoarse male vocal, last call farewell', 'EDM, metal, ambient, sad ballad',
+ 'V1-4 V5-8 V9-12 C13-14 I V15-18 B19-22 F23-24,13-14', 'Ein ausgelassener Swing-Rock-Song auf das Schlussmachen mit der Torheit.',
+ 'Er trennt sich von der Frau seines Lebens: der Torheit. Die Jugend ist verprasst, die Perlen liegen bei den Säuen, aber lustig war es schon.', 'Swing-Rock mit Bläsern und Kneipenklavier.'),
+('The Merry Maid', 'Edna St. Vincent Millay', '„A Few Figs from Thistles“, New York 1922', '4399:385', 14, 'f', 'Power-Pop',
+ 'power pop, 150 BPM, crunchy guitars, handclaps, sugary harmonies, sarcastic laughing female vocal, breakup anthem, upbeat', 'ambient, jazz, country, slow',
+ 'V1-4 C5-8 I V9-14 F5-8', 'Ein sarkastischer Power-Pop-Song auf die große Freiheit nach dem Herzbruch.',
+ 'So sorglos ist sie, seit ihr Herz brach! Sie singt in den Wind, lacht über schlichte Leute und warnt die Nächste davor, was der Kerl so sagt.', 'Power-Pop mit Handclaps und Chorgesang.'),
+('Dialogue', 'Walter Conrad Arensberg', SB, '1166:6790', 14, 'm', 'Neo-Soul',
+ 'neo soul, 84 BPM, laid back drums, warm bass, rhodes, jazzy guitar, male and female call and response, smooth conversational vocals', 'metal, punk, country, EDM',
+ 'V1-4 V5-8 C9-12 I B13-14 F9-12', 'Ein lässiger Neo-Soul-Song auf ein Streitgespräch zwischen Liebe und Leben.',
+ 'Die Liebe steht vor der Tür, doch das Leben hat keine Zeit: Es muss weben. Lass sie zuletzt kommen, sagt es, dann bleibt sie vielleicht am längsten.', 'Neo-Soul im Wechselgesang.'),
+('The Death of Love', 'Madison Cawein', '„Poems“, New York 1911', '7796:7024', 14, 'f', 'Gothic-Rock',
+ 'gothic rock, 108 BPM, echoing guitars, tribal toms, church organ, grand mournful female vocal, ruined mansion, cathedral reverb', 'country, happy pop, rap, funk',
+ 'C1-4 V5-8 C1-4 I B9-14 F1-4', 'Ein pompöser Gothic-Rock-Song auf das leere Haus der Liebe.',
+ 'Die Laute ist zerbrochen, der Herd kalt, die Götter zerfallen auf ihren Sockeln. Nur eine Stimme spukt noch durch die Gänge: die Erinnerung.', 'Gothic Rock mit Orgel und Kathedralenhall.'),
+('Love Song from New England', 'Winifred Welles', '„Modern American Poetry“, New York 1921', '58992:13866', 12, 'f', 'Winter-Folk',
+ 'sparse winter folk, 70 BPM, fingerpicked guitar, small bells, felt piano, breathy restrained female vocal, falling snow, quiet heartbreak', 'EDM, metal, rap, brass',
+ 'V1-4 V5-8 C9-12 I V1-4 F9-12', 'Ein verhaltener Folk-Song auf ein Herz, das im Schnee bricht und nichts sagt.',
+ 'Sie sagt so kühl und klar Lebewohl wie die Glöckchen im Baum. Ihr Licht hält sie verschlossen: Woher sollte er wissen, dass ihr das Herz bricht?', 'Winterlicher Folk mit Glöckchen und Filzklavier.'),
+]
+run(14, ALBUM, TEXT, L, __file__)

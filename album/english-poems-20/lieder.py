@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 20: Rebel Verses – Protest Poems, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte gegen Ausbeutung, Krieg und Gehorsam aus den Jahrzehnten um 1900.
+
+Heizer schuften im Bauch eines Dampfers, Streikende ziehen durch den Hyde Park, ein Bildhauer entschuldigt sich bei seiner Muse und geht kämpfen, und auf die Frage nach dem Grund des Krieges antworten eine Million Stimmen durcheinander. Dazu Punk, Reggae, Rap-Rock, Dub, Ska-Punk, Grunge und Industrial.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+ARM = '„Songs of the Army of the Night“, London, 2. Auflage'
+L = [
+('No Master', 'William Morris', '„Chants for Socialists“, London, Ausgabe 1915', '3262:1861', 24, 'm', 'Punkrock',
+ 'punk rock, 176 BPM, raw buzzsaw guitars, pounding drums, gang vocals, defiant shouting male vocal, live club energy', 'jazz, ambient, country, EDM',
+ 'V1-4 V5-8 V9-12 C13-16 I B17-20 F21-24,13-16', 'Ein wütender Punkrock-Song auf ein Leben ohne Herren.',
+ 'Die Arbeiter bauen Tag für Tag am „House of Pain“. Dann wächst die kleine Schar, und ihr Wort heißt: kein Herr, weder hoch noch niedrig.', 'Punkrock mit Chorgeschrei.'),
+('There Was Crimson Clash of War', 'Stephen Crane', '„The Black Riders, and Other Lines“, Boston 1895', '40786:240', 9, 'm', 'Drum and Bass',
+ 'dark drum and bass, 174 BPM, rolling breakbeats, sirens, growling reese bass, stark spoken-sung male vocal, chaotic crowd voices', 'country, folk, reggae, jazz',
+ 'V1-2 V3-4 V5-6 P7 C8-9 I V1-2 V3-4 F7-9,8-9', 'Ein gehetzter Drum-and-Bass-Song auf die Frage nach dem Warum.',
+ 'Länder werden schwarz und kahl, und einer, der nichts versteht, fragt nach dem Grund. Eine Million will antworten, aber im Gewirr der Zungen bleibt der Grund aus. Das Gedicht trägt nur die Nummer XIV.', 'Drum and Bass mit Sirenen.'),
+('Songs for the People', 'Frances E. W. Harper', '„Poems“, Philadelphia 1895', '679:2205', 28, 'f', 'Roots Reggae',
+ 'roots reggae, 76 BPM, offbeat guitar, deep warm bass, nyabinghi drums, organ bubble, horns, uplifting soulful female vocal, harmony choir', 'metal, trap, EDM, country',
+ 'C1-4 V5-8 V9-12 C V13-16 V17-20 I B21-24 F25-28,1-4', 'Ein warmer Roots-Reggae-Song auf Musik, die alle brauchen.',
+ 'Keine Lieder für Säbel und Gemetzel, sondern für die Müden, die Kinder, die Armen und Alten. Musik soll wirken, bis der Frieden die Welt umspannt.', 'Roots Reggae mit Bläsern und Chor.', {'ohne': r'70 SONGS FOR THE PEOPLE\.'}),
+('Excuse Me, Muse', 'Adolf Wolff', '„Songs, Sighs and Curses“ (The Glebe), Ridgefield, New Jersey 1913', '60606:609', 16, 'm', 'Rap-Rock',
+ 'rap rock, 96 BPM, heavy drop-tuned riffs, funky bass, turntable scratches, punchy drums, aggressive rapped male vocal, shouted hook', 'folk, ambient, country, jazz',
+ 'V1-4 C5-8 I V9-12 B13-16 F5-8', 'Ein explosiver Rap-Rock-Song auf eine Absage an die Muse.',
+ 'Keine Zeit für rosa Wolken und Wimpernschatten: Solange Kinder hungern und Schmarotzer Seide tragen, ist die Leier eine Waffe.', 'Rap-Rock mit schweren Riffs.'),
+('Fuel', 'Lola Ridge', '„The Ghetto, and Other Poems“, New York 1918', '4332:1549', 12, 'f', 'Industrial Techno',
+ 'industrial techno, 132 BPM, hammering kick, metallic percussion, steam hisses, distorted bassline, icy commanding female vocal, factory hall', 'country, folk, jazz, reggae',
+ 'V1-4 C5-8 V9-12 I V1-4 F5-8', 'Ein hämmernder Industrial-Techno-Song auf die Fabrik des Krieges.',
+ 'Die Geigenbögen sind zerbrochen, nur das Eisen singt. Der ganze Künstlerkram wandert ins Feuer, denn zehn Millionen Männer sollen sterben.', 'Industrial Techno mit Dampf und Metall.'),
+('In the Pit', 'Francis Adams', ARM, '32153:1967', 20, 'm', 'Industrial Metal',
+ 'industrial metal, 100 BPM, chugging guitars, anvil hits, stomping work-song rhythm, deep male choir, grim baritone vocal, ship engine room', 'pop, reggae, country, jazz',
+ 'V1-4 V5-8 C17-20 V9-12 V13-16 I F17-20,17-20', 'Ein stampfender Industrial-Metal-Song auf die Heizer eines Dampfers.',
+ 'Tief unten glühen die Öfen wie Drachen, die Herzen hämmern, und das Leben der Männer verbrennt mit der Kohle. Zehn Schilling gibt es dafür in der Woche.', 'Industrial Metal mit Ambossschlägen.'),
+('The Tired Worker', 'Claude McKay', '„Harlem Shadows“, New York 1922', '64989:1243', 14, 'm', 'Dub',
+ 'dub reggae, 70 BPM, cavernous bass, spring reverb, tape echoes, melodica, sparse drums, weary soulful male vocal, before sunrise', 'metal, punk, country, EDM',
+ 'V1-4 V5-8 C9-10 V11-12 I B13-14 F9-10', 'Ein müder Dub-Song auf die wenigen Stunden, die einem gehören.',
+ 'Der Tag gehörte den anderen, die Nacht gehört ihm. Er bittet den Schlaf um Eile, doch da färbt sich der Himmel schon wieder, und die harte, hässliche Stadt ruft.', 'Dub mit Echo und Melodica.'),
+('A Man Must Live', 'Charlotte Perkins Gilman', '„In This Our World“, Boston 1898', '60481:1402', 15, 'f', 'Ska-Punk',
+ 'ska punk, 168 BPM, upstroke guitars, punchy horn section, fast drums, sarcastic fierce female vocal, crowd shouts', 'ambient, trap, metal, country',
+ 'V1-5 V6-8 C9-10 I V11-14 F15,9-10', 'Ein spöttischer Ska-Punk-Song auf die bequemste aller Ausreden.',
+ 'Mit „Man muss ja leben“ wird jeder kleine Betrug und jede gekaufte Stimme entschuldigt. Wie das wohl klänge, wenn Soldaten es als Schlachtruf benutzten?', 'Ska-Punk mit Bläsersatz.'),
+('The Slave', 'James Oppenheim', '„Modern American Poetry“, New York 1921', '58992:9439', 11, 'm', 'Conscious Hip-Hop',
+ 'conscious hip hop, 86 BPM, dusty soul sample, upright bass, boom bap drums, thoughtful deep male rap, sung hook, spoken word', 'metal, EDM, country, punk',
+ 'V1-2 V3-6 C7-8 B9-11 I V3-6 F7-8,9-11', 'Ein nachdenklicher Hip-Hop-Song auf Ketten, die man nicht sieht.',
+ 'Man schlägt ihm die Ketten ab, doch Angst und Unwissen halten ihn weiter fest. Befreien, sagt Oppenheim, können sich nur die Freien selbst.', 'Conscious Hip-Hop mit Soul-Sample.'),
+('After Court Martial', 'Francis Ledwidge', '„Complete Poems“, London 1919', '53621:3510', 12, 'm', 'Drone-Folk',
+ 'irish drone folk, 64 BPM, uilleann pipes drone, low whistle, bodhran heartbeat, bowed guitar, proud lonely male vocal', 'EDM, funk, trap, ska',
+ 'V1-4 V5-8 C9-12 I V1-4 F9-12', 'Ein stolzer Drone-Folk-Song auf einen verurteilten Soldaten.',
+ 'Mögen sie ihn beschimpfen: Die Schande trägt nur der Soldat, nicht der König von Babylon, der er in seinen Träumen seit zehntausend Jahren ist. Ledwidge stand 1916 selbst vor einem Militärgericht.', 'Irischer Drone-Folk mit Uilleann Pipes.'),
+('Strikers in Hyde Park', 'Louise Imogen Guiney', '„England and Yesterday“, London 1898', '52533:212', 14, 'f', 'Post-Punk',
+ 'post-punk, 138 BPM, angular guitars, driving bassline, dry drums, cold organ, urgent declamatory female vocal, london streets', 'country, reggae, trap, jazz',
+ 'V1-4 V5-8 C9-12 I B13-14 F9-12', 'Ein kantiger Post-Punk-Song auf einen Marsch durch den feinen Park.',
+ 'Wo sonst die Müßiggänger flanieren, kommen Männer ohne Zeit und ohne Brot. Sie waren stumm und sind nun laut, und England träumt schlecht.', 'Post-Punk mit treibendem Bass.'),
+('Words', 'Ethelwyn Wetherald', '„The House of the Trees“, Boston 1895', '52448:2048', 14, 'f', 'Indie-Rock',
+ 'anthemic indie rock, 124 BPM, ringing guitars, big tom drums, piano octaves, soaring hopeful female vocal, festival crowd', 'metal, trap, country, reggae',
+ 'V1-4 V5-8 C9-11 I B12-14 F9-11', 'Ein mitreißender Indie-Rock-Song auf Wörter mit Löwenblut.',
+ 'Freiheit, Gerechtigkeit und Mut richten müde Menschen auf. Das Wort „Morgen“ flutet die Nacht, und „Ozean“ ertränkt unsere Insektensorgen.', 'Indie-Rock als Hymne.'),
+('The Revolt', 'Arthur Stringer', '„Open Water“, New York 1914', '37557:1372', 25, 'm', 'Grunge',
+ 'grunge, 108 BPM, sludgy detuned guitars, quiet verses and loud choruses, heavy drums, cracked bitter male vocal', 'EDM, reggae, country, jazz',
+ 'V1-4 V5-10 C11-15 I V16-20 B21-25 F11-15', 'Ein rauer Grunge-Song auf einen Dichter, der die Reime satthat.',
+ 'Er will die Ketten des Liedes abwerfen und endlich sagen, was er zu sagen hat. Doch an den Handgelenken sind noch die Narben, und die Freiheit macht ihm Angst.', 'Grunge mit leisen Strophen und lauten Refrains.'),
+('Art', 'Francis Adams', ARM, '32153:1045', 20, 'm', 'Folk-Punk',
+ 'folk punk, 164 BPM, strummed acoustic guitar, banjo, fiddle, stomping drums, hoarse passionate male vocal, pub singalong', 'EDM, trap, ambient, metal',
+ 'V1-4 V5-8 C17-20 V9-12 V13-16 I F17-20,17-20', 'Ein heiserer Folk-Punk-Song auf Kunst, die den Hungernden nützt.',
+ 'Wenn für die Kunst Menschen verhungern müssen, dann fort mit ihr. Oder besser: Die Brüder sollen Kampflieder singen und die bessere Zeit herbeiholen.', 'Folk-Punk mit Banjo und Geige.'),
+('The Rebel', 'Don Marquis', '„Dreams and Dust“, New York 1915', '458:3458', 24, 'm', 'Arena-Rock',
+ 'arena rock, 128 BPM, huge guitars, stadium drums, synth fanfare, blazing guitar solo, triumphant high male vocal, choir', 'ambient, trap, folk, reggae',
+ 'V1-6 C7-12 V13-18 C19-24 I F7-12', 'Ein lodernder Arena-Rock-Song auf Kometen, die aus der Bahn fliegen.',
+ 'Sicher ist die Ordnung der Welten vernünftig und richtig. Aber das Herz springt erst, wenn ein Meteor quer durch die Nacht rast wie Byron, Shelley oder Prometheus.', 'Arena-Rock mit großem Gitarrensolo.'),
+]
+run(20, ALBUM, TEXT, L, __file__)

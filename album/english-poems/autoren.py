@@ -188,4 +188,8 @@ A = {
 'Herman Knickerbocker Vielé': ('1856–1908', 0, 'Herman Knickerbocker Vielé aus New York schrieb Romane und Verse. Am bekanntesten wurde „The Inn of the Silver Moon“.'),
 'James Whitcomb Riley': ('1849–1916', 0, 'James Whitcomb Riley zog als Schildermaler durch Indiana, bevor er mit Mundartgedichten zum beliebten „Hoosier Poet“ wurde. Er blieb unverheiratet und kinderlos.'),
 'George MacDonald': ('1824–1905', 0, 'George MacDonald aus Schottland war Prediger und einer der Begründer der modernen Fantasy. C. S. Lewis nannte ihn seinen Lehrmeister.'),
+'William Morris': ('1834–1896', 0, 'William Morris entwarf Tapeten, Möbel und Bücher, die bis heute verkauft werden, und war zugleich einer der ersten englischen Sozialisten. Seine Kampflieder schrieb er für Versammlungen und Umzüge.'),
+'Stephen Crane': ('1871–1900', 0, 'Stephen Crane schrieb mit „The Red Badge of Courage“ den berühmtesten Roman über den Amerikanischen Bürgerkrieg. Er starb mit 28 Jahren an Tuberkulose; seine kurzen freien Verse nannte er selbst nur „lines“.'),
+'Adolf Wolff': ('1883–1944', 0, 'Adolf Wolff aus Brüssel lebte als Bildhauer und Anarchist in New York und lehrte an der Ferrer School. 1914 saß er wegen einer Demonstration im Gefängnis.'),
+'Frances E. W. Harper': ('1825–1911', 1, 'Frances Ellen Watkins Harper aus Baltimore wurde frei geboren, reiste als Rednerin gegen die Sklaverei durchs Land und kämpfte später für das Frauenwahlrecht.'),
 }

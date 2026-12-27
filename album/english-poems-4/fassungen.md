@@ -7,7 +7,7 @@ Modell v6.1 ohne Max Mode, 10 Credits je Lied (zwei Fassungen). Fett = vorläufi
 |---|---|---|---|
 | 1 | Calling to Me – John O’Brien | **caac17cf-cc5d-4126-b3d8-95964edaecde** | 073b5943-af7e-4f28-bd16-25e78099ab26 |
 | 2 | Where the Pelican Builds – Mary Hannay Foott | **9dcb0c35-7330-4c48-875d-68d615f4477c** | 672b3c60-948a-48df-bd5a-9079757fc47e |
-| 3 | Wattle and Myrtle – James Lister Cuthbertson | **4e58c82a-11aa-45c3-9944-42fa787ec324** | ccf8a8b4-2723-4d7d-9a97-81cd4fd2b3ae |
+| 3 | Wattle and Myrtle – James Lister Cuthbertson | 4e58c82a-11aa-45c3-9944-42fa787ec324 | **ccf8a8b4-2723-4d7d-9a97-81cd4fd2b3ae** |
 | 4 | My Queen of Dreams – Philip Joseph Holdsworth | **6a0ad3c7-2901-4ae7-b1ae-fd4ba51ad0e9** | 3550d4af-18e2-4593-9775-d7a7d68544ac |
 | 5 | Australia – Francis Adams | d2afbe98-46db-4bd3-b4f6-6211639338e0 | **4c1e80d7-82bf-4b47-93e3-e6af1b0a523d** |
 | 6 | The Song and the Sigh – Henry Lawson | 351cc7ea-1f31-4d5a-9ed2-1701f276635a | **2fa3d358-4c30-42e7-86d1-2c07058e4985** |
@@ -21,4 +21,4 @@ Modell v6.1 ohne Max Mode, 10 Credits je Lied (zwei Fassungen). Fett = vorläufi
 | 14 | The Sea-Maiden – Dowell O’Reilly | **b2adf5eb-25f4-438f-af65-2c93d1792b0e** | bdcb51f3-daca-404c-b68b-4a13eb0c807e |
 | 15 | Bread and Wine – Inez K. Hyland | **d9de403a-1ae0-4476-bd76-80126c90138f** | 0669fc21-9c8d-4020-b066-bf70de321b6a |
 
-„A Song of Autumn“ (Adam Lindsay Gordon) hat Suno abgelehnt („copyrighted material“) und nicht berechnet; an seiner Stelle steht „Remember“ von Emily Coungeau. „The Sea-Maiden“ wurde neu erzeugt (10 Credits), weil in beiden ersten Fassungen das letzte Wort fehlte. Bei 5, 6, 8, 9, 10 und 11 liegt Fassung B in der Playlist, weil Fassung A am Ende abgeschnitten ist.
+„A Song of Autumn“ (Adam Lindsay Gordon) hat Suno abgelehnt („copyrighted material“) und nicht berechnet; an seiner Stelle steht „Remember“ von Emily Coungeau. „The Sea-Maiden“ wurde neu erzeugt (10 Credits), weil in beiden ersten Fassungen das letzte Wort fehlte. Bei 5, 6, 8, 9, 10 und 11 liegt Fassung B in der Playlist, weil Fassung A am Ende abgeschnitten ist; bei 3 (Wattle and Myrtle), weil Fassung A mit 4:04 über vier Minuten liegt.

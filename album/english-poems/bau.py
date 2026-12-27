@@ -13,7 +13,7 @@ def run(nr, album, text, L, hier, minus=()):
     Q = pathlib.Path(sys.argv[1]); hier = pathlib.Path(hier).resolve().parent; js, md = [], [f'# {album}', '', text, '']; assert len(L) == 15 or '--teil' in sys.argv, len(L)
     for i, l in enumerate(L, 1):
         titel, autor, werk, ort, n, g, stil, style, neg, plan, satz, ged, mus = l[:13]; opt = l[13] if len(l) > 13 else {}
-        leben, w, vita = A[autor]; gest = int(re.findall(r'\d{4}', leben)[-1]); pg, z0 = ort.split(':'); assert gest <= 1955, autor
+        leben, w, vita = A[autor]; gest = int((re.findall(r'\d{4}', leben) or re.findall(r'\d+', leben))[-1]); pg, z0 = ort.split(':'); assert gest <= 1955, autor
         z = (Q/f'{pg}.txt').read_text(encoding='utf-8-sig', errors='replace').replace('\r', '').split('\n'); v, k = [], int(z0)
         while len(v) < n:
             x = z[k].strip(); k += 1
@@ -31,7 +31,7 @@ def run(nr, album, text, L, hier, minus=()):
             benutzt |= set(zz); teile.append(({'V': f'Verse {vz}', 'C': 'Chorus', 'F': 'Final Chorus', 'B': 'Bridge', 'O': 'Outro', 'P': 'Pre-Chorus'}[a], [v[q-1] for q in zz]))
         fehlt = set(range(1, len(v)+1))-benutzt; assert not fehlt, (titel, fehlt, v)
         lyr = '\n\n'.join('\n'.join([f'[{a}]']+[sing(x) for x in zz]) for a, zz in teile)+('\n\n[Instrumental Outro]' if nr < 7 else '\n\n[Instrumental Outro]\n\n[Fade Out]\n\n[End]')
-        rolle = 'Autorin' if w else 'Autor'; r1 = sing(v[ref[0]-1]).rstrip(',;:—-. '); kopf = f'Lied: „{titel}“ · Text: „{titel}“, {autor} ({leben}), aus {werk} (Projekt Gutenberg Nr. {pg}, Public Domain). {rolle} seit über 70 Jahren verstorben (gest. {gest}), daher gemeinfrei (§ 64 UrhG'
+        rolle = opt.get('rolle') or ('Autorin' if w else 'Autor'); gest = opt.get('gest', gest); r1 = sing(v[ref[0]-1]).rstrip(',;:—-. '); kopf = f'Lied: „{titel}“ · Text: „{titel}“, {autor} ({leben}), aus {werk} (Projekt Gutenberg Nr. {pg}, Public Domain). {rolle} seit über 70 Jahren verstorben (gest. {gest}), daher gemeinfrei (§ 64 UrhG'
         kurz = kopf+f'). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.\n\n{satz}'
         lang = kopf+f'; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „{r1}“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.\n\n{satz}\n\n{"Die Dichterin" if w else "Der Dichter"}: {vita}\n\nDas Gedicht: {ged}\n\nMusikstil: {mus}'
         if len(kurz) > 500: print('ZU LANG', titel, len(kurz))

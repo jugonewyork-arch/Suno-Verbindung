@@ -30,7 +30,7 @@ def run(nr, album, text, L, hier, minus=()):
             if a == 'V': vz += 1
             benutzt |= set(zz); teile.append(({'V': f'Verse {vz}', 'C': 'Chorus', 'F': 'Final Chorus', 'B': 'Bridge', 'O': 'Outro', 'P': 'Pre-Chorus'}[a], [v[q-1] for q in zz]))
         fehlt = set(range(1, len(v)+1))-benutzt; assert not fehlt, (titel, fehlt, v)
-        lyr = '\n\n'.join('\n'.join([f'[{a}]']+[sing(x) for x in zz]) for a, zz in teile)+'\n\n[Instrumental Outro]'
+        lyr = '\n\n'.join('\n'.join([f'[{a}]']+[sing(x) for x in zz]) for a, zz in teile)+('\n\n[Instrumental Outro]' if nr < 7 else '\n\n[Instrumental Outro]\n\n[Fade Out]\n\n[End]')
         rolle = 'Autorin' if w else 'Autor'; r1 = sing(v[ref[0]-1]).rstrip(',;:—-. '); kopf = f'Lied: „{titel}“ · Text: „{titel}“, {autor} ({leben}), aus {werk} (Projekt Gutenberg Nr. {pg}, Public Domain). {rolle} seit über 70 Jahren verstorben (gest. {gest}), daher gemeinfrei (§ 64 UrhG'
         kurz = kopf+f'). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.\n\n{satz}'
         lang = kopf+f'; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „{r1}“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.\n\n{satz}\n\n{"Die Dichterin" if w else "Der Dichter"}: {vita}\n\nDas Gedicht: {ged}\n\nMusikstil: {mus}'

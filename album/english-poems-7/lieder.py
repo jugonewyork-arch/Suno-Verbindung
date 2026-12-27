@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 7: Letters from the Trench – Poems of the First World War, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte aus dem Ersten Weltkrieg. Sechs der Dichter überlebten ihn nicht; drei von ihnen starben am selben Tag, dem 1. Juli 1916, an der Somme.
+
+Kein Heldenlied, sondern Hitze im Graben, Gespenster am Wegrand, ein Handschlag, der fast einem Feind gegolten hätte, und die Angst derer, die zu Hause warten. Dazu passt nur Musik, die wehtun darf: Post-Punk, Grunge, Industrial, Slowcore, Emo und Post-Rock.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+TW = '„A Treasury of War Poetry“, Boston 1917'
+L = [
+('Ballad of the Three Spectres', 'Ivor Gurney', '„Severn & Somme“, London 1917', '63895:843', 20, 'm', 'Post-Punk',
+ 'gothic post-punk, 138 BPM, cold chorus bass line, mechanical drums, jagged guitars, ghostly backing whispers, haunted low male vocal, mud and fog', 'happy, country, EDM, jazz',
+ 'V1-4 V5-8 V9-12 C13-16 I F17-20,15-16', 'Ein gespenstischer Post-Punk-Song auf drei Stimmen, die einem Soldaten die Zukunft sagen.',
+ 'Der erste Geist verspricht eine harmlose Wunde, der zweite den Tod im Schlamm. Beide lügen. Nun wartet der Soldat darauf, ob der dritte recht behält.', 'Post-Punk mit kaltem Bass und flüsternden Stimmen, eine alte Ballade im neuen Mantel.'),
+('Noon', 'Robert Nichols', '„Ardours and Endurances“, New York (o. J.)', '39614:466', 20, 'm', 'Sludge-Grunge',
+ '1990s sludge grunge, 74 BPM, down-tuned grinding guitars, heavy lazy drums, feedback flies buzzing, exhausted snarling male vocal, heat haze', 'pop, EDM, jazz, happy',
+ 'V1-4 C5-8 V9-12 V13-16 I V17-20 F5-8', 'Ein zäher Grunge-Song auf vierzig Männer in der Mittagshitze eines Grabens.',
+ 'Fliegen, Schweiß und eine Sonne, die den Himmel harkt. Ab und zu sirrt eine Kugel, dann ist es wieder still, und keiner weiß, wer als Nächster dran ist.', 'Grunge in Zeitlupe: Die Gitarren kleben wie die Hitze.'),
+('Soldier: Twentieth Century', 'Isaac Rosenberg', '„Poems“, London 1922', '66889:2392', 16, 'm', 'Industrial',
+ 'industrial rock, 116 BPM, metallic percussion, distorted synth bass, machine loops, grinding guitars, intense whispered to screamed male vocal, menacing', 'country, folk, happy, jazz',
+ 'V1-4 V5-8 C9-12 I V13-16 F1-2,9-12', 'Ein stampfender Industrial-Song auf den Soldaten als neuen Titanen.',
+ 'Napoleon und Cäsar wurden groß auf den Schultern derer, die für sie litten. Jetzt sieht Rosenberg diese Schultern erwachen und warnt die Mächtigen.', 'Industrial Rock mit Maschinenlärm, die Klangwelt eines Krieges aus Stahl.'),
+('Guns of Verdun', 'Patrick R. Chalmers', TW, '8820:2844', 16, 'm', 'Martial-Techno',
+ 'dark martial techno, 132 BPM, booming artillery kicks, snare rolls, low brass stabs, distorted bass, stern chanting male vocal, robotic choir replies', 'happy, folk, acoustic, jazz',
+ 'V1-4 V5-8 C9-12 I V13-16 F9-12', 'Ein dröhnender Techno-Marsch auf Kanonen, die sich über die Grenze hinweg unterhalten.',
+ 'Metz knurrt, Verdun antwortet, und die Geschütze reden sich dabei mit „Schwestern“ an. Menschen kommen in diesem Gespräch nicht mehr vor.', 'Martialischer Techno, in dem jede Bassdrum wie ein Einschlag wirkt.'),
+('Rooks', 'Charles Hamilton Sorley', '„Marlborough and Other Poems“, Cambridge 1916', '67791:507', 11, 'm', 'Slowcore',
+ 'slowcore, 66 BPM, lonely clean guitar, soft brushed drums, bowed bass, rook calls in distance, plain young male vocal, dusk, aching, sparse', 'EDM, metal, rap, happy',
+ 'V1-4 V5-7 C8-11 I V1-4 F8-11', 'Ein karger Slowcore-Song auf Krähen, deren Rufe niemand versteht.',
+ 'Zwischen rostigem Eisen krächzen die Saatkrähen den ganzen Tag. Vielleicht begreift man erst im Tod, wonach sie sich sehnen. Sorley schrieb das noch als Schüler.', 'Slowcore mit einsamer Gitarre und viel Abendhimmel zwischen den Tönen.'),
+('Before Action', 'William Noel Hodgson', TW, '8820:5699', 24, 'm', 'Alternative-Hymne',
+ 'epic alternative rock, 92 BPM, arpeggiated guitars, organ, swelling drums, huge final chorus, earnest cracking male vocal, prayer, sunrise', 'EDM, rap, jazz, country',
+ 'V1-4 C5-8 V9-12 C13-16 I B17-20 F21-24,5-8', 'Eine aufsteigende Alternative-Rock-Hymne auf das Gebet eines Mannes, der den Morgen fürchtet.',
+ 'Mach mich zum Soldaten, mach mich zum Menschen, hilf mir zu sterben: Drei Bitten, jede schwerer als die letzte. Zwei Tage nach dem Erscheinen war der Dichter tot.', 'Alternative Rock mit Orgel, der von einem Flüstern bis zum letzten Aufschrei wächst.'),
+('German Prisoners', 'Joseph Lee', TW, '8820:5632', 14, 'm', 'Heartland-Rock',
+ 'brooding heartland rock, 98 BPM, muted electric guitar, piano, harmonica, steady drums, gruff honest scottish-tinged male vocal, moving, slow build', 'EDM, metal, rap, happy',
+ 'V1-4 V5-8 V9-12 C13-14 I V5-8 F9-12,13-14', 'Ein aufwühlender Rock-Song auf den Moment, in dem aus Feinden Brüder werden.',
+ 'Zuerst will er auf die Gefangenen einschlagen. Dann sieht er müde Augen, Verbände, gebeugte Rücken und hätte ihnen am liebsten die Hand gegeben: „Mein Bruder!“', 'Rock der erzählenden Art, mit rauer Stimme und Mundharmonika.'),
+('Spring in War-Time', 'Sara Teasdale', TW, '8820:7871', 20, 'f', 'Indie-Folk',
+ 'chamber indie folk, 78 BPM, fingerpicked guitar, music box piano, cello, soft harmonium, fragile intimate female vocal, echoing repeats, spring rain', 'metal, EDM, rap, brass',
+ 'V1-5 C6-10 V11-15 I V16-20 F6-10', 'Ein zerbrechlicher Indie-Folk-Song auf einen Frühling, der keinen Sinn mehr ergibt.',
+ 'Wie kann das Gras wachsen, wenn es über neuen Gräbern wogt? Jede Strophe endet in einem Echo, als bliebe der Sängerin der Atem weg.', 'Indie-Folk mit Cello, in dem die kurzen Echozeilen wie Seufzer stehen bleiben.'),
+('Optimism', 'A. Victor Ratcliffe', TW, '8820:5758', 18, 'm', 'Emo',
+ '2000s emo rock, 152 BPM, driving octave guitars, fast drums, melodic bass, pleading high male vocal, gang vocal climax, hopeful despair', 'country, jazz, EDM, lo-fi',
+ 'V1-6 V7-12 C13-16 I F17-18,13-16', 'Ein atemloser Emo-Song auf die winzigen Hoffnungen nach einem schrecklichen Jahr.',
+ 'Jeder Morgen hat einen Freund genommen. Trotzdem kommen kleine Hoffnungen zurück wie Blumen im Frühling. Den Frieden, auf den er hofft, hat der Dichter nicht mehr erlebt.', 'Emo-Rock, zwischen Verzweiflung und Mitsingen – genau die Lage im Text.'),
+('The Casualty Clearing Station', 'Gilbert Waterhouse', TW, '8820:5881', 18, 'm', 'Ambient-Trip-Hop',
+ 'ambient trip-hop, 70 BPM, soft morphine pads, slow dusty beat, vibraphone, breathing textures, drowsy whispering male vocal, white room, drifting', 'metal, punk, country, brass',
+ 'V1-6 C7-11 V12-14 V15-18 I F7-11', 'Ein benommener Trip-Hop-Song auf das weiße Bett nach der Schlacht.',
+ 'Narzissen, saubere Laken, leise Schritte der Schwestern. Ein Verwundeter gleitet in den Schlaf, und seine Seele kriecht unter die roten Dächer von zu Hause.', 'Ambient und Trip-Hop, weich und wie unter Betäubung.'),
+('The War Films', 'Henry Newbolt', TW, '8820:3151', 18, 'm', 'Cinematic Electronica',
+ 'cinematic electronica, 88 BPM, flickering projector loop, piano, analog synth arpeggios, string swells, restrained sorrowful male vocal, black and white', 'country, metal, rap, happy',
+ 'V1-6 C7-12 I V13-18 F1-4,7-12', 'Ein flackernder Electronica-Song auf die stummen Bilder der Toten im Kino.',
+ '1916 sah England zum ersten Mal echte Kriegsaufnahmen. Newbolt blickt auf die lautlosen Männer und erkennt, dass Gott wohl eher im Graben als im Himmel zu suchen ist.', 'Electronica mit dem Rattern eines Projektors als Takt.'),
+('The Volunteer', 'Herbert Asquith', TW, '8820:4790', 16, 'm', 'Britpop',
+ '1990s britpop, 110 BPM, strummed guitars, mellotron strings, marching snare, melancholic grand chorus, wry english male vocal, grey city', 'metal, EDM, rap, country',
+ 'V1-4 C5-8 V9-12 I V13-16 F5-8', 'Ein melancholischer Britpop-Song auf einen Büroangestellten mit Ritterträumen.',
+ 'Sein halbes Leben saß er über Rechnungsbüchern und sah zwischen den Zeilen Legionen reiten. Der Krieg erfüllt ihm den Traum, und das kostet ihn alles.', 'Britpop, die Musik der grauen Vorstädte und großen Fluchten.'),
+('Requiescant', 'Frederick George Scott', TW, '8820:7177', 16, 'm', 'Post-Rock-Choral',
+ 'choral post-rock, 72 BPM, distant bugle, tremolo guitars, massed male choir, timpani, solemn baritone male vocal, starlit march, overwhelming crescendo', 'EDM, rap, funk, happy',
+ 'V1-4 C5-8 V9-12 I V13-16 F5-8', 'Ein überwältigender Post-Rock-Choral auf ein Heer von Toten am Nachthimmel.',
+ 'Auf einsamer Wache sieht der Feldpfarrer die Gefallenen über den Himmel ziehen, die Augen voll Sternenlicht. Am Ende bittet er nur: Gib ihnen ein Zuhause.', 'Post-Rock mit Männerchor und fernem Signalhorn.'),
+('The Debt Unpayable', 'F. W. Bourdillon', TW, '8820:7381', 16, 'f', 'Piano-Soul',
+ 'sparse piano soul, 64 BPM, gospel piano, soft organ, finger snaps, deep upright bass, aching rich female vocal, humble, trembling', 'metal, EDM, punk, country',
+ 'V1-4 C5-8 V9-12 I V13-16 F5-8', 'Ein demütiger Piano-Soul-Song auf eine Schuld, die niemand zurückzahlen kann.',
+ 'Was habe ich je gegeben, dass du für mich stirbst? Ganz kurze Zeilen, und auf keine der Fragen gibt es eine Antwort.', 'Soul nur mit Klavier und Orgel, damit jede Frage im Raum stehen bleibt.'),
+('Sportsmen in Paradise', 'T. P. Cameron Wilson', '„Modern British Poetry“, New York 1920', '26785:7715', 16, 'm', 'Dream-Pop',
+ 'pastoral dream pop, 84 BPM, warm hazy guitars, soft trumpet, church bell, gentle drums, birdsong, tender peaceful male vocal, golden afternoon', 'metal, rap, EDM drops, dark',
+ 'V1-4 C5-8 V9-12 I V13-16 F5-8,15-16', 'Ein friedlicher Dream-Pop-Song auf müde Soldaten, die im Himmel ein Kricketfeld finden.',
+ 'Kein Stacheldraht, kein Posten am Tor, nur grüne Hügel, Kühe und eine Kirchenglocke. „Mein Gott, das ist ja England“, sagt einer, und alles ist gut.', 'Dream-Pop wie ein warmer Nachmittag: Nach vierzehn Liedern Krieg endlich Ruhe.'),
+]
+run(7, ALBUM, TEXT, L, __file__)

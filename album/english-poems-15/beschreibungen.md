@@ -44,7 +44,6 @@ Yellow and large; from forest floorways, strewn
 With flowers, and fields that tingle with new birth,
 The moist smell of the unimprisoned earth
 Comes up, a sigh, a haunting promise. Soon,
-Ah, soon, the teeming triumph! At my feet
 
 [Chorus]
 How deep the April night is in its noon,
@@ -55,6 +54,7 @@ Above the world's dark border burns the moon,
 [Instrumental Break]
 
 [Bridge]
+Ah, soon, the teeming triumph! At my feet
 The river with its stately sweep and wheel
 Moves on slow-motioned, luminous, grey like steel.
 From fields far off whose watery hollows gleam,
@@ -835,7 +835,7 @@ Ein tänzelnder Baggy-Pop-Song auf Blumen, die der Wind befreit.
 
 **Ausführliche Beschreibung:**
 
-Lied: „Dahlias“ · Text: „Dahlias“, Edgar Lee Masters (1868–1950), aus „Toward the Gulf“, New York 1918 (Projekt Gutenberg Nr. 7845, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1950), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „Their hearts filched out of their bosoms“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „Dahlias“ · Text: „Dahlias“, Edgar Lee Masters (1868–1950), aus „Toward the Gulf“, New York 1918 (Projekt Gutenberg Nr. 7845, Public Domain). Autor seit über 70 Jahren verstorben (gest. 1950), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „For the wind blows over the garden“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
 Ein tänzelnder Baggy-Pop-Song auf Blumen, die der Wind befreit.
 
@@ -859,26 +859,32 @@ They never pray for pardon,
 Nor ask his way nor forego,
 Nor close their hearts nor harden
 Nor stay his hand, nor bestow
-
-[Chorus]
 Their hearts filched out of their bosoms,
 Nor plan for dahlias to be.
+
+[Chorus]
 For the wind blows over the garden
 And sets the dahlias free.
-
-[Instrumental Break]
-
-[Verse 3]
 They drift to the song of the warden,
 Heedless they give him heed.
 And he walks and blows through the garden
 Blossom and leaf and seed.
 
+[Instrumental Break]
+
+[Verse 3]
+The mad wind is the warden,
+And the smiling dahlias nod
+To the dahlias across the garden,
+And the wastes of the golden rod.
+
 [Final Chorus]
-Their hearts filched out of their bosoms,
-Nor plan for dahlias to be.
 For the wind blows over the garden
 And sets the dahlias free.
+They drift to the song of the warden,
+Heedless they give him heed.
+And he walks and blows through the garden
+Blossom and leaf and seed.
 
 [Instrumental Outro]
 

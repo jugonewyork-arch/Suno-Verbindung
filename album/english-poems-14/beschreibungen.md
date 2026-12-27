@@ -596,23 +596,23 @@ Stil: slowcore, 62 BPM, sparse clean guitar, whispering brushes, long silences, 
 
 ---
 
-## 9 · À Quoi Bon Dire – Trip-Hop
+## 9 · Song (Love, Love To-Day) – Trip-Hop
 
 **Caption in Suno (höchstens 500 Zeichen):**
 
-Lied: „À Quoi Bon Dire“ · Text: „À Quoi Bon Dire“, Charlotte Mew (1869–1928), aus „The Farmer’s Bride“, London 1921 (Projekt Gutenberg Nr. 71305, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
+Lied: „Song (Love, Love To-Day)“ · Text: „Song (Love, Love To-Day)“, Charlotte Mew (1869–1928), aus „The Farmer’s Bride“, London 1921 (Projekt Gutenberg Nr. 71305, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG). Wortlaut unverändert, ein Abschnitt als Refrain wiederholt; kein neues urheberrechtlich relevantes Werk.
 
-Ein rauchiger Trip-Hop-Song auf ein Lebewohl, das siebzehn Jahre nachklingt.
+Ein rauchiger Trip-Hop-Song auf eine Liebe, die nur heute da ist.
 
 **Ausführliche Beschreibung:**
 
-Lied: „À Quoi Bon Dire“ · Text: „À Quoi Bon Dire“, Charlotte Mew (1869–1928), aus „The Farmer’s Bride“, London 1921 (Projekt Gutenberg Nr. 71305, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „And one fine morning in a sunny lane“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
+Lied: „Song (Love, Love To-Day)“ · Text: „Song (Love, Love To-Day)“, Charlotte Mew (1869–1928), aus „The Farmer’s Bride“, London 1921 (Projekt Gutenberg Nr. 71305, Public Domain). Autorin seit über 70 Jahren verstorben (gest. 1928), daher gemeinfrei (§ 64 UrhG; auch in den USA frei, da vor 1931 veröffentlicht). Wortlaut unverändert; Refrain ab „When his song faileth“; kein neues urheberrechtlich relevantes Werk. Musik neu mit Suno erzeugt.
 
-Ein rauchiger Trip-Hop-Song auf ein Lebewohl, das siebzehn Jahre nachklingt.
+Ein rauchiger Trip-Hop-Song auf eine Liebe, die nur heute da ist.
 
 Die Dichterin: Charlotte Mew aus London veröffentlichte nur wenig, doch Thomas Hardy hielt sie für die beste Dichterin ihrer Zeit. Ihr Leben war von Armut und Krankheiten in der Familie überschattet.
 
-Das Gedicht: Alle halten ihn für tot, nur sie nicht. Alle halten sie für alt, nur er nicht. Und irgendwo küssen sich zwei und glauben, sie hätten die Liebe erfunden.
+Das Gedicht: Liebe heute, mein Lieber, denn die Liebe ist nicht immer hier. Wenn der Wind geht, wenn der Vogel schweigt und das Schiff fährt, ruft keine Stimme sie zurück.
 
 Musikstil: Trip-Hop mit Kontrabass und Rhodes.
 
@@ -620,38 +620,46 @@ Musikstil: Trip-Hop mit Kontrabass und Rhodes.
 
 ```
 [Verse 1]
-Seventeen years ago you said
-Something that sounded like Good-bye;
-And everybody thinks that you are dead,
-But I.
-
-[Verse 2]
-So I, as I grow stiff and cold
-To this and that say Good-bye too;
-And everybody sees that I am old
-But you.
+Love, Love to-day, my dear,
+Love is not always here;
+Wise maids know how soon grows sere
+The greenest leaf of Spring;
 
 [Chorus]
-And one fine morning in a sunny lane
-Some boy and girl will meet and kiss and swear
-That nobody can love their way again
-While over there
-You will have smiled, I shall have tossed your hair.
+But no man knoweth
+Whither it goeth
+When the wind bloweth
+So frail a thing.
+
+[Verse 2]
+Love, Love, my dear, to-day,
+If the ship’s in the bay,
+If the bird has come your way
+That sings on summer trees;
+
+[Chorus]
+When his song faileth
+And the ship saileth
+No voice availeth
+To call back these.
 
 [Instrumental Break]
 
 [Verse 3]
-Seventeen years ago you said
-Something that sounded like Good-bye;
-And everybody thinks that you are dead,
-But I.
+Love, Love to-day, my dear,
+Love is not always here;
+Wise maids know how soon grows sere
+The greenest leaf of Spring;
 
 [Final Chorus]
-And one fine morning in a sunny lane
-Some boy and girl will meet and kiss and swear
-That nobody can love their way again
-While over there
-You will have smiled, I shall have tossed your hair.
+But no man knoweth
+Whither it goeth
+When the wind bloweth
+So frail a thing.
+When his song faileth
+And the ship saileth
+No voice availeth
+To call back these.
 
 [Instrumental Outro]
 

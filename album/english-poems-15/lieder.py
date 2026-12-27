@@ -10,7 +10,7 @@ Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 6
 L = [
 ('April Night', 'Archibald Lampman', '„Alcyone“, Ottawa 1899', '22833:443', 14, 'm', 'Ambient-Folk',
  'ambient folk, 68 BPM, fingerpicked guitar, warm drones, distant toads, soft swelling strings, hushed awestruck male vocal, moonlit river', 'EDM, metal, rap, brass',
- 'C1-4 V5-9 C1-4 I B10-14 F1-4', 'Ein weiter Ambient-Folk-Song auf eine Nacht, in der alles bereitsteht.',
+ 'C1-4 V5-8 C1-4 I B9-14 F1-4', 'Ein weiter Ambient-Folk-Song auf eine Nacht, in der alles bereitsteht.',
  'Mitten in der Aprilnacht liegt die Erde still und wartet. Der Mond brennt gelb am Rand der Welt, und im Schlaf murmeln die Kröten.', 'Ambient-Folk mit Drones und Zupfgitarre.'),
 ('The Crocus Bed', 'Isabel Ecclestone Mackay', '„Fires of Driftwood“, Toronto 1922', '12475:672', 24, 'f', 'Kammerpop',
  'baroque chamber pop, 112 BPM, harpsichord, pizzicato strings, flute, light drums, bright playful female vocal, first spring colors', 'metal, rap, EDM, dark',
@@ -54,7 +54,7 @@ L = [
  'Draußen flattert der Distelfink im Licht. Unten im hohlen Wald schwimmen die Vögel wie Fische, die lachen und kreischen, und tote Bäume knien im Moos.', 'Psychedelic Folk mit Blockflöte und Echo.'),
 ('Dahlias', 'Edgar Lee Masters', '„Toward the Gulf“, New York 1918', '7845:3604', 16, 'f', 'Baggy-Pop',
  'baggy madchester pop, 104 BPM, funky drum loop, wah guitar, house piano, organ, breezy carefree female vocal, swaying flowers', 'metal, country, ambient, orchestral',
- 'V1-4 V5-8 C9-12 I V13-16 F9-12', 'Ein tänzelnder Baggy-Pop-Song auf Blumen, die der Wind befreit.',
+ 'V1-4 V5-10 C11-16 I V1-4 F11-16', 'Ein tänzelnder Baggy-Pop-Song auf Blumen, die der Wind befreit.',
  'Der verrückte Wind ist der Gefängniswärter. Die Dahlien bitten nicht um Gnade, sie nicken nur, und dann weht er über den Garten und lässt sie frei.', 'Baggy-Pop mit Funk-Loop und Houseklavier.'),
 ('The Fen-Fire', 'Madison Cawein', '„The Garden of Dreams“, Louisville 1896', '31712:3987', 16, 'f', 'Psychedelic Rock',
  'dark psychedelic rock, 96 BPM, fuzz guitar, swirling organ, tremolo, slow heavy drums, seductive dangerous female vocal, swamp at midnight', 'country, happy pop, rap, bossa',

@@ -67,7 +67,7 @@ L = [
  'Was habe ich je gegeben, dass du für mich stirbst? Ganz kurze Zeilen, und auf keine der Fragen gibt es eine Antwort.', 'Soul nur mit Klavier und Orgel, damit jede Frage im Raum stehen bleibt.'),
 ('Sportsmen in Paradise', 'T. P. Cameron Wilson', '„Modern British Poetry“, New York 1920', '26785:7715', 16, 'm', 'Dream-Pop',
  'pastoral dream pop, 84 BPM, warm hazy guitars, soft trumpet, church bell, gentle drums, birdsong, tender peaceful male vocal, golden afternoon', 'metal, rap, EDM drops, dark',
- 'V1-4 C5-8 V9-12 I V13-16 F5-8,15-16', 'Ein friedlicher Dream-Pop-Song auf müde Soldaten, die im Himmel ein Kricketfeld finden.',
+ 'V1-4 C5-8 V9-12 I V13-16 F5-8', 'Ein friedlicher Dream-Pop-Song auf müde Soldaten, die im Himmel ein Kricketfeld finden.',
  'Kein Stacheldraht, kein Posten am Tor, nur grüne Hügel, Kühe und eine Kirchenglocke. „Mein Gott, das ist ja England“, sagt einer, und alles ist gut.', 'Dream-Pop wie ein warmer Nachmittag: Nach vierzehn Liedern Krieg endlich Ruhe.'),
 ]
 run(7, ALBUM, TEXT, L, __file__)

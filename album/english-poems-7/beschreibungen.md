@@ -1055,8 +1055,6 @@ There was no sound of any gun,
 The land was still and green;
 Wide hills lay silent in the sun,
 Blue valleys slept between.
-"God! but it's England," someone said,
-"And there's a cricket-field!"
 
 [Instrumental Outro]
 

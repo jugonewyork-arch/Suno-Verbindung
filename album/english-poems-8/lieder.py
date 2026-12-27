@@ -1,0 +1,73 @@
+import sys; sys.path.insert(0, '../english-poems'); from bau import run
+ALBUM = 'English Poems – Album 8: Smoke and Steel – Poems of City and Work, Modern Sounds'
+TEXT = '''Fünfzehn Gedichte über Städte und Arbeit, geschrieben zwischen Gaslaterne und erster Leuchtreklame, in London und New York.
+
+Hier rauscht der Nachtzug durch die Vorstadt, Hämmer formen glühenden Stahl, Wecker schrillen in kahlen Schlafzimmern und unter Millionen Dächern verstecken sich Liebe und Elend. Die Musik ist so laut und eng wie die Stadt selbst: Garage Rock, Techno, Trip-Hop, Drum and Bass, Blues und Punk.
+
+Jedes Lied macht eine Stelle des Gedichts zum Refrain; der Wortlaut ist unverändert.
+
+Alle Texte sind gemeinfrei: Die Verfasser sind seit mehr als 70 Jahren tot (§ 64 UrhG), alle Gedichte erschienen vor 1931 (auch in den USA frei). Wortlaut nach Projekt Gutenberg. Musik neu mit Suno erzeugt, keine bestehende Vertonung verwendet.'''
+SB = '„The Second Book of Modern Verse“, Boston 1919'
+L = [
+('Factory Windows Are Always Broken', 'Vachel Lindsay', '„The Congo and Other Poems“, New York 1914', '1021:2564', 12, 'm', 'Garage-Rock',
+ 'raw garage rock, 158 BPM, fuzz guitar riff, smashing drums, breaking glass, farfisa organ, sneering shouted male vocal, gang chorus, lo-fi', 'ballad, EDM, orchestral, jazz',
+ 'C1-4 V5-8 C1-4 I V9-12 F1-4', 'Ein scheppernder Garage-Rock-Song auf die Fenster, die immer eingeworfen werden.',
+ 'Die Kirchenfenster bleiben heil, die der Fabrik nie. Irgendetwas ist faul, sagt Lindsay, und nennt das Ganze mit einem Grinsen das Fabrikfensterlied.', 'Garage Rock mit Fuzz-Gitarre und klirrendem Glas.'),
+('The Steel Workers', 'Arthur Stringer', '„Open Water“, New York 1914', '37557:1240', 16, 'm', 'Industrial-Techno',
+ 'industrial techno, 128 BPM, anvil hits, molten bass drone, steam hiss, pounding kick, deep half-spoken male vocal, rising furnace synths, huge', 'folk, country, acoustic, happy',
+ 'V1-6 V7-9 C10-16 I F7-9,10-16', 'Ein glühender Industrial-Techno-Song auf Männer, die Stahl nach ihren Gedanken biegen.',
+ 'Hochofen, Kräne, Hämmer wie die des Gottes Thor. Mitten im Lärm kommt dem Beobachter ein Gedanke: Vielleicht wird auch die Seele so geschmiedet.', 'Industrial Techno, bei dem der Amboss den Takt schlägt.'),
+('In the Train', 'Arthur Symons', '„Silhouettes“, London 1896', '29531:1800', 12, 'm', 'Drum and Bass',
+ 'liquid drum and bass, 174 BPM, train rhythm breakbeat, rushing synth streaks, deep rolling bass, breathless airy male vocal, city lights at night', 'country, metal, folk, brass',
+ 'V1-6 C7-12 I V1-6 F7-12', 'Ein rasender Drum-and-Bass-Song auf eine nächtliche Zugfahrt durch die Stadt.',
+ 'Nur drei Reimwörter braucht das ganze Gedicht: Stadt, Zug, Straßen. Sie kehren wieder wie Lichter, die am Fenster vorbeifliegen.', 'Drum and Bass, dessen Rhythmus wie Räder über Schienenstöße jagt.'),
+('City Roofs', 'Charles Hanson Towne', SB, '1166:2227', 20, 'm', 'Blues-Rock',
+ 'gritty blues rock, 96 BPM, slide guitar, hammond organ, stomping drums, call and response backing vocals, weathered soulful male vocal, rooftop at dusk', 'EDM, pop, metal, orchestral',
+ 'C1-4 V5-8 V9-12 I V13-16 F17-20,1-4', 'Ein stampfender Blues-Rock-Song auf alles, was die Dächer der Großstadt verbergen.',
+ 'Traurige, Böse, Verliebte: Die Dächer decken sie alle zu. Am Ende fallen dem Dichter die ein, die nicht einmal ein Dach haben.', 'Blues-Rock mit Slide-Gitarre und antwortendem Chor.'),
+('A Crowded Trolley Car', 'Elinor Wylie', '„Nets to Catch the Wind“, New York 1921', '6682:481', 20, 'f', 'Trip-Hop',
+ 'dark trip-hop, 84 BPM, clanging bell sample, scratchy vinyl, menacing double bass, sharp violin stabs, cool sardonic female vocal, claustrophobic', 'happy, country, EDM, folk',
+ 'V1-4 V5-8 C9-12 V13-16 I B17-20 F9-12', 'Ein beklemmender Trip-Hop-Song auf Fremde, die in der Straßenbahn an ihren Händen hängen.',
+ 'Hände greifen, Blicke stechen, einer fürchtet den anderen. Nur ein Mann steht frei, und seine Hand am Griff sieht aus wie ans Kreuz genagelt.', 'Trip-Hop, eng und kalt wie ein Wagen im Regen.'),
+('Flat Suburbs, S.W., in the Morning', 'D. H. Lawrence', '„New Poems“, London 1918', '22726:259', 16, 'm', 'Art-Punk',
+ 'angular art punk, 144 BPM, stabbing guitars, dry funky bass, tight nervous drums, deadpan talk-singing male vocal, suburban boredom, abrupt', 'ballad, orchestral, country, EDM',
+ 'V1-4 V5-8 C9-12 I V13-16 F9-12', 'Ein nervöser Art-Punk-Song auf Reihenhäuser, die wie Unkraut aus dem Boden schießen.',
+ 'Lauter gleiche rote Häuser, dazwischen Menschen, die wie Ameisen ihren Weg laufen und nichts zu sagen haben. Lawrence schaut zu und schaudert.', 'Art-Punk mit Sprechgesang und eckigen Gitarren, so gleichförmig wie die Häuserreihen.'),
+('The Haunted City', 'Arthur St. John Adcock', '„From a London Garden“, London 1903', '77200:1249', 24, 'm', 'Darkwave',
+ 'melancholic darkwave, 112 BPM, chorus guitars, analog synth pads, drum machine, echoing footsteps, warm baritone male vocal, rainy streets, longing', 'country, metal, happy, rap',
+ 'V1-6 V7-12 C13-18 I V19-24 F1-6,17-18', 'Ein wehmütiger Darkwave-Song auf eine Stadt, in der sich die Schatten alter Lieben begegnen.',
+ 'An dieser Ecke haben wir uns immer getroffen, also bist du noch da. Vielleicht, sagt er, trifft umgekehrt auch dein Weg meinen Geist.', 'Darkwave mit hallenden Schritten und warmer Stimme.'),
+('Alarm Clocks', 'Joyce Kilmer', '„Trees and Other Poems“, New York 1914', '263:1345', 14, 'm', 'Power-Pop',
+ 'bittersweet power pop, 136 BPM, jangly guitars, ringing bell hook, handclaps, punchy drums, clear melodic male vocal, sleepy morning rush', 'metal, trap, jazz, orchestral',
+ 'V1-4 V5-8 C9-12,13-14 I V1-4 F9-12,13-14', 'Ein klingelnder Power-Pop-Song auf den Morgen, der auf dem Land strahlt und in der Stadt schrillt.',
+ 'Auf dem Hof kommt die Sonne wie ein Held. In der Stadt schleicht sie sich verletzt durch die Straßen, und tausend kleine Glocken schrillen grausam in den Kammern.', 'Power-Pop, in dem der Wecker die Melodie vorgibt.'),
+('Slum Children', 'W. H. Davies', '„The Cry for Justice“, New York 1915', '65775:21160', 16, 'm', 'Akustik-Blues',
+ 'sparse delta acoustic blues, 70 BPM, resonator guitar, foot stomp, lonely harmonica, tender gravelly male vocal, night alley, compassionate', 'EDM, metal, pop, brass',
+ 'V1-4 C5-8 V9-12 I V13-16 F5-8', 'Ein leiser Akustik-Blues auf Kinder, die zwischen Steinen und Lumpen aufwachsen.',
+ 'Ihre Blumen sind Stöcke und Fetzen, ihre Lieder die der Betrunkenen. Davies hat selbst auf der Straße gelebt und schreibt ohne jedes falsche Mitleid.', 'Blues, nur Gitarre, Fuß und Mundharmonika: mehr verträgt dieser Text nicht.'),
+('In Portland Place', 'George R. Sims', '„Dagonet Ditties“, London 1891', '58246:1706', 24, 'm', 'Two-Tone-Ska',
+ 'two-tone ska, 142 BPM, offbeat guitar, bouncing bass, cheeky brass section, organ, cockney male vocal, deadpan humour, empty street summer', 'metal, ballad, EDM, country',
+ 'V1-4 C5-8 V9-12 V13-16 I V17-20 F21-24,5-8', 'Ein verschmitzter Ska-Song auf eine Londoner Prachtstraße im Sommerloch.',
+ 'Alle Reichen sind verreist, die Rollläden unten, der Polizist träumt vom Meer. Wer dageblieben ist, wird König der leeren Straße und langsam verrückt.', 'Ska mit Bläsern und Londoner Zungenschlag, trocken wie der Witz des Textes.'),
+('Little Things', 'Orrick Johns', SB, '1166:940', 16, 'm', 'Lo-Fi-Indie',
+ 'lo-fi bedroom indie, 92 BPM, warm nylon guitar, soft drum machine, toy piano, rain field recording, gentle close male vocal, content, homemade', 'metal, brass, EDM drops, opera',
+ 'V1-4 C5-6,9-10 V7-8 V11-12 I V13-16 F5-6,9-10', 'Ein sanfter Lo-Fi-Indie-Song auf die kleinen Dinge, die gegen die große Stadt gewinnen.',
+ 'Eine hellbraune Kuh auf einer Wiese ist schöner als alle Gesichter im Gedränge. Und ein Tempel aus Rinde besser als einer aus Stein.', 'Lo-Fi-Indie wie zu Hause aufgenommen, passend zum Lob des Kleinen.'),
+('November Blue', 'Alice Meynell', '„Later Poems“, London 1902', '22032:342', 16, 'f', 'Dream-Pop',
+ 'shimmering dream pop, 90 BPM, blue-toned synth pads, reverb guitars, soft pulse, airy layered female vocal, foggy city lights, tender awe', 'metal, rap, country, brass',
+ 'V1-4 V5-8 C9-12,13-16 I V1-4 F13-16', 'Ein schimmernder Dream-Pop-Song auf das Blau, das vom Himmel auf die Straße umzieht.',
+ 'Als die ersten elektrischen Lampen brannten, färbte sich die Abendluft Londons auf einmal blau. Meynell sah das als Erste und machte daraus ein Wunder.', 'Dream-Pop aus Hall und Nebel, ganz in Blau.'),
+('City Streets', 'Maxwell Bodenheim', '„Against This Age“, New York 1923', '60044:1112', 14, 'm', 'Noir-Jazz',
+ 'smoky noir jazz rock, 88 BPM, muted trumpet, brushed drums, walking bass, distorted electric piano, cynical low male vocal, neon rain, midnight', 'happy, country, EDM, folk',
+ 'V1-4 C5-8 V9-12 I V13-14 F5-8,13-14', 'Ein verrauchter Noir-Jazz-Song auf ein Pflaster, das uns alle überdauert.',
+ 'Beton und Ziegel sind nur gekaufte Träume von Dauer. Die Straßen warten geduldig, bis unser Fieber vorbei ist.', 'Noir-Jazz mit gestopfter Trompete, Zigarettenrauch inklusive.'),
+('In a City Room', 'Charles G. D. Roberts', '„New York Nocturnes“, Boston 1898', '56418:586', 12, 'm', 'Slow-Jam-R&B',
+ 'modern slow jam r&b, 72 BPM, warm rhodes, deep sub bass, muted city noise, finger snaps, velvety intimate male vocal, stacked harmonies, night', 'metal, country, punk, brass',
+ 'V1-4 C5-8 V9-12 I V1-4 F5-8', 'Ein intimer R&B-Song auf ein Zimmer, in dem die ganze Großstadt verstummt.',
+ 'Draußen Lichter, Kabel, Lärm. Drinnen reicht eine Umarmung, und von allem Streit bleibt nur ein Rest wie Regen aus dem letzten Jahr.', 'R&B zum Türenschließen: Der Stadtlärm liegt nur noch gedämpft unter dem Beat.'),
+('A Ballad of London', 'Richard Le Gallienne', '„Robert Louis Stevenson, an Elegy, and Other Poems“, London 1895', '10910:440', 40, 'm', 'Indie-Dance',
+ 'anthemic indie dance, 122 BPM, glittering synths, driving bass, piano house chords, building strings, passionate male vocal, big singalong chorus, decadent night', 'country, metal, lo-fi, folk',
+ 'C1-4 V5-8 V9-12 V13-16 C1-4 I V17-20 V21-24 V25-28 B29-32 V33-36 F37-40,1-4', 'Eine funkelnde Indie-Dance-Hymne auf London als Blume, die nur nachts aufgeht.',
+ 'Die Laternen sind eiserne Lilien, die Menschen Motten. Doch an der Wurzel der Blume liegt Elend, und irgendwann werden auch diese Türme Wüste sein.', 'Indie-Dance mit großem Refrain: eine Party, die ihr eigenes Ende kennt.'),
+]
+run(8, ALBUM, TEXT, L, __file__)

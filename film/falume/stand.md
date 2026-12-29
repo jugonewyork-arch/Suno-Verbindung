@@ -9,3 +9,5 @@
 **Bilder (4,5 Higgsfield-Credits):** Falume 60e535f8-1ce0-401b-b24e-473341cfac7e · Bahram 2dfb1c68-5b0e-457f-971e-28b55ae57169 · Totenreich bafb3a1f-d01c-45a6-b01d-774599e22fbe · Avalon 2c4a9dae-1ec1-42ea-aa45-cb432db5eb55
 
 **Entscheidung des Nutzers:** Film von 0:57 bis 4:20 der Fassung A (genau 56,66 s bis 260,21 s = 203,5 s), im zugesagten Rahmen von höchstens 280 Credits. 29 Szenen mit zusammen 208 Credits gestartet (`drehbuch.py`, `jobs.json`).
+
+**Fertig (29. Dezember 2026):** acht Szenen nachgedreht (56 Credits, zusammen 268,5), Film auf Suno mit Lied. Einzelheiten in `ergebnis.md`.

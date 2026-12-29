@@ -1,6 +1,6 @@
 # „My Grief on the Sea“ – Vorschlag für einen Anime-Film (Muse Video 2)
 
-Stand 29. Dezember 2026, noch nicht zugesagt. Wunsch: dramatisches Liebeslied, dramatische Szenen, Anime.
+Stand 29. Dezember 2026, zugesagt: gesungener Teil, höchstens 280 Credits. Ergebnis in `ergebnis.md`. Wunsch: dramatisches Liebeslied, dramatische Szenen, Anime.
 
 **Lied (vorhanden, privat):** Fassung B 4f192b9c-5724-4edb-871e-d0bec2566fee, 272 s, Album 6. Höranalyse: Refrain 7, Gesang 9, Dramatik 9, Klang 8, Schluss 10, keine undeutlichen Wörter.
 Verglichen: „What Shall We Do?“ A/B (Refrain 8, Gesang 8, Dramatik 7), „Death at the Window“ A (6/9/7, letztes Wort fehlt).

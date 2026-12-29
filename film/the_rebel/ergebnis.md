@@ -1,3 +1,17 @@
+# „The Rebel“ – Anime-Film zum ganzen Lied, Ergebnis
+
+Stand 29. Dezember 2026: fertig. 3:58 (238,2 s), 720×1280, 24 Bilder/s, 31 Szenen: 27 neue und die vier des Hooks.
+
+**Kosten:** 229 Higgsfield-Credits, zugesagt waren höchstens 235: zwei Figurenblätter 3, 26 gelungene Szenen 195, vier nochmals gedrehte Szenen 31. Der Abbruch von Szene 20 wurde erstattet. Mit dem Hook zusammen 264,75.
+
+**Neu gedreht:** Szene 1 und 4 (ein Wächter zersprang grundlos), 9 (eine Sternengestalt ähnelte einer bekannten Anime-Figur), 20 (Abbruch bei Higgsfield).
+
+**Dateien:** `ganzes_lied.py` und `neu.py` (Anweisungen), `schnitt_ganz.py` (Schnitt auf die Schläge aus `schlaege.json`), `drehbuch.md`, `jobs.json`.
+
+**Mit Lied auf Suno:** https://suno.com/visual/ast_01a2c1cd-66b3-7c4c-8c73-97a74dc73a1c (kostenlos zusammengesetzt; veröffentlichen kann nur der Nutzer selbst, das Lied ist privat).
+
+---
+
 # „The Rebel“ – Anime-Hook, Ergebnis
 
 Stand 29. Dezember 2026: fertig. 30,8 s, 720×1280, 24 Bilder/s, vier Szenen mit Muse Video 2, kein Nachdreh.

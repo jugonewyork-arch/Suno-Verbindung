@@ -6,13 +6,14 @@ from drehbuch import S, SCHLUSS
 FPS, START = 24, S[0][0]
 BEAT = json.load(open(pathlib.Path(__file__).with_name('schlaege.json')))
 CUTS = json.loads(pathlib.Path(__file__).with_name('clipschnitte.json').read_text())   # harte Schnitte in den Clips (s), gemessen
+FENSTER = {11: (0, 9.667), 21: (.875, 10)}   # nur dieser Teil des Clips: 11 Percy wird am Ende zum Polizisten, 21 Doktor laeuft erst an
 bild = lambda t: round((t - START) * FPS)
 def plan():
     p = []
     for (n, s), e in zip(enumerate(S, 1), [t[0] for t in S[1:]] + [SCHLUSS]):
-        a, d, punkte = s[0], s[1], [(0, s[0])]
+        a = s[0]; o, d = FENSTER.get(n, (0, s[1])); punkte = [(o, a)]
         for c in CUTS.get(str(n), []):
-            roh = a + c * (e - a) / d
+            roh = a + (c - o) * (e - a) / (d - o)
             b = min(BEAT, key=lambda x: abs(x - roh))
             if b - punkte[-1][1] > .6 and e - b > .6: punkte.append((c, b))
         punkte.append((d, e))

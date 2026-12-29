@@ -5,7 +5,7 @@ W = {'b': 'The man is the person in the first reference image, the woman is the 
  'e': 'The man is the person in the reference image; keep his face exactly. ',
  's': 'The woman is the person in the reference image; keep her face exactly. ', 'k': ''}
 HE = 'He is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt.'
-SHE = 'She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.'
+SHE = 'She wears a long-sleeved emerald-green 1970s shirt dress with a pointed collar, fitted waist and knee-length skirt, small gold earrings and a small tan shoulder bag; shoulder-length black hair.'
 K = {'b': HE + ' ' + SHE, 'e': HE, 's': SHE, 'k': ''}
 E = ('Look: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. '
  'Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. '

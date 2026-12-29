@@ -1,0 +1,255 @@
+[
+ {
+  "clip": 1,
+  "titel": "Allein im Trubel",
+  "ort": "Times Square",
+  "lied_von": 0,
+  "lied_bis": 8.854,
+  "duration": 9,
+  "zeile": "(Vorspiel)",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The woman is the person in the reference image; keep her face exactly.\nShe wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:05: she stands completely still in the middle of the crowded Times Square sidewalk while the crowd and yellow cabs rush past her as blurred streaks of light, she looks lonely. 0:05-0:09: she looks up, above her is the old theater marquee, its edge lined with one long row of big round golden light bulbs; all bulbs glow except exactly ONE dark bulb in the middle of the row.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 2,
+  "titel": "Der Mann am Schild",
+  "ort": "Theaterdach am Broadway",
+  "lied_von": 8.854,
+  "lied_bis": 17.012,
+  "duration": 8,
+  "zeile": "(Vorspiel)",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the reference image; keep his face exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt.\n0:00-0:04: high above Broadway at night he stands securely on a metal maintenance platform behind a giant glowing theater sign, thousands of colored lights and the busy avenue far below him. 0:04-0:08: close-up, he screws a round golden light bulb into its socket, it lights up and warms his thoughtful face.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 3,
+  "titel": "Gegen den Strom",
+  "ort": "Broadway",
+  "lied_von": 17.012,
+  "lied_bis": 25.207,
+  "duration": 8,
+  "zeile": "About me young and careless feet linger along the garish street",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The woman is the person in the reference image; keep her face exactly.\nShe wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:04: low camera close to the ground, many pairs of 1970s platform shoes and bell-bottom trousers stroll over the shining sidewalk in neon light. 0:04-0:08: laughing young couples come toward the camera, she walks alone in the opposite direction, seen from the side.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 4,
+  "titel": "Hundert Schilder",
+  "ort": "Broadway von oben",
+  "lied_von": 25.207,
+  "lied_bis": 37.487,
+  "duration": 12,
+  "zeile": "Above, a hundred shouting signs shed down their bright fantastic glow",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the reference image; keep his face exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt.\n0:00-0:06: spectacular slow camera flight along the whole canyon of Broadway at dusk while hundreds of colorful neon signs flare up one after the other from front to back. 0:06-0:12: on his metal platform he pulls a big switch, a huge wall of golden bulbs behind him lights up in a running wave.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 5,
+  "titel": "Von oben entdeckt",
+  "ort": "Times Square von oben",
+  "lied_von": 37.487,
+  "lied_bis": 49.753,
+  "duration": 12,
+  "zeile": "Upon the merry crowd and lines of moving carriages below",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:05: view straight down from a high roof, long lines of yellow Checker cabs and a dense merry crowd flow like rivers of light. 0:05-0:09: he leans on the railing of his platform and looks down, suddenly attentive. 0:09-0:12: his view from above, everybody moves, only the woman in the emerald-green dress stands still.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 6,
+  "titel": "Lichter im Gesicht",
+  "ort": "Unter dem Theatervordach",
+  "lied_von": 49.753,
+  "lied_bis": 57.912,
+  "duration": 8,
+  "zeile": "Oh wonderful is Broadway—only my heart, my heart is lonely",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The woman is the person in the reference image; keep her face exactly.\nShe wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:08: slow push-in to a close-up of her face under a glowing theater marquee, red, gold and blue lights wander over her cheeks and sparkle in her eyes, she first smiles in wonder, then the smile fades into quiet loneliness, happy couples blurred behind her.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 7,
+  "titel": "Abendbrot auf dem Dach",
+  "ort": "Dach über dem Broadway",
+  "lied_von": 57.912,
+  "lied_bis": 66.075,
+  "duration": 8,
+  "zeile": "My heart, my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the reference image; keep his face exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt.\n0:00-0:04: wide view, he sits alone on a flat rooftop between water tanks and the backs of giant glowing signs, the lit Empire State Building in the distance. 0:04-0:08: he unwraps a sandwich, a second place beside him is empty, he looks at it and then out over the glittering city.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 8,
+  "titel": "So nah, so fern",
+  "ort": "Theaterfassade",
+  "lied_von": 66.075,
+  "lied_bis": 74.234,
+  "duration": 8,
+  "zeile": "Oh wonderful is Broadway—only my heart, my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:08: one wide vertical shot of a theater facade: at the top he works on his platform on the old theater marquee, its edge lined with one long row of big round golden light bulbs; all bulbs glow except exactly ONE dark bulb in the middle of the row, far below on the sidewalk she stands alone in the crowd; the camera glides slowly down from him over the sea of golden bulbs to her, neither of them sees the other.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 9,
+  "titel": "Zu spät",
+  "ort": "Vor dem Theater",
+  "lied_von": 74.234,
+  "lied_bis": 82.396,
+  "duration": 8,
+  "zeile": "My heart, my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:04: he hurries down a steel fire escape on the side of the theater, hopeful. 0:04-0:08: he reaches the sidewalk and pushes through the crowd, far away the emerald-green dress disappears around a corner, he stops, breathing hard, and lowers his head.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 10,
+  "titel": "Die Glitzertruppe",
+  "ort": "Broadway",
+  "lied_von": 82.396,
+  "lied_bis": 90.555,
+  "duration": 8,
+  "zeile": "Desire naked, linked with Passion, goes strutting by in brazen fashion",
+  "referenzen": [],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977.\n0:00-0:08: a proud adult theater dance troupe, men and women in high-necked long-sleeved floor-length costumes covered with gold and red sequins, tall feather headdresses, struts arm in arm along the neon-lit sidewalk, passers-by applaud, reflections of light everywhere, playful and glamorous.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 11,
+  "titel": "Die Garderobe",
+  "ort": "Theatergarderobe",
+  "lied_von": 90.555,
+  "lied_bis": 98.703,
+  "duration": 8,
+  "zeile": "From playhouse, cabaret and inn",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The woman is the person in the reference image; keep her face exactly.\nShe wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:04: red velvet theater foyer with golden wall lamps, she works behind the counter of the coat check and hands a light summer coat to a happy elegant couple. 0:04-0:08: the couple leaves arm in arm, she stays behind alone between long rows of empty hangers and looks after them.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 12,
+  "titel": "Regenbogenlichter",
+  "ort": "Broadway im Regen",
+  "lied_von": 98.703,
+  "lied_bis": 106.869,
+  "duration": 8,
+  "zeile": "The rainbow lights of Broadway blaze",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The woman is the person in the reference image; keep her face exactly.\nShe wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:04: sudden warm summer rain, close to the ground, all the neon colors of Broadway shimmer like a rainbow in the puddles, cab wheels splash through. 0:04-0:08: she steps out of the theater door, holds her palm into the glittering rain, a small smile.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 13,
+  "titel": "Wie im Traum",
+  "ort": "Disco",
+  "lied_von": 106.869,
+  "lied_bis": 115.023,
+  "duration": 8,
+  "zeile": "All gay without, all glad within; as in a dream I stand and gaze",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\n0:00-0:08: a dream, soft glow and golden haze, a huge mirror ball throws thousands of points of light, the couple dances an elegant disco dance alone on a glowing colored dance floor, he turns her under his arm, her skirt swings, both laugh; he wears a cream-colored 1970s suit with a buttoned dark shirt, she wears her emerald-green dress.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 14,
+  "titel": "Aufgewacht",
+  "ort": "Unter dem Theatervordach",
+  "lied_von": 115.023,
+  "lied_bis": 123.158,
+  "duration": 8,
+  "zeile": "At Broadway, shining Broadway—only my heart is lonely",
+  "referenzen": [
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The woman is the person in the reference image; keep her face exactly.\nShe wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:08: after the rain, wet shining street, she stands alone under the old theater marquee, its edge lined with one long row of big round golden light bulbs; all bulbs glow except exactly ONE dark bulb in the middle of the row, the crowd has become thin, she looks up at the one dark bulb and gently touches her heart.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 15,
+  "titel": "Die eine Lampe",
+  "ort": "Theatervordach",
+  "lied_von": 123.158,
+  "lied_bis": 131.312,
+  "duration": 8,
+  "zeile": "My heart, my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the reference image; keep his face exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt.\n0:00-0:04: he climbs quickly up a steel ladder at the theater facade at night, one single golden light bulb safely in his shirt pocket. 0:04-0:08: he lies on top of the marquee, reaches over the edge to the one dark bulb in the row of glowing bulbs and unscrews it, concentrated, hopeful.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 16,
+  "titel": "Sie leuchtet",
+  "ort": "Theatervordach",
+  "lied_von": 131.312,
+  "lied_bis": 139.455,
+  "duration": 8,
+  "zeile": "Oh wonderful is Broadway—only my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:04: seen from below, his hand turns the new bulb in the middle of the row under the theater marquee, it flares up brighter and warmer than all the others. 0:04-0:08: her upturned face is flooded with golden light, she is astonished, above the edge of the marquee he appears and smiles down at her, she smiles back.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 17,
+  "titel": "Gegenüber",
+  "ort": "Vor dem Theater",
+  "lied_von": 139.455,
+  "lied_bis": 147.593,
+  "duration": 8,
+  "zeile": "My heart, my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:04: he steps off the ladder onto the wet empty sidewalk, the two stand a few steps apart, shy. 0:04-0:08: close-up in profile, golden light between them, he offers her his open hand, she lays her hand in his.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 18,
+  "titel": "Broadway gehört uns",
+  "ort": "Leerer Times Square",
+  "lied_von": 147.593,
+  "lied_bis": 155.735,
+  "duration": 8,
+  "zeile": "Oh wonderful is Broadway—only my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:08: the couple dances joyfully in the middle of the completely empty wet Times Square, all neon signs reflecting around them, the camera circles them in one flowing movement, he turns her, she laughs, wide view with the whole glowing canyon of light.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ },
+ {
+  "clip": 19,
+  "titel": "Eine Lampe bleibt",
+  "ort": "Theater im Morgengrauen",
+  "lied_von": 155.735,
+  "lied_bis": 165.0,
+  "duration": 9,
+  "zeile": "My heart, my heart is lonely",
+  "referenzen": [
+   "a1c319b2-a2c5-4238-8323-250af29e898f",
+   "a7e1d19d-9959-4e0c-a465-f5f61b6b7090"
+  ],
+  "prompt": "Silent story film scene, NOBODY sings or speaks, all mouths stay closed or simply smile. New York City, Broadway and Times Square, a warm summer night in 1977. The man is the person in the first reference image, the woman is the person in the second reference image; keep their faces exactly.\nHe is an electrician who changes light bulbs on theater signs: light blue work shirt with rolled-up sleeves, dark work trousers, brown leather tool belt. She wears an elegant emerald-green 1970s dress with sleeves and a knee-length skirt, and carries a small tan shoulder bag.\n0:00-0:05: blue early dawn, the couple sits close together on the curb in front of the theater, her head on his shoulder, behind them the neon signs of Broadway go out one after the other. 0:05-0:09: the camera rises to the row of bulbs on the edge of the marquee, all bulbs are dark now, only ONE single bulb in the middle still glows warm and golden.\nLook: authentic late 1970s color film, 35mm grain, saturated golden, red and blue neon light, soft halation around the bulbs, yellow Checker cabs, clothes and hair of 1977. Signs only show abstract glowing shapes, no readable text, no brand logos, no modern screens, no phones, no modern cars. Cinematic 9:16 vertical, elegant camera, natural acting, photorealistic. Nobody ever looks into the camera."
+ }
+]

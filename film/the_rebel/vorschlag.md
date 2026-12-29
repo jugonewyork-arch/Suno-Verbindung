@@ -1,4 +1,4 @@
-# „The Rebel“ – Anime-Kampf-Hook mit Muse 2 (Vorschlag, noch nicht zugesagt)
+# „The Rebel“ – Anime-Kampf-Hook mit Muse 2 (vom Nutzer zugesagt: 36,5, höchstens 55 Credits)
 
 Stand 29. Dezember 2026. Lied: The Rebel – Don Marquis, English Poems Album 20, Fassung B, Suno b6818692-fb74-43c4-9619-7c774bd6b4a8 (privat), 238,2 s, 130 bpm.
 

@@ -31,4 +31,5 @@ Captions: am 27. Dezember 2026 direkt in Suno eingetragen (Werkzeug `audio-edit`
 aller 15 Lieder. Kurztexte in `beschreibungen.md`.
 
 Am 27. Dezember 2026 auf Wunsch des Nutzers öffentlich geschaltet: die 15 fett gesetzten Fassungen (Werkzeug `audio-settings`). Die Playlist ist
-weiter privat; das Album selbst kann nur der Nutzer auf suno.com aus der Playlist anlegen und veröffentlichen.
+weiter privat. Der Nutzer hat das Album am 27. Dezember 2026 selbst veröffentlicht (79848336-ab9a-4288-b47a-3025518ea257), aber mit nur 12 Liedern:
+Es fehlen 7 A Rover's Song, 10 Rapunzel und 14 Submerged.

@@ -8,14 +8,15 @@ from schnitt import STUECKE as HOOKTEILE, SCHLAG
 FPS = 24
 BEAT = json.load(open(pathlib.Path(__file__).with_name('schlaege.json')))
 # Harte Schnitte in den Clips (s), gemessen; an ihnen darf das Tempo wechseln
-CUTS = {1: [3.5], 2: [2.333, 4.417], 3: [3.0, 5.5], 4: [4.5], 5: [3.417], 6: [3.0], 7: [5.5], 8: [3.083], 9: [3.5], 10: [3.167], 13: [2.958, 5.5],
-        14: [2.958], 15: [4.167], 16: [2.833], 17: [2.25, 4.75], 18: [2.25], 19: [2.5, 4.75], 21: [3.417], 26: [3.208], 27: [2.417, 4.667],
+CUTS = {2: [2.333, 4.417], 3: [3.0, 5.5], 5: [3.417], 6: [3.0], 7: [5.5], 8: [3.083], 9: [3.208], 10: [3.167], 13: [2.958, 5.5],
+        14: [2.958], 15: [4.167], 16: [2.833], 17: [2.25, 4.75], 18: [2.25], 19: [2.5, 4.75], 20: [2.458, 4.542], 21: [3.417], 26: [3.208], 27: [2.417, 4.667],
         28: [5.25], 29: [1.542], 30: [2.583, 5.333], 31: [4.042, 7.167]}
+ENDE_CLIP = {4: 8.3}   # die letzten Sekunden stehen fast still
 bild = lambda t: round(t * FPS)
 def plan():
     p, neu = [], [(n, s) for n, s in enumerate(S, 1) if s]
     for (n, s), nach in zip(neu, [t[1][0] for t in neu[1:]] + [SCHLUSS]):
-        a, e, d = s[0], HOOK if n == 21 else nach, s[1]
+        a, e, d = s[0], HOOK if n == 21 else nach, ENDE_CLIP.get(n, s[1])
         punkte = [(0, a)]
         for c in CUTS.get(n, []):
             roh = a + c * (e - a) / d

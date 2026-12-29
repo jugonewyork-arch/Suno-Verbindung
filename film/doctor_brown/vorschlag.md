@@ -1,6 +1,6 @@
 # „Gentle Doctor Brown“ – Vorschlag (Muse Video 2, Anime-Komödie)
 
-Vom Nutzer gewählt am 29. Dezember 2026. Länge und Kosten noch nicht zugesagt, noch nichts erzeugt.
+Vom Nutzer gewählt am 29. Dezember 2026. Zusage: ganzes Lied mit Muse 2, höchstens 290 Higgsfield-Credits.
 
 **Lied:** Fassung A 8745fe4a-84c7-4c1a-92dc-abc3146f0914, 225 s, 188,6 bpm, Des-Moll; 8 Takte = 10,18 s. Gesang 16,2–198,9 s, Refrains 72,8 / 109,7 / 184,8 s, Gitarrensolo 144–164 s, ab 199 s Nachspiel. Alle Wörter erkannt.
 

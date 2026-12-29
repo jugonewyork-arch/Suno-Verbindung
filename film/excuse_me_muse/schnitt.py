@@ -29,7 +29,7 @@ if __name__ == '__main__':
         def teil(i):
             n, v, b, a, e = p[i]; m = bild(e) - bild(a); x, y = round(v * FPS), round(b * FPS)
             f = f'trim=start_frame={x}:end_frame={y},setpts=(PTS-STARTPTS)*{m / (y - x):.6f},fps={FPS},setsar=1,tpad=stop_mode=clone:stop=12,trim=end_frame={m},setpts=PTS-STARTPTS'
-            if i == len(p) - 1: f += f',fade=t=out:st={m / FPS - .5:.3f}:d=.5'
+            if i == len(p) - 1: f += f',fade=t=out:st={m / FPS - .5:.3f}:d=0.5'
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-threads', '2', '-i', str(q / f'{n:02d}.mp4'), '-vf', f, '-an', '-c:v', 'libx264', '-crf', '19', '-preset', 'fast', '-threads', '2', '-pix_fmt', 'yuv420p', '-r', str(FPS), f'{T}/{i:03d}.mp4'], check=True)
         with ThreadPoolExecutor(3) as pool: list(pool.map(teil, range(len(p))))
         pathlib.Path(T, 'l').write_text(''.join(f"file '{i:03d}.mp4'\n" for i in range(len(p))))

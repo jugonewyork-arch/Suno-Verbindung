@@ -1,6 +1,6 @@
 # Rap-Song verfilmen – Vorschlag (Muse Video 2)
 
-Stand 29. Dezember 2026, noch nicht zugesagt. Alle Lieder vorhanden und privat.
+Stand 29. Dezember 2026, zugesagt: ganzes Lied, höchstens 260 Credits. Alle Lieder vorhanden und privat.
 
 **Höranalyse (kostenlos, Suno), Punkte Rap / Refrain / Dramatik / Klang:**
 

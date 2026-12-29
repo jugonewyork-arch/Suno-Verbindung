@@ -1,13 +1,13 @@
 # Nächstes Lied zum Verfilmen – Vorschlag (Muse Video 2, Anime)
 
-Stand 29. Dezember 2026. Noch nichts erzeugt, wartet auf die Zusage des Nutzers.
+Stand 29. Dezember 2026. Der Nutzer hat „Gentle Doctor Brown“ gewählt, siehe `vorschlag.md`.
 
 Sunos Höranalyse (Refrain / Gesang / Drama / Energie / Klang / Schluss):
 
 | Lied | Album | A | B |
 |---|---|---|---|
 | Ballade of a Toyokuni Colour-Print (Henley, City-Pop) | 13 | 8/7/8/6/8/7 | 8/7/7/5/8/6, letztes „Japan“ evtl. abgeschnitten |
-| The Vigilantes (Ashmun, Spaghetti-Western-Rock) | 12 | 8/8/9/8/7/6, übersteuert leicht | siehe Suno |
+| The Vigilantes (Ashmun, Spaghetti-Western-Rock) | 12 | 8/8/9/8/7/6, übersteuert leicht | 8/8/9/9/7/8 |
 | Gentle Doctor Brown (Taylor, Pop-Punk) | 18 | 8/8/9/8/7/8 | 8/8/8/6/8/6 |
 | Hallowe’en (Cawein, Gothic Rock) | 11 | 7/7/8/5/8/6 | 8/8/8/6/8/7 |
 | To a Poet a Thousand Years Hence (Flecker, Space Disco) | 21 | 8/8/8/6/8/5 | 8/8/8/6/8/6 |

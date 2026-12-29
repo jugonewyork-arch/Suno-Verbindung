@@ -9,8 +9,10 @@ from prompts import S, ENDE
 W, H, FPS = 720, 1280, 24
 D, OUT = pathlib.Path(sys.argv[1]).resolve(), pathlib.Path(sys.argv[2]).resolve()
 # Stuecke je Clip: (Quelle, von, bis, Anteil an der Ziellaenge). Ohne Eintrag: ganzer Clip auf die Ziellaenge
-STUECKE = {}
-RAND = {}
+STUECKE = {
+ 14: [(14, 0, 6.35, 1)],     # endet mit geschlossenen Augen, danach blickt sie in die Kamera
+}
+RAND = {3: .97, 16: .965, 18: .98}   # schwarzer Filmrand
 WEICH = set()   # Clips mit weicher Ueberblendung zwischen den Stuecken
 enc = ['-c:v', 'libx264', '-crf', '14', '-preset', 'veryfast', '-pix_fmt', 'yuv420p']
 def lies(quelle, von, bis, n):
